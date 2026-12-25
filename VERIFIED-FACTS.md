@@ -1,10 +1,63 @@
-# Verified 2026 Tax Facts — single source of truth
+# Verified 2026–2027 Tax Facts — single source of truth
 
 > Confirmed against primary IRS/Treasury sources via adversarial web verification (2026-05-30).
 > Edit agents: where a value here differs from `REMEDIATION-PLAN-2026.md`, **this file wins.**
-> Today: May 2026. 2026 figures were published by the IRS in Oct–Nov 2025.
+> 2026 figures were published by the IRS in Oct–Nov 2025.
+> 2027 figures were added on 2026-12-25 from the IRS documents themselves:
+> Notice 2026-66 (retirement plans), Rev. Proc. 2026-35 (brackets, capital gains,
+> estate, gifts) and Rev. Proc. 2026-24 (HSA).
 
-## Contribution & account limits
+## 2027 figures
+
+2026 values stay in the course beside these: 2026 IRA and HSA contributions are
+allowed until the April 15, 2027 filing deadline.
+
+| Item | 2026 | 2027 | Source for 2027 |
+|---|---|---|---|
+| 401(k)/403(b)/457/TSP elective deferral | $24,500 | **$25,500** | Notice 2026-66 |
+| 401(k) catch-up, age 50+ | $8,000 | **$8,500** (→ $34,000 total) | Notice 2026-66 |
+| 401(k) enhanced catch-up, ages 60–63 | $11,250 | **$11,750** (replaces the $8,500; → $37,250 total) | Notice 2026-66 |
+| Mandatory-Roth catch-up wage threshold (prior-year FICA wages) | $150,000 (2025 wages) | **$155,000** (2026 wages) | Notice 2026-66 |
+| Total DC limit, IRC §415(c) | $72,000 | **$75,000** (50+ $83,500; 60–63 $86,750) | Notice 2026-66 |
+| IRA contribution / catch-up 50+ | $7,500 / $1,100 | **$7,500 / $1,100** (unchanged) | Notice 2026-66 |
+| Roth IRA phase-out, single/HoH | $153,000–$168,000 | **$158,000–$173,000** | Notice 2026-66 |
+| Roth IRA phase-out, MFJ | $242,000–$252,000 | **$250,000–$260,000** | Notice 2026-66 |
+| Traditional IRA deduction, single/HoH covered | $81,000–$91,000 | **$83,000–$93,000** | Notice 2026-66 |
+| Traditional IRA deduction, MFJ contributor covered | $129,000–$149,000 | **$133,000–$153,000** | Notice 2026-66 |
+| Traditional IRA deduction, MFJ only spouse covered | $242,000–$252,000 | **$250,000–$260,000** | Notice 2026-66 |
+| QCD / one-time split-interest election | $111,000 / $55,000 | **$114,000 / $57,000** | Notice 2026-66 |
+| HSA self-only / family (55+ adds $1,000) | $4,400 / $8,750 | **$4,500 / $9,000** | Rev. Proc. 2026-24 |
+| Standard deduction, single / MFJ | $16,100 / $32,200 | **$16,600 / $33,200** | Rev. Proc. 2026-35 |
+| LTCG 0% ceiling, single / MFJ | $49,450 / $98,900 | **$51,050 / $102,100** | Rev. Proc. 2026-35 |
+| LTCG 15%→20% breakpoint, single / MFJ | $545,500 / $613,700 | **$563,200 / $633,600** | Rev. Proc. 2026-35 |
+| Estate & gift basic exclusion | $15,000,000 | **$15,480,000** | Rev. Proc. 2026-35 |
+| Gift annual exclusion | $19,000 | **$20,000** | Rev. Proc. 2026-35 |
+| SALT cap / MAGI threshold | $40,400 / $505,000 | **$40,804 / $510,050** | IRC §164(b) as amended by OBBBA (+1%); CRS R46246 |
+
+Ordinary brackets, 2027 (Rev. Proc. 2026-35), upper limit of each bracket:
+
+| Rate | Single | MFJ |
+|---|---|---|
+| 10% | $12,800 | $25,600 |
+| 12% | $52,025 | $104,050 |
+| 22% | $109,125 | $218,250 |
+| 24% | $208,325 | $416,650 |
+| 32% | $264,550 | $529,100 |
+| 35% | $661,375 | $793,650 |
+| 37% | above | above |
+
+## Expense ratios checked in December 2026
+
+| Ticker | Fee | Source |
+|---|---|---|
+| VTI, VOO, BND | 0.03% | Vanguard |
+| VEA | 0.03% | Vanguard, February 2025 fee cut |
+| VWO | 0.06% | Vanguard, February 2026 fee cut |
+| VXUS | 0.05% | Vanguard, February 2025 fee cut |
+| QQQ | 0.18% | Invesco |
+| VWRA, VWCE | 0.14% | Vanguard Europe, 28 July 2026 fee cut |
+
+## Contribution & account limits (2025–2026)
 
 | Item | 2025 | 2026 | Source |
 |---|---|---|---|
