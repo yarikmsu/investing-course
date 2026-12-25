@@ -42,7 +42,7 @@ faq:
   - q: "ETFs or individual stocks?"
     a: "ETFs for 95% of investors: automatic diversification, low fees and statistically better results. Individual stocks require analysis, carry more risk and should be only a small part of a portfolio."
   - q: "How many different ETFs do I need in my portfolio?"
-    a: "1-4 is enough. For example: just VTI; or VTI 80% and BND 20%; or VTI 60%, VXUS 20% and BND 20%. More ETFs is not better, and simplicity is an advantage."
+    a: "1-3 is enough. The course portfolio at age 30 is VTI 60%, VXUS 20% and BND 20%. Simpler: VTI 80% and BND 20%. For a first purchase, VTI alone will do. More ETFs is not better, and simplicity is an advantage."
   - q: "What should I do if the market drops?"
     a: "Turn off financial news, avoid checking your portfolio daily, continue regular investing, buy more if you can and do not sell. After every drop the market has recovered."
   - q: "When will I become rich?"
@@ -440,17 +440,17 @@ Individual stocks:
 
 ### 19. How many different ETFs do I need in my portfolio?
 
-**Short answer:** 1-4 is enough.
+**Short answer:** 1-3 is enough.
 
 ```
-1 ETF (ultra-simple):
+1 ETF (first purchase):
 └── VTI — entire US market
 
-2 ETFs (simple):
+2 ETFs (simple, age 30):
 ├── VTI (80%) — stocks
 └── BND (20%) — bonds
 
-3 ETFs (standard):
+3 ETFs (course portfolio, age 30):
 ├── VTI (60%) — US stocks
 ├── VXUS (20%) — international
 └── BND (20%) — bonds

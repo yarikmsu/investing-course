@@ -409,9 +409,11 @@ A: Maximum simplicity + diversification + low costs.
 
 **Q: When should I add other ETFs?**
 ```
-A: When you've completed the entire course and
-   understand why. Many investors hold only VTI
-   their whole lives and do great.
+A: With your next contributions. The course portfolio
+   at age 30 is VTI 60%, VXUS 20%, BND 20%. VTI alone
+   is 100% stocks from one country: fine for a first
+   purchase, a real risk as a whole portfolio.
+   Module 6 explains how to choose the weights.
 ```
 
 ---

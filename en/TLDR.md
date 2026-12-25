@@ -42,19 +42,22 @@ permalink: /TLDR/
 
 ## 📊 What to Invest In?
 
-### For beginners (one ETF):
+### Your first purchase (one ETF):
 ```
 VTI — the entire US market (~3,500 companies)
 Expense Ratio: 0.03% (almost free)
 ```
 
-### A simple portfolio (2-3 ETFs):
+### The course portfolio (3 ETFs):
 ```
-Young (25-40):            Middle (40-55):          Conservative (55+):
-├── VTI: 80%             ├── VTI: 60%             ├── VTI: 40%
-└── BND: 20%             ├── VXUS: 20%            ├── VXUS: 20%
-                         └── BND: 20%             └── BND: 40%
+Age 30:                  Age 45:                  Age 60:
+├── VTI: 60%             ├── VTI: 50%             ├── VTI: 40%
+├── VXUS: 20%            ├── VXUS: 15%            ├── VXUS: 10%
+└── BND: 20%             └── BND: 35%             └── BND: 50%
 ```
+Stock share = 110 minus your age. The US weighs more here than in the world market:
+that is a deliberate bet. The reasons and the alternatives are in
+[Module 6](/investing-course/en/module-06-etf-index/).
 
 ### What these are:
 ```
