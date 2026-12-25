@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Module 4 · Taxes for Investors"
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 parent: "Course Modules"
 nav_order: 5.5
 description: "US investment taxes: dividends, capital gains, non-residents, forms"
@@ -21,7 +21,7 @@ This is the second part of [Module 4](/investing-course/en/module-04-brokers-tax
 | | |
 |---|---|
 | **Level** | Intermediate |
-| **Time** | ~25 minutes |
+| **Time** | ~50 minutes |
 | **Prerequisites** | [Module 4: Brokers & Accounts](/investing-course/en/module-04-brokers-taxes/) |
 
 After completing this part, you'll be able to:

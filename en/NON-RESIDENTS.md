@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Non-US Residents"
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 parent: "For Different Audiences"
 nav_order: 1
 description: "Investing in the US from abroad"
@@ -118,9 +118,9 @@ Lite is US-residents ONLY):
 
 | Criteria | Interactive Brokers | Firstrade | Exante |
 |----------|---------------------|-----------|--------|
-| **Countries** | 200+ | ~100 | Europe, CIS |
-| **US stock commission** | from $0.35/trade (Pro; Lite = US residents only) | $0 | $1.50 min. |
-| **ETF commission** | same as stocks (Pro) | $0 | $1.50 min. |
+| **Countries** | 200+ | 27, mostly in Europe and Asia | Europe, CIS |
+| **US stock commission** | from $0.35/trade (Pro; Lite = US residents only) | $0 | ~$0.02/share, $1 min. |
+| **ETF commission** | same as stocks (Pro) | $0 | ~$0.02/share, $1 min. |
 | **Options** | $0.65/contract | $0 | $3/contract |
 | **Minimum deposit** | $0 | $0 | €10,000 |
 | **Currency conversion** | 0.002% (very low) | Spread ~0.5% | Spread ~0.3% |
@@ -129,6 +129,8 @@ Lite is US-residents ONLY):
 | **Irish ETFs** | Yes | No | Yes |
 | **SIPC protection** | $500K | $500K | No (Malta) |
 | **Support** | Good | Basic | Good |
+
+> ℹ️ As of December 2026. We checked the Firstrade column on its own site. The Exante commissions and minimum deposit come from reviews, so check them with the broker before you open an account.
 
 ### Interactive Brokers — Details
 
@@ -166,7 +168,7 @@ Disadvantages:
 ├── US market only
 ├── No Irish ETFs
 ├── Currency conversion more expensive than IB
-├── Not all countries accepted
+├── Accepts residents of only 27 countries
 
 Suitable for:
 ├── Beginners who need simplicity
@@ -282,34 +284,47 @@ With W-8BEN (most countries):
 | **Europe** | | |
 | Austria | 15% | Standard |
 | Belgium | 15% | Standard |
+| Bulgaria | 10% | Reduced |
 | Cyprus | 15% | Standard |
 | Czech Republic | 15% | Standard |
 | Denmark | 15% | Standard |
+| Estonia | 15% | Standard |
 | Finland | 15% | Standard |
 | France | 15% | Standard |
 | Germany | 15% | Standard |
 | Greece | 30% | 1950 treaty — no dividend relief |
+| Hungary | 30% | The US ended the treaty in 2024 |
+| Iceland | 15% | Standard |
 | Ireland | 15% | Standard |
 | Italy | 15% | Standard |
+| Latvia | 15% | Standard |
+| Lithuania | 15% | Standard |
 | Luxembourg | 15% | Standard |
 | Malta | 15% | Standard |
 | Netherlands | 15% | Standard |
 | Norway | 15% | Standard |
 | Poland | 15% | Standard |
 | Portugal | 15% | Standard |
+| Romania | 10% | Reduced |
+| Slovakia | 15% | Standard |
+| Slovenia | 15% | Standard |
 | Spain | 15% | Standard |
 | Sweden | 15% | Standard |
 | Switzerland | 15% | Standard |
 | United Kingdom | 15% | Standard |
 | **Asia** | | |
+| Bangladesh | 15% | Standard |
 | China | 10% | Reduced |
 | Hong Kong | 30% | No treaty |
 | India | 25% | Higher |
 | Indonesia | 15% | Standard |
 | Israel | 25% | Higher |
 | Japan | 10% | Reduced |
+| Pakistan | 30% | Treaty gives no dividend relief |
+| Philippines | 25% | Higher |
 | Singapore | 30% | No treaty |
 | South Korea | 15% | Standard |
+| Sri Lanka | 15% | Standard |
 | Taiwan | 30% | No treaty |
 | Thailand | 15% | Standard |
 | **CIS** | | |
@@ -328,13 +343,17 @@ With W-8BEN (most countries):
 | Argentina | 30% | No treaty |
 | Brazil | 30% | No treaty |
 | Canada | 15% | Standard |
+| Chile | 15% | Standard |
 | Mexico | 10% | Reduced |
+| Venezuela | 15% | Standard |
 | **Oceania** | | |
 | Australia | 15% | Standard |
 | New Zealand | 15% | Standard |
 | **Africa & Middle East** | | |
 | Egypt | 15% | Standard |
+| Morocco | 15% | Standard |
 | South Africa | 15% | Standard |
+| Tunisia | 20% | Higher |
 | Turkey | 20% | Higher |
 | UAE | 30% | No treaty |
 
@@ -345,7 +364,7 @@ same as having no treaty. You still file the W-8BEN (to certify non-resident
 status), but for these countries it does not reduce the dividend rate.
 
 > ℹ️ These are the US treaty dividend-article rates; verify against the current
-> text at irs.gov/treaties (Tax Treaty Tables, Table 1), as of May 2026. A reduced
+> text at irs.gov/treaties (Tax Treaty Tables, Table 1), as of December 2026. A reduced
 > rate applies only when the treaty's beneficial-owner and Limitation-on-Benefits
 > conditions are met. For the standard portfolio-dividend rate you just claim
 > your country of residence in **Part II, line 9**; **line 10** is needed only for

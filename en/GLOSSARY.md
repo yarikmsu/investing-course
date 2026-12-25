@@ -147,7 +147,7 @@ permalink: /GLOSSARY/
 
 **Net Worth** — Assets minus liabilities. Overall measure of financial position.
 
-**NIIT (Net Investment Income Tax)** — A 3.8% surtax (IRC §1411) on net investment income (dividends, interest, capital gains) for taxpayers with MAGI above $200,000 (single/HoH), $250,000 (MFJ), or $125,000 (MFS). It stacks on top of long-term and ordinary rates, so the true ceiling becomes ~23.8% on long-term gains/qualified dividends and ~40.8% on short-term gains. These thresholds are fixed by statute and are NOT indexed for inflation (unchanged since 2013). See module-04-brokers-taxes for a worked example.
+**NIIT (Net Investment Income Tax)** — A 3.8% surtax (IRC §1411) on net investment income (dividends, interest, capital gains) for taxpayers with MAGI above $200,000 (single/HoH), $250,000 (MFJ), or $125,000 (MFS). It stacks on top of long-term and ordinary rates, so the true ceiling becomes ~23.8% on long-term gains/qualified dividends and ~40.8% on short-term gains. These thresholds are fixed by statute and are NOT indexed for inflation (unchanged since 2013). Worked example: [Module 4, taxes](/investing-course/en/module-04-taxes/).
 
 **Nominal vs Real Return** — Nominal is before inflation, real is after. 7% nominal - 2% inflation = 5% real.
 
@@ -219,7 +219,7 @@ permalink: /GLOSSARY/
 
 ## W
 
-**Wash Sale** — A rule (IRC §1091) disallowing a capital-loss deduction if you acquire a substantially identical stock or security within 30 days *before* or 30 days *after* the loss sale — a 61-day window (30 days before + the sale day + 30 days after). In a **taxable** account the disallowed loss is added to the cost basis of the replacement shares (and the original holding period carries over), so the loss is deferred, not erased. **Exception:** if the replacement is purchased in an IRA/Roth IRA (yours or a spouse's), the loss is permanently disallowed with **no** basis add-back (IRS Rev. Rul. 2008-5) — erased, not deferred. See Module 4.
+**Wash Sale** — A rule (IRC §1091) disallowing a capital-loss deduction if you acquire a substantially identical stock or security within 30 days *before* or 30 days *after* the loss sale — a 61-day window (30 days before + the sale day + 30 days after). In a **taxable** account the disallowed loss is added to the cost basis of the replacement shares (and the original holding period carries over), so the loss is deferred, not erased. **Exception:** if the replacement is purchased in an IRA/Roth IRA (yours or a spouse's), the loss is permanently disallowed with **no** basis add-back (IRS Rev. Rul. 2008-5) — erased, not deferred. Reinvested dividends (DRIP) and other automatic purchases count as buying too. More: [Module 4, taxes](/investing-course/en/module-04-taxes/).
 
 ---
 

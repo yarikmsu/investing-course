@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Module 0: Preparation"
+last_reviewed: 2026-12-25
 parent: "Course Modules"
 nav_order: 1
 has_children: false
@@ -9,6 +10,8 @@ permalink: /module-00-preparation/
 ---
 
 # Module 0: Are You Ready to Invest?
+
+{% include reviewed.html %}
 
 > **IMPORTANT: This is educational material, not financial advice.**
 >
@@ -27,7 +30,7 @@ permalink: /module-00-preparation/
 | | |
 |---|---|
 | **Level** | Beginner |
-| **Study time** | ~20 minutes |
+| **Study time** | ~15 minutes |
 | **Prerequisites** | None (this is the first module!) |
 
 After completing this module, you'll be able to:

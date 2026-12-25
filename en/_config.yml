@@ -4,7 +4,7 @@ description: "A comprehensive guide to investing in the US stock market"
 url: "https://yarikmsu.github.io"
 baseurl: "/investing-course/en"
 
-# Default social-share image for link previews (SEO-2). jekyll-seo-tag emits
+# Default social-share image for link previews. jekyll-seo-tag emits
 # og:image / twitter:image from a page's `image`, defaulted site-wide here.
 defaults:
   - scope:
@@ -12,12 +12,12 @@ defaults:
     values:
       image: /assets/og-image.png
 
-# Privacy-friendly analytics (BL-601). GoatCounter — no cookies, no PII.
+# Privacy-friendly analytics. GoatCounter — no cookies, no PII.
 # Set to your GoatCounter code (the subdomain of yourcode.goatcounter.com)
 # to enable; leave blank to disable. Free & privacy-first: https://www.goatcounter.com
 goatcounter_code:
 
-# Newsletter capture (BL-604). Set to your form POST endpoint to enable —
+# Newsletter capture. Set to your form POST endpoint to enable —
 # Buttondown: https://buttondown.email/api/emails/embed-subscribe/USERNAME
 # or a Formspree/Tally URL. Leave blank to disable.
 newsletter_action:

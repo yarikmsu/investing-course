@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Home
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 nav_order: 1
 permalink: /
 ---
@@ -26,7 +26,7 @@ Don't want to read the whole course? Start here:
 |------|-------------|------|
 | [TLDR](./TLDR/) | Entire course on one page | 5 min |
 | [Quick Start](./QUICKSTART/) | From zero to first investment | 7 days |
-| [FAQ](./FAQ/) | 25 key questions | 15 min |
+| [FAQ](./FAQ/) | 25 key questions | 30 min |
 
 ---
 
@@ -179,31 +179,29 @@ Don't want to read the whole course? Start here:
 
 ## Learning Paths
 
+> 💡 Not sure which one? [Answer a couple of questions](./audiences/) and we will suggest a section and a pace.
+
 ### Path 1: Express (2-3 hours)
-```
-TLDR → Quick Start → FAQ → Module 8
-```
+[TLDR](./TLDR/) → [Quick Start](./QUICKSTART/) → [FAQ](./FAQ/) → [Module 8](./module-08-practice/)
+
 **For whom:** Impatient, want to start quickly.
 **What you'll miss:** Deep understanding of taxes and strategies.
 
 ### Path 2: Standard (8-10 hours)
-```
-Module 0 → Modules 1-8 → EXERCISES
-```
+[Module 0](./module-00-preparation/) → [Modules 1-8](./modules/) → [Exercises](./EXERCISES/)
+
 **For whom:** Want deep understanding.
 **Result:** Complete understanding of US investing.
 
 ### Path 3: For Non-US Residents
-```
-Module 0 → NON-RESIDENTS.md → Modules 3-6 → Module 8
-```
+[Module 0](./module-00-preparation/) → [For Non-US Residents](./NON-RESIDENTS/) → [Modules 3-6](./module-03-instruments/) → [Module 8](./module-08-practice/)
+
 **For whom:** Living outside the US.
 **Focus:** W-8BEN, Irish ETFs, tax treaties.
 
 ### Path 4: Advanced Investor
-```
-Module 7 → ADVANCED.md → ETF-ANALYSIS → INVESTOR-STORIES
-```
+[Module 7](./module-07-risk-psychology/) → [Advanced Strategies](./ADVANCED/) → [ETF Analysis](./ETF-ANALYSIS/) → [Investor Stories](./INVESTOR-STORIES/)
+
 **For whom:** Already investing, want to optimize.
 **Focus:** Tax-loss harvesting, Roth conversion, case studies.
 

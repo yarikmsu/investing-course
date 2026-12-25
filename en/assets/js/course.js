@@ -1,4 +1,4 @@
-/* Interactive course widgets (PERF-1): progress tracker + completion
+/* Interactive course widgets: progress tracker + completion
    certificate, per-page feedback, audience wizard, and scored quiz.
    Extracted from the inline head include so the browser can cache it once and
    the RU/EN copies stay in sync. No dependencies, no backend — all state lives
@@ -32,7 +32,7 @@
     resume: "Continue", moduleWord: "Module", shareLinkedIn: "Share on LinkedIn",
     streakTitle: "Day streak studying the course"
   };
-  /* A11Y-4: honour prefers-reduced-motion — drop the bar's width animation. */
+  /* Honour prefers-reduced-motion — drop the bar's width animation. */
   var TRANS = (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) ? "" : "transition:width .3s;";
   function load() { try { var x = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(x) ? x : []; } catch (e) { return []; } }
   function save(a) { try { localStorage.setItem(KEY, JSON.stringify(a)); } catch (e) {} }
@@ -54,7 +54,7 @@
   function today() { return localDate(new Date()); }
   function yesterday() { var d = new Date(); d.setDate(d.getDate() - 1); return localDate(d); }
   function safeDate() { var d = get(DATEKEY); if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) { d = today(); set(DATEKEY, d); } return d; }
-  /* ENG-6: light day-streak nudge. Updates once per calendar day of activity. */
+  /* Light day-streak nudge. Updates once per calendar day of activity. */
   function updateStreak() {
     var d = get("ic-streak-date"), n = parseInt(get("ic-streak"), 10);
     if (isNaN(n) || n < 0) n = 0;
@@ -120,7 +120,7 @@
     return null;
   }
   function moduleNum(slug) { var m = slug.match(/module-0*(\d+)/); return m ? m[1] : ""; }
-  /* ENG-2: on the home page, offer returning learners a one-click jump back to
+  /* On the home page, offer returning learners a one-click jump back to
      their first unfinished module (or the certificate once everything is done).
      First-time visitors (nothing completed) see nothing — they use the normal
      "Start the course" button. */
@@ -194,7 +194,7 @@
   });
 })();
 
-/* Per-page "Was this page helpful?" feedback (BL-607). Client-side only, no
+/* Per-page "Was this page helpful?" feedback. Client-side only, no
    backend: stores the vote in localStorage and, on a thumbs-down, offers a
    one-click pre-filled GitHub issue for details. Language-aware. */
 (function () {
@@ -267,7 +267,7 @@
   });
 })();
 
-/* Audience segmentation wizard (BL-605). Renders into #ic-wizard-root on the
+/* Audience segmentation wizard. Renders into #ic-wizard-root on the
    audiences page: 3 questions route the reader to the right starting point.
    Client-side only, language-aware (RU has a Russia branch; EN does not). */
 (function () {
@@ -280,7 +280,7 @@
     rUS: "Основной курс", rUSd: "Курс написан для резидентов США — начните с быстрого старта и проходите модули по порядку.",
     rNon: "Раздел «Нерезиденты США»", rNond: "Вы инвестируете из-за пределов США — есть отдельный раздел про брокеров, налоги и форму W-8BEN.",
     rRu: "Раздел «Россияне»", rRud: "Для резидентов России есть отдельный раздел про санкционные ограничения и налоговую отчётность.",
-    ctaQuick: "Быстрый старт →", ctaCross: "Счета за границей или студенческая виза", ctaModules: "Все модули", ctaOpen: "Открыть раздел →"
+    ctaQuick: "Быстрый старт →", ctaCross: "Счета за границей или студенческая виза", ctaRuCit: "У меня гражданство РФ", ctaModules: "Все модули", ctaOpen: "Открыть раздел →"
   } : {
     heading: "Find your path",
     q1: "Do you live in the US?", q2: "",
@@ -296,7 +296,7 @@
   };
   var RESULTS = {
     us: { title: L.rUS, desc: L.rUSd, ctas: [ { t: L.ctaQuick, href: base + "/QUICKSTART/", primary: true }, { t: L.ctaModules, href: base + "/modules/" }, { t: L.ctaCross, href: base + "/CROSS-BORDER/" } ] },
-    nonres: { title: L.rNon, desc: L.rNond, ctas: [ { t: L.ctaOpen, href: base + "/NON-RESIDENTS/", primary: true } ] },
+    nonres: { title: L.rNon, desc: L.rNond, ctas: [ { t: L.ctaOpen, href: base + "/NON-RESIDENTS/", primary: true } ].concat(isRU ? [ { t: L.ctaRuCit, href: base + "/RUSSIA/" } ] : []) },
     russia: { title: L.rRu, desc: L.rRud, ctas: [ { t: L.ctaOpen, href: base + "/RUSSIA/", primary: true } ] }
   };
   function el(tag, css, text) {
@@ -369,7 +369,7 @@
   });
 })();
 
-/* Interactive scored quiz (BL-603). Renders into #ic-quiz-root from a JSON
+/* Interactive scored quiz. Renders into #ic-quiz-root from a JSON
    block <script id="ic-quiz-data">. Client-side scoring, no backend; stores the
    best score in localStorage. Questions come from the page JSON (already
    localized); only the chrome is language-aware. */
@@ -489,7 +489,7 @@
   });
 })();
 
-/* Pre-course path diagnostic (ENG-5). Renders into #ic-path-root: two questions
+/* Pre-course path diagnostic. Renders into #ic-path-root: two questions
    (experience + time) recommend the Express / Standard / Advanced learning path
    and deep-link it. Client-side, language-aware, keyboard-accessible. */
 (function () {
@@ -604,4 +604,14 @@
     }
     step1(false);
   });
+})();
+
+/* Language switch: the sidebar link opens the same page in the other language.
+   Pages without a translation keep the link to the home page. */
+(function () {
+  var other = location.pathname.indexOf("/ru/") !== -1 ? "en" : "ru";
+  var alt = document.querySelector('link[rel="alternate"][hreflang="' + other + '"]');
+  if (!alt) return;
+  var links = document.querySelectorAll('#site-nav a[href$="/investing-course/' + other + '/"]');
+  for (var i = 0; i < links.length; i++) links[i].href = alt.getAttribute("href");
 })();

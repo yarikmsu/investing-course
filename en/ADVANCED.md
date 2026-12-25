@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Advanced Strategies"
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 parent: "For Different Audiences"
 nav_order: 3
 description: "Tax-loss harvesting, Roth conversion, Estate planning"

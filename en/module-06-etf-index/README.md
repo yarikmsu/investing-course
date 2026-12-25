@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Module 6: ETFs"
+last_reviewed: 2026-12-25
 parent: "Course Modules"
 nav_order: 7
 description: "All about ETFs: VOO, VTI, QQQ, SPY. Model portfolios"
@@ -8,6 +9,8 @@ permalink: /module-06-etf-index/
 ---
 
 # Module 6: ETFs and Index Funds
+
+{% include reviewed.html %}
 
 > **IMPORTANT: This is educational material, not financial advice.**
 >
@@ -24,7 +27,7 @@ permalink: /module-06-etf-index/
 | | |
 |---|---|
 | **Level** | Intermediate |
-| **Time** | ~40 minutes |
+| **Time** | ~30 minutes |
 | **Prerequisites** | [Module 5](/investing-course/en/module-05-strategies/) |
 
 After completing this module, you'll be able to:
@@ -205,6 +208,8 @@ For niche ETFs:
    └── Consider distributions
 ```
 
+> 📖 Why a mutual fund can leave you a tax bill when you sold nothing: [Module 4, taxes](/investing-course/en/module-04-taxes/)
+
 ### 💰 Calculator: How Fees Eat Returns
 
 Investing **$10,000** for 30 years at 7% annual return:
@@ -235,13 +240,13 @@ According to [SPIVA (S&P Indices Versus Active)](https://www.spglobal.com/spdji/
 
 | Period | % of active funds that underperformed S&P 500 |
 |--------|-----------------------------------------------|
-| 1 year | ~60% |
-| 5 years | ~75% |
-| 10 years | ~85% |
-| 15 years | **~90%** |
-| 20 years | **~92%** |
+| 1 year | 79% |
+| 5 years | 89% |
+| 10 years | 86% |
+| 15 years | **90%** |
+| 20 years | **93%** |
 
-> The 15- and 20-year shares are as of year-end 2023. The one-year share varies a lot: 65% in 2024 and 79% in 2025.
+> Large-cap funds, as of year-end 2025. The one-year share varies a lot: it was 65% in 2024.
 
 ```
 Why this happens:

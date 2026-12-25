@@ -364,7 +364,8 @@ Since inception (1999): ~10% per year
    └── Top 10 = ~45% (vs ~39% for VOO)
 
 2. Technology dependence
-   └── ~55% in tech sector
+   └── ~55% in tech sector (~62% by Invesco's own
+       sector system, December 2026)
 
 3. High volatility
    ├── 2000-2002: dropped -83%; with dividends it

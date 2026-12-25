@@ -1,7 +1,7 @@
 ---
 layout: default
 title: TLDR
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 nav_order: 2
 description: "Весь курс за 5 минут"
 permalink: /TLDR/

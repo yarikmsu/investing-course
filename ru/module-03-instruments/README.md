@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Модуль 3: Инструменты"
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 parent: "📚 Модули курса"
 nav_order: 4
 description: "Акции, облигации, ETF, REITs"
@@ -27,7 +27,7 @@ permalink: /module-03-instruments/
 | | |
 |---|---|
 | **Уровень** | 🟡 Средний |
-| **Время изучения** | ~40 минут |
+| **Время изучения** | ~20 минут |
 | **Требуемые знания** | [Модуль 2](/investing-course/ru/module-02-stock-market/) |
 
 После прохождения этого модуля вы сможете:

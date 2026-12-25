@@ -1,12 +1,12 @@
 # Changelog
 
-Журнал существенных обновлений курса. / Log of significant course updates.
+Старый журнал, до мая 2026 года. Новые записи — в `ru/CHANGELOG.md` и `en/CHANGELOG.md`.
+/ Old log, up to May 2026. Newer entries are in `ru/CHANGELOG.md` and `en/CHANGELOG.md`.
 
 ## 2026-05 — Четырёхсторонний экспертный аудит (инвестор · CPA · FRM · IRS)
 
 Независимая ревизия курса с четырёх профессиональных позиций. 105 проверенных
-замечаний (каждое сверено с первоисточниками IRS/Treasury/закон). Полный отчёт:
-`FOUR-LENS-REVIEW-2026.md`. / Independent four-lens review; 105 verified findings.
+замечаний (каждое сверено с первоисточниками IRS/Treasury/закон). / Independent four-lens review; 105 verified findings.
 
 **Критические пробелы (добавлено):**
 - **PFIC / Form 8621** (NON-RESIDENTS): ирландские UCITS ETF становятся PFIC для
@@ -69,4 +69,4 @@
 
 ## Ранее / Earlier
 
-- **2026-01** — версия 3.0: лимиты 2025, AUM ETF, проверка ссылок (см. `IMPROVEMENT_PLAN.md`).
+- **2026-01** — версия 3.0: лимиты 2025, AUM ETF, проверка ссылок.

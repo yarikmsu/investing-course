@@ -57,6 +57,7 @@
 ### Проверка перед PR
 
 - [ ] Проверены орфография и грамматика
+- [ ] Проходят `python3 scripts/check-parity.py` и `python3 scripts/check-facts.py`
 - [ ] Ссылки работают
 - [ ] Формат соответствует остальным файлам
 - [ ] Добавлены дисклеймеры где нужно
@@ -117,6 +118,7 @@ When changing content:
 ### Pre-PR Checklist
 
 - [ ] Spelling and grammar checked
+- [ ] `python3 scripts/check-parity.py` and `python3 scripts/check-facts.py` pass
 - [ ] Links work
 - [ ] Format matches other files
 - [ ] Disclaimers added where needed

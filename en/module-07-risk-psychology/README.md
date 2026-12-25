@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Module 7: Risk & Psychology"
+last_reviewed: 2026-12-25
 parent: "Course Modules"
 nav_order: 8
 description: "Diversification, asset allocation, emotional control"
@@ -8,6 +9,8 @@ permalink: /module-07-risk-psychology/
 ---
 
 # Module 7: Risk Management and Investor Psychology
+
+{% include reviewed.html %}
 
 > **IMPORTANT: This is educational material, not financial advice.**
 >
@@ -885,10 +888,9 @@ Why it matters:
 ### The Cost of Panic: What the Data Shows
 
 Behavioral losses are not just a story. Per Morningstar's "Mind the Gap"
-study (2024 edition, the 10 years ended Dec 31, 2023), the average fund
-investor earned ~6.3% per year versus ~7.3% for the funds themselves — a
-gap of ~1.1 percentage points per year. The 2025 edition (through Dec 2024)
-puts it near ~1.2 pp. The cause is mistimed buying and selling (buying after
+study (2026 edition, the 10 years ended Dec 31, 2025), the average dollar
+in funds earned 8.7% per year versus 9.9% for the funds themselves — a gap
+of ~1.2 percentage points per year. The cause is mistimed buying and selling (buying after
 gains, selling after drops) — exactly what the illustrations below depict.
 
 > ℹ️ We cite Morningstar's estimate (~1-1.2 pp/yr), NOT the larger DALBAR

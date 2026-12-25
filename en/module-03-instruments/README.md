@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Module 3: Instruments"
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 parent: "Course Modules"
 nav_order: 4
 description: "Stocks, bonds, ETFs, REITs"
@@ -27,7 +27,7 @@ permalink: /module-03-instruments/
 | | |
 |---|---|
 | **Level** | Intermediate |
-| **Time** | ~40 minutes |
+| **Time** | ~20 minutes |
 | **Prerequisites** | [Module 2](/investing-course/en/module-02-stock-market/) |
 
 After completing this module, you'll be able to:

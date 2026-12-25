@@ -45,6 +45,15 @@ A log of significant course updates.
 - The "expenses × 25" rule ignores tax: an example with a Traditional IRA was added.
 - Tax-return checklist: forgotten forms, and when to pay if you extend.
 
+**Leftovers from earlier reviews:**
+- Quick Start warns non-residents before the first purchase: the US estate tax and the EU ban.
+- Module 4: who can own an account (joint, custodial, trust) and why pre-tax IRA money makes
+  part of a backdoor Roth taxable.
+- 17 more countries in the dividend rate table; Firstrade accepts residents of 27 countries.
+- Active funds against the index and the cost of bad timing: data through 2025.
+- The language switch opens the same page; learning paths and reference tables are links;
+  reading times match the length of the modules.
+
 ---
 
 ## 2026-12 — Experienced-investor review

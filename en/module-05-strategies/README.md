@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Module 5: Strategies"
+last_reviewed: 2026-12-25
 parent: "Course Modules"
 nav_order: 6
 description: "Passive investing, Buy and Hold, DCA"
@@ -8,6 +9,8 @@ permalink: /module-05-strategies/
 ---
 
 # Module 5: Investment Strategies
+
+{% include reviewed.html %}
 
 > **IMPORTANT: This is educational material, not financial advice.**
 >
@@ -24,7 +27,7 @@ permalink: /module-05-strategies/
 | | |
 |---|---|
 | **Level** | Intermediate |
-| **Time** | ~35 minutes |
+| **Time** | ~30 minutes |
 | **Prerequisites** | [Module 4](/investing-course/en/module-04-brokers-taxes/) |
 
 After completing this module, you'll be able to:

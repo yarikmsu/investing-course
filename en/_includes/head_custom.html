@@ -2,12 +2,12 @@
 <link rel="alternate" hreflang="en" href="{{ site.url }}/investing-course/en{{ page.url }}">
 <link rel="alternate" hreflang="ru" href="{{ site.url }}/investing-course/ru{{ page.url }}">
 <link rel="alternate" hreflang="x-default" href="{{ site.url }}/investing-course/en{{ page.url }}">
-{%- comment -%}Structured data for rich search results (SEO-1).{%- endcomment -%}
+{%- comment -%}Structured data for rich search results.{%- endcomment -%}
 {% include structured-data.html %}
-{%- comment -%}Privacy-friendly analytics (BL-601): GoatCounter — no cookies, no PII. Off unless `goatcounter_code` is set in _config.yml.{%- endcomment -%}
+{%- comment -%}Privacy-friendly analytics: GoatCounter — no cookies, no PII. Off unless `goatcounter_code` is set in _config.yml.{%- endcomment -%}
 {%- if site.goatcounter_code %}
 <script data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 {%- endif %}
 {%- comment -%}Interactive course widgets — progress/certificate, feedback, wizard, quiz.
-  Extracted to a cacheable, deferred asset (PERF-1); language-aware at runtime.{%- endcomment -%}
+  Extracted to a cacheable, deferred asset; language-aware at runtime.{%- endcomment -%}
 <script src="{{ '/assets/js/course.js' | relative_url }}" defer></script>

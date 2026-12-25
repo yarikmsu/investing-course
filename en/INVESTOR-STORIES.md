@@ -560,7 +560,7 @@ Odds of beating index   Low             Matches the index
 Suitable for            Professionals   Everyone
 
 Note: over long horizons the vast majority of active funds
-trail the index — per S&P Global SPIVA (US, year-end 2024),
+trail the index — per S&P Global SPIVA (US, year-end 2025),
 roughly 90% of active large-cap funds underperformed the
 S&P 500 over 15 years. A passive portfolio doesn't "guarantee
 success" — by design it matches the market's return (which has
