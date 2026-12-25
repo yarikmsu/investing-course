@@ -15,6 +15,7 @@ Special sections for investors with different status and experience levels.
 | Section | For Whom |
 |---------|----------|
 | **Non-US Residents** | Investors living outside the US |
+| **Ties to Two Countries** | People in the US with accounts abroad or on a student visa |
 | **Advanced Strategies** | Experienced investors ready for complex topics |
 
 ## How to Determine Your Status
@@ -27,6 +28,7 @@ Special sections for investors with different status and experience levels.
 ```
 Do you live in the US?
 ├── Yes → Main course (modules 1-8)
+│   └── Accounts abroad or an F/J/M/Q visa? → also "Ties to Two Countries"
 └── No
     ├── See the "Non-US Residents" section
     └── Want to go deeper? → "Advanced Strategies"

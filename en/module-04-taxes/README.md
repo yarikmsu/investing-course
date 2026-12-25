@@ -629,6 +629,8 @@ Schedule B:
 
 > 💡 **Practical tip:** Most tax software (TurboTax, H&R Block) imports 1099 automatically. Just enter your broker login, and data loads itself.
 
+> 🌍 **Live in the US but still have an account, deposit or fund abroad?** You need more forms, and a US broker won't remind you: **FBAR** if the year's highest balances of all your foreign accounts add up to more than $10,000, **Form 8938** for larger amounts and **Form 8621** for foreign funds. Penalties run to thousands of dollars even when no tax is due. On an F, J, M or Q visa the rules differ. Details: [Ties to Two Countries](/investing-course/en/CROSS-BORDER/).
+
 ### Reporting for Non-Residents
 
 ```

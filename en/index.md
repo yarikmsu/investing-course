@@ -97,6 +97,7 @@ Don't want to read the whole course? Start here:
 | [Glossary](./GLOSSARY/) | 100+ investment terms |
 | [**Advanced Strategies**](./ADVANCED/) | Tax-loss harvesting, Roth conversion, estate planning |
 | [For Non-US Residents](./NON-RESIDENTS/) | Investing from abroad |
+| [Ties to Two Countries](./CROSS-BORDER/) | You live in the US with accounts abroad, or came on a student visa |
 | [FAQ](./FAQ/) | Answers to 25 most common questions |
 | [TLDR](./TLDR/) | Brief summary of entire course |
 | [Exercises](./EXERCISES/) | Interactive assignments and goal simulator |

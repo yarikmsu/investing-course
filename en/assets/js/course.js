@@ -280,7 +280,7 @@
     rUS: "Основной курс", rUSd: "Курс написан для резидентов США — начните с быстрого старта и проходите модули по порядку.",
     rNon: "Раздел «Нерезиденты США»", rNond: "Вы инвестируете из-за пределов США — есть отдельный раздел про брокеров, налоги и форму W-8BEN.",
     rRu: "Раздел «Россияне»", rRud: "Для резидентов России есть отдельный раздел про санкционные ограничения и налоговую отчётность.",
-    ctaQuick: "Быстрый старт →", ctaModules: "Все модули", ctaOpen: "Открыть раздел →"
+    ctaQuick: "Быстрый старт →", ctaCross: "Счета за границей или студенческая виза", ctaModules: "Все модули", ctaOpen: "Открыть раздел →"
   } : {
     heading: "Find your path",
     q1: "Do you live in the US?", q2: "",
@@ -288,14 +288,14 @@
     rUS: "Main course", rUSd: "The course is written for US residents — start with the quick start and take the modules in order.",
     rNon: "Non-US Residents section", rNond: "You're investing from outside the US — there's a dedicated section on brokers, taxes, and the W-8BEN form.",
     rRu: "", rRud: "",
-    ctaQuick: "Quick start →", ctaModules: "All modules", ctaOpen: "Open the section →"
+    ctaQuick: "Quick start →", ctaCross: "Accounts abroad or a student visa", ctaModules: "All modules", ctaOpen: "Open the section →"
   };
   var STEPS = {
     start: { q: L.q1, opts: [ { t: L.yes, go: "us" }, { t: L.no, go: isRU ? "q2" : "nonres" } ] },
     q2: { q: L.q2, opts: [ { t: L.yes, go: "russia" }, { t: L.no, go: "nonres" } ] }
   };
   var RESULTS = {
-    us: { title: L.rUS, desc: L.rUSd, ctas: [ { t: L.ctaQuick, href: base + "/QUICKSTART/", primary: true }, { t: L.ctaModules, href: base + "/modules/" } ] },
+    us: { title: L.rUS, desc: L.rUSd, ctas: [ { t: L.ctaQuick, href: base + "/QUICKSTART/", primary: true }, { t: L.ctaModules, href: base + "/modules/" }, { t: L.ctaCross, href: base + "/CROSS-BORDER/" } ] },
     nonres: { title: L.rNon, desc: L.rNond, ctas: [ { t: L.ctaOpen, href: base + "/NON-RESIDENTS/", primary: true } ] },
     russia: { title: L.rRu, desc: L.rRud, ctas: [ { t: L.ctaOpen, href: base + "/RUSSIA/", primary: true } ] }
   };

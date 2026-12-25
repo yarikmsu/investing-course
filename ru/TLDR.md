@@ -158,6 +158,7 @@ BND  = Облигации США
 | Психология | [Модуль 7](/investing-course/ru/module-07-risk-psychology/) |
 | Все вопросы | [FAQ](/investing-course/ru/FAQ/) |
 | Для россиян | [RUSSIA](/investing-course/ru/RUSSIA/) |
+| Живу в США, счета за границей или студенческая виза | [CROSS-BORDER](/investing-course/ru/CROSS-BORDER/) |
 
 ---
 

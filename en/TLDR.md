@@ -157,6 +157,7 @@ Done! You're an investor. 🎉
 | Psychology | [Module 7](/investing-course/en/module-07-risk-psychology/) |
 | All questions | [FAQ](/investing-course/en/FAQ/) |
 | Non-residents | [NON-RESIDENTS](/investing-course/en/NON-RESIDENTS/) |
+| In the US with accounts abroad or a student visa | [CROSS-BORDER](/investing-course/en/CROSS-BORDER/) |
 
 ---
 
