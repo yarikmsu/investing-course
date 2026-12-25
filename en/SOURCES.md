@@ -224,13 +224,15 @@ Source: IRS.gov
 ├── 401(k): $24,500 (+ $8,000 if 50+)
 ├── IRA: $7,500 (+ $1,100 if 50+)
 ├── HSA: $4,400 individual / $8,750 family
-└── SEP IRA: lesser of $72,000 or 25% of income
+└── SEP IRA: lesser of $72,000 or 25% of compensation
+    (self-employed: about 20% of net earnings)
 
 2027 (Notice 2026-66; HSA from Rev. Proc. 2026-24):
 ├── 401(k): $25,500 (+ $8,500 if 50+)
 ├── IRA: $7,500 (+ $1,100 if 50+)
 ├── HSA: $4,500 individual / $9,000 family
-└── SEP IRA: lesser of $75,000 or 25% of income
+└── SEP IRA: lesser of $75,000 or 25% of compensation
+    (self-employed: about 20% of net earnings)
 
 Updates published October-November each year.
 Link: irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions

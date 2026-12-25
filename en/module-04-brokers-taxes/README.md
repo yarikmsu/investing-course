@@ -604,8 +604,9 @@ After owner's death (since 2020):
 > accountholder's own HSA. For a married couple to capture **both** catch-ups you
 > need **two separate HSAs**: the combined 2026 family ceiling is
 > $8,750+$1,000+$1,000=$10,750 (2027: $11,000), but the second spouse's $1,000 catch-up must go
-> into **their own** HSA. So a single HSA tops out at $9,750; $10,750 cannot sit
-> in one account.
+> into **their own** HSA. So a single HSA tops out at
+> $9,750 for 2026 ($10,000 for 2027); the couple's full $10,750 ($11,000) cannot
+> sit in one account.
 
 ### Roth IRA Income Limits
 
