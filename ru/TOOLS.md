@@ -104,7 +104,7 @@ permalink: /TOOLS/
 |------------|----------|
 | [smartasset.com/taxes](https://smartasset.com/taxes/income-taxes) | Налог на доход по штатам |
 | [nerdwallet.com/taxes](https://www.nerdwallet.com/taxes/tax-calculator) | Общий налоговый калькулятор |
-| [taxact.com/tools](https://www.taxact.com/tools) | Различные налоговые инструменты |
+| [taxact.com](https://www.taxact.com/tools/tax-bracket-calculator) | Калькулятор налоговой ставки |
 
 ### Другие полезные калькуляторы
 

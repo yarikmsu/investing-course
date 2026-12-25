@@ -14,3 +14,6 @@ _site/
 */vendor/
 */_site/
 */.jekyll-cache/
+
+# Кэш Python
+__pycache__/

@@ -1,0 +1,21 @@
+name: External links
+
+# Внешние ссылки проверяются раз в месяц, а не на каждый PR: чужой сайт
+# может временно не отвечать, и это не должно мешать публикации.
+on:
+  schedule:
+    - cron: "23 5 3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check external links
+        run: python3 scripts/check-external-links.py

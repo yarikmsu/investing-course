@@ -1,7 +1,7 @@
 # Verified 2026–2027 Tax Facts — single source of truth
 
 > Confirmed against primary IRS/Treasury sources via adversarial web verification (2026-05-30).
-> Edit agents: where a value here differs from `REMEDIATION-PLAN-2026.md`, **this file wins.**
+> Where a page differs from this file, **this file wins.**
 > 2026 figures were published by the IRS in Oct–Nov 2025.
 > 2027 figures were added on 2026-12-25 from the IRS documents themselves:
 > Notice 2026-66 (retirement plans), Rev. Proc. 2026-35 (brackets, capital gains,
@@ -65,6 +65,9 @@ Ordinary brackets, 2027 (Rev. Proc. 2026-35), upper limit of each bracket:
 | I bond rate, issued Nov 2026 – Apr 2027 | 5.51% (fixed 1.40%, semiannual inflation 2.04%) | TreasuryDirect |
 | HSA eligibility from 2026 | bronze and catastrophic exchange plans count as HDHPs | IRS Notice 2026-5 |
 | Investor return gap, 10 years to Dec 2025 | 8.7% vs 9.9% a year, ~1.2 pp | Morningstar, US Mind the Gap 2026 |
+| Active large-cap US funds that trailed the S&P 500 | 79% (1 year), 67% (3), 89% (5), 86% (10), 90% (15), 93% (20), year-end 2025 | S&P Dow Jones Indices, SPIVA U.S. Year-End 2025, Report 1a |
+| Firstrade international accounts | residents of 27 countries; $0 stocks, ETFs and options | firstrade.com help center |
+| Child's investment income taxed at the parents' rate | above $2,800 (2027) | Rev. Proc. 2026-35 ($1,400, doubled) |
 | Lump sum beat cost averaging | 68% of the time, global stocks, 1976–2022 | Vanguard, 2023 |
 | S&P 500 closes 1950–2026 | 8% of days a record, 31% within 2% of one | own calculation, Yahoo Finance |
 

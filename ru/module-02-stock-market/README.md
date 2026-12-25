@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Модуль 2: Фондовый рынок"
+last_reviewed: 2026-12-25
 parent: "📚 Модули курса"
 nav_order: 3
 description: "Биржи NYSE, NASDAQ. Индексы S&P 500, Dow Jones"
@@ -8,6 +9,8 @@ permalink: /module-02-stock-market/
 ---
 
 # Модуль 2: Фондовый рынок США
+
+{% include reviewed.html %}
 
 > ⚠️ **ВАЖНО: Это образовательный материал, а не финансовый совет.**
 >
@@ -24,7 +27,7 @@ permalink: /module-02-stock-market/
 | | |
 |---|---|
 | **Уровень** | 🟢 Новичок |
-| **Время изучения** | ~25 минут |
+| **Время изучения** | ~15 минут |
 | **Требуемые знания** | [Модуль 1](/investing-course/ru/module-01-introduction/) |
 
 После прохождения этого модуля вы сможете:

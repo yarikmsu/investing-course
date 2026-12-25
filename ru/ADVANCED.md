@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "🔴 Продвинутые стратегии"
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 parent: "🌍 Для разных аудиторий"
 nav_order: 4
 description: "Tax-loss harvesting, Roth conversion, Estate planning"
