@@ -206,7 +206,7 @@ Don't transfer everything at once:
 
 > 🌍 **Not a US resident? Read [For Non-US Residents](/investing-course/en/NON-RESIDENTS/) before you buy VTI.** If you die owning more than $60,000 of US ETFs, your heirs may owe up to 40% US estate tax. Many non-residents buy Irish (UCITS) ETFs instead, such as VUAA or VWRA. In the EU and the UK, brokers usually don't sell US ETFs to ordinary investors at all.
 >
-> **US citizen or Green Card holder living abroad?** None of this is for you. The US taxes foreign funds such as VUAA harshly (PFIC rules), so don't buy them. Read [Ties to Two Countries](/investing-course/en/CROSS-BORDER/).
+> **US citizen or Green Card holder living abroad?** The $60,000 limit and the Irish ETFs are not for you: the US taxes foreign funds such as VUAA harshly (PFIC rules). The EU and UK block on US ETFs does affect you, so ask a US broker in advance whether it serves clients in your country. Read [Ties to Two Countries](/investing-course/en/CROSS-BORDER/).
 
 **For absolute beginners — one ETF:**
 
