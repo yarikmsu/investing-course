@@ -85,6 +85,18 @@ Ordinary brackets, 2027 (Rev. Proc. 2026-35), upper limit of each bracket:
 | ACA premium tax credit | nothing above 400% of the poverty line since 2026, no repayment cap; 2027 coverage uses 2026 guidelines: $15,960 × 4 = **$63,840** for one, $21,640 × 4 = **$86,560** for two | IRS, premium tax credit Q&A; HHS poverty guidelines |
 | AMT 2027 | exemption $93,000 single / $144,700 MFJ; shrinks 50¢ per $1 above $515,950 / $1,031,900; gone at $701,950 / $1,321,300; 26% up to $252,500, then 28% | Rev. Proc. 2026-35 §3.11 |
 | Form 1099-B boxes | 1b = date acquired, 1c = date sold, 1d = proceeds, 1e = basis, 1g = wash sale loss disallowed | IRS, Form 1099-B instructions |
+| Exit tax (§877A) | average tax above $211,000 (2026) / $218,000 (2027), net worth ≥ $2 million, or no 5-year certification on Form 8854; exclusion $910,000 / $940,000; Green Card holders: 8 of the last 15 tax years; a treaty residence claim counts as expatriation; IRA deemed distributed; $10,000 penalty for not filing Form 8854; exit-tax basis at least the value on the day residency began | Form 8854 instructions; Rev. Proc. 2026-35 |
+| Basis on arrival in the US | original cost, no reset (general rule, IRC §1012); no IRS page says it for immigrants directly | IRC §1012; contrast with Form 8854 instructions |
+| Dual-status year | no standard deduction, no joint return unless both spouses choose resident status for the whole year | IRS Pub. 519, ch. 1 and 6 |
+| Nonresident's US bond interest | portfolio interest exempt; no 30% on "interest-related dividends" a US fund designates | IRS Pub. 519 |
+| HSA eligibility | limit is zero from the first month of Medicare, retroactive coverage included; stop 6 months before applying for Medicare or Social Security; a general-purpose health FSA blocks contributions | IRS Pub. 969; medicare.gov |
+| Saver's Match, from 2027 | 50% of the first $2,000; full up to MAGI $20,500 / $30,750 HoH / $41,000 MFJ; zero at $35,500 / $53,250 / $71,000; age 18+, not a full-time student or dependent; not paid into a Roth; claimed on Form 8880-A with the 2027 return | Notice 2026-48; IRS Saver's Match page |
+| Trump Account $1,000 | US citizen with an SSN born 2025–2028; must be requested on Form 4547 even if the Treasury opened the account (automatic since Oct 1, 2026) | IRS, Trump Accounts page |
+| Domestic-abuse distribution cap | $10,500 (2026), **$10,900** (2027) | Notice 2026-66 |
+| RMD while still working | April 1 after the later of the year you reach 73 or retire from that employer; not for 5% owners, not for IRAs | IRS Pub. 575 |
+| Wash sale, fewer shares rebought than sold | only the matching number of shares loses the deduction | Reg. §1.1091-1(c) |
+| Ireland, exit tax on EU funds | 38% (2026) → **35%** from January 1, 2027; deemed disposal every 8 years stays | Finance (No. 2) Bill 2026, reported signed December 22, 2026; seen in law-firm summaries, final Act text not opened |
+| UK, accumulating funds | reportable income taxed yearly even if not paid out; non-reporting fund gains taxed as income | HMRC helpsheet HS265 |
 | W-8BEN validity | through December 31 of the third calendar year after signing | IRS, Form W-8BEN instructions |
 
 ## Contribution & account limits (2025–2026)

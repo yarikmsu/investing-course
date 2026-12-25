@@ -34,6 +34,17 @@ A log of significant course updates.
   in Investor Stories, rebalancing in Module 6.
 - MLP payouts are not dividends; the 4% rule describes US history, not a guarantee.
 
+**What was missing:**
+- Moving to or from the US: old gains, the arrival year, the exit tax — Part 3 of
+  [Ties to Two Countries](/investing-course/en/CROSS-BORDER/).
+- Non-residents: US bond interest is usually free of the 30% tax; the UK, Germany and
+  Ireland tax accumulating funds before you sell.
+- Automatic purchases and 401(k) contributions can trigger a wash sale too.
+- An HSA doesn't mix with Medicare or a regular FSA; the Saver's Match from 2027; the
+  $1,000 for a Trump Account.
+- The "expenses × 25" rule ignores tax: an example with a Traditional IRA was added.
+- Tax-return checklist: forgotten forms, and when to pay if you extend.
+
 ---
 
 ## 2026-12 — Experienced-investor review

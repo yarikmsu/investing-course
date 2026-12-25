@@ -477,6 +477,9 @@ RMD (Required Minimum Distributions):
 ├── From 2033: age 75
 ├── Penalty for missing: 25% (was 50%)
 ├── Can correct within 2 years → 10%
+├── Still working at 73? RMDs from THAT employer's 401(k) can wait
+│   until you retire, unless you own more than 5% of the company
+│   or the plan says otherwise. IRAs have no such delay
 └── Roth 401(k) — NO more RMD!
 
 A missed RMD — how to handle it (Form 5329, Part IX):
@@ -509,6 +512,8 @@ New opportunities:
 ├── Student loan payments = employer match eligible
 ├── Emergency savings account in 401(k)
 ├── 529 → Roth IRA (up to $35,000, after 15 years)
+├── Saver's Match from 2027: up to $1,000 a year on a low income,
+│   claimed on Form 8880-A
 └── Retirement for part-time workers (500+ hours)
 ```
 
@@ -1098,8 +1103,8 @@ QCD (Qualified Charitable Distribution):
 └── Better than withdrawal + donation
 
 Appreciated Stock Donation:
-├── Donate stocks with large gains
-├── Deduction = market value
+├── Donate stocks with large gains, held MORE than 1 year
+├── Deduction = market value (1 year or less: only what you paid)
 ├── Avoid capital gains tax
 ├── Charity sells tax-free
 └── Win-win situation

@@ -341,6 +341,7 @@ Voice of panic:
 5. Tax-loss harvesting
    ├── Sold losing positions
    ├── Immediately bought similar but not identical ETFs (wash-sale rule)
+├── Sent new contributions to the new ETFs, turned off DRIP in the old
    └── $15,000 loss: first against gains, then up to $3,000 a year
        against ordinary income, the rest carries forward
 

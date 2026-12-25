@@ -480,6 +480,8 @@ cFIREsim:
 
 > ⚠️ **4% is not a guarantee — it's a guideline.** The rule comes from historical US-market backtests (the Trinity study and William Bengen's work) and assumes a ~30-year horizon. It is vulnerable to sequence-of-returns risk (a steep drop in the early withdrawal years). More cautious modern estimates land around 3.3–3.7%, and non-US (global) historical data showed higher failure rates.
 >
+> The formula also ignores tax: if your savings are in a Traditional IRA or 401(k), you need more: about 14% for a single person who spends $80,000 a year. Example in the [FAQ, question 23](/investing-course/en/FAQ/).
+>
 > 📖 More: [ADVANCED](/investing-course/en/ADVANCED/)
 
 ### Free Tracking Apps

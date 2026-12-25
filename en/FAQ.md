@@ -422,8 +422,8 @@ Example:
    30 days before or after the sale (a 61-day window).
    This includes purchases in your IRA/Roth or a spouse's account,
    and DRIP reinvestments — pause DRIP on a fund you are tax-loss
-   harvesting. Use a similar-but-not-identical ETF (e.g., VOO ↔ VTI)
-   for the replacement.
+   harvesting, and stop automatic purchases of it. Use a
+   similar-but-not-identical ETF (e.g., VOO ↔ VTI) instead.
 ```
 
 ---
@@ -562,6 +562,8 @@ How much you need:
 + Social Security (for US residents)
 + Other income sources
 ```
+
+> ⚠️ **This target is before tax.** Money from a Traditional IRA or 401(k) is taxed when you take it out. To spend $80,000 a year from such accounts alone, a single person has to withdraw about $91,200 (2026 federal rates), so the target is about $2,280,000, not $2,000,000. A couple filing jointly needs about $2,150,000. A Roth has no such tax, and in a taxable account you pay only on the gain.
 
 ---
 
