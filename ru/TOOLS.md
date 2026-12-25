@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Инструменты
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 parent: "📖 Справочники"
 nav_order: 3
 description: "Калькуляторы, брокеры и ресурсы инвестора"
@@ -44,8 +44,8 @@ permalink: /TOOLS/
 | **Fidelity** | $0 | $0 | Отличная поддержка, fractional shares |
 | **Charles Schwab** | $0 | $0 | Широкий выбор, банковские услуги |
 | **Vanguard** | $0 | $0 | Создатели индексного инвестирования |
-| **Robinhood** | $0 | $0 | Простой интерфейс (для начинающих) |
-| **M1 Finance** | $0 | $100 | Автоматическая ребалансировка |
+| **Robinhood** | $0 | $0 | Простой интерфейс (⚠️ см. ниже) |
+| **M1 Finance** | $0 за сделки; $3/мес при балансе < $10,000 | $100 | Автоматическая ребалансировка |
 
 ```
 Рекомендация для новичков:
@@ -67,11 +67,11 @@ permalink: /TOOLS/
 |--------|--------|-------------|
 | **Interactive Brokers** | 200+ стран | Главный выбор для нерезидентов |
 | **Saxo Bank** | Европа, Азия | Европейский брокер |
-| **eToro** | 100+ стран | Социальный трейдинг |
+| **eToro** | 100+ стран | Социальный трейдинг; ⚠️ часть продуктов — CFD, а не сами бумаги |
 
 ```
 Рекомендация для нерезидентов:
-└── Interactive Brokers — единственный серьёзный выбор
+└── Interactive Brokers — основной выбор
     ├── Низкие комиссии
     ├── Доступ ко всем рынкам
     └── W-8BEN онлайн
@@ -87,7 +87,7 @@ permalink: /TOOLS/
 |------------|----------|
 | [investor.gov/calculator](https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator) | Официальный калькулятор SEC |
 | [nerdwallet.com/calculator](https://www.nerdwallet.com/calculator/compound-interest-calculator) | Простой и наглядный |
-| [bankrate.com](https://www.bankrate.com/calculators/savings/compound-savings-calculator.aspx) | С визуализацией |
+| [bankrate.com](https://www.bankrate.com/banking/savings/compound-savings-calculator/) | С визуализацией |
 
 ### Пенсионные калькуляторы
 
@@ -205,7 +205,7 @@ permalink: /TOOLS/
 | Источник | Описание | |
 |----------|----------|:-:|
 | [tradingview.com](https://www.tradingview.com) | Графики и технический анализ | 💰 |
-| [stockcharts.com](https://stockcharts.com) | Профессиональные графики | 💰 |
+| [chartschool.stockcharts.com](https://chartschool.stockcharts.com/) | Справочник по графикам | 🆓 |
 | [macrotrends.net](https://www.macrotrends.net) | Долгосрочные тренды | 🆓 |
 | [fred.stlouisfed.org](https://fred.stlouisfed.org) | Экономические данные ФРС | 🆓 |
 
@@ -240,7 +240,7 @@ permalink: /TOOLS/
 
 | Ресурс | Описание | |
 |--------|----------|:-:|
-| [tinkoff.ru/invest/education](https://www.tinkoff.ru/invest/education/) | Курсы от Тинькофф | 🆓 |
+| [tbank.ru/invest/education](https://www.tbank.ru/invest/education/) | Курсы от Т-Банка (бывший Тинькофф) | 🆓 |
 | [smart-lab.ru](https://smart-lab.ru) | Блоги и аналитика | 🆓 |
 | [banki.ru](https://www.banki.ru) | Финансовый портал | 🆓 |
 
@@ -362,8 +362,7 @@ permalink: /TOOLS/
 Рекомендуемые:
 ├── Fidelity — полнофункциональное
 ├── Schwab — надёжное
-├── Interactive Brokers — для продвинутых
-└── Robinhood — простое (для начала)
+└── Interactive Brokers — для продвинутых
 
 Совет: используйте приложение своего брокера,
 не множьте сущности.

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Checklists
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 parent: "Practice"
 nav_order: 2
 description: "6 checklists for every stage of investing"
@@ -37,7 +37,7 @@ permalink: /CHECKLISTS/
 ### Financial Foundation
 
 ```
-□ No credit card debt (or rate < 10%)
+□ No credit card debt
 □ No other high-interest debt (> 7%)
 □ Emergency fund established
    □ Minimum 3 months of expenses
@@ -115,7 +115,7 @@ Selection criteria (verify):
 
 ```
 □ Passport or driver's license
-□ SSN (for US residents)
+□ SSN or ITIN (for US residents)
 □ Proof of address
 □ Bank account for funding
 □ Email address
@@ -155,7 +155,8 @@ Selection criteria (verify):
 □ Indicated correct country of tax residence
 □ Verified applicable dividend tax rate
 □ Saved a copy of the form
-□ Set reminder to update in 3 years
+□ Set reminder to update by the end of the third
+  calendar year after signing
 ```
 
 ---
@@ -235,7 +236,7 @@ Selection criteria (verify):
 ```
 □ Closed brokerage app
 □ Took 10 deep breaths
-□ Reminded myself: "This is temporary"
+□ Reminded myself: "My plan allows for drops like this"
 □ Re-read my investment plan
 ```
 
@@ -243,7 +244,9 @@ Selection criteria (verify):
 
 ```
 □ My investment horizon: ____ years
-   → If > 5 years: the drop doesn't matter
+   → If > 10 years: the drop is no reason to change the plan
+   → If 5-10 years: check your bond share, recoveries
+     since 1970 have taken up to 7.5 years
 
 □ Do I need this money in the next year?
    □ NO → Don't sell!
@@ -288,8 +291,7 @@ Remind yourself:
 
 ```
 If drop > 10%:
-□ Check if there are free funds to buy
-□ Consider an extra purchase "on sale"
+□ Nothing special: keep contributing as planned
 
 If drop > 20%:
 □ Check stock/bond ratio
@@ -297,10 +299,10 @@ If drop > 20%:
 □ Write down thoughts and emotions (useful for future)
 
 If drop > 30%:
-□ This is rare! (2008, 2020)
+□ This is rare: 1968-70, 1973-74, 1987, 2000-02, 2007-09, 2020
 □ All above actions +
-□ Consider maximum IRA/401(k) contributions
-□ Remember: these are the best buying opportunities
+□ Check that your emergency fund is intact
+□ DON'T invest the emergency fund and DON'T borrow to buy
 ```
 
 ### Mantras for Crisis
@@ -366,7 +368,8 @@ Current allocation:
 
 □ Has my risk tolerance changed?
    □ Panicked during drops → Fewer stocks
-   □ Wanted more stocks during drops → More stocks
+   □ Wanted more stocks during drops → More stocks, only if your
+     horizon and income allow it
    □ Everything is fine → Continue
 ```
 

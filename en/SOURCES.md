@@ -62,33 +62,35 @@ Research: "The Case for Low-Cost Index-Fund Investing"
 
 Key findings:
 ├── Low costs are the best predictor of future returns
-├── Each 1% in fees = ~25% capital loss over 35 years
+├── Each 1% in fees = ~28% capital loss over 35 years (at 7% a year)
 ├── Active funds on average lag by their fee amount
 └── Simple portfolios work as well as complex ones
 
-Source: corporate.vanguard.com/content/corporatesite/us/en/corp/articles/research.html
 ```
 
 ```
 Research: "Putting a value on your value"
 
 On the value of financial planning:
-├── Advisor's Alpha = ~3% additional return
+├── Advisor's Alpha = up to ~3% a year, but not every year (Vanguard's estimate)
 ├── Main contribution: behavioral coaching
 ├── Importance: asset allocation, rebalancing
 └── Preventing emotional mistakes
 
-Source: advisors.vanguard.com/insights/article/IWE_ReijsM
+Source: advisors.vanguard.com/advisors-alpha
 ```
 
 ### Morningstar Research
 
 ```
-Research: "Mind the Gap" (2025 edition, through December 2024)
+Research: "Mind the Gap" (2026 edition, through December 2025)
 
 Behavioral costs for investors:
-├── Average investor lags their funds by ~1.2 pp per year
-├── Reason: buying at peaks, selling at bottoms
+├── The average dollar in funds earned 8.7% a year against 9.9% for the
+│   funds themselves over 10 years: a gap of ~1.2 pp per year
+├── Reason: poorly timed purchases and sales
+├── This is disputed: a 2026 Financial Analysts Journal paper puts the
+│   cost of bad timing far lower, at about 0.1% a year
 ├── Especially notable in volatile categories
 └── Discipline and long-term focus are critical
 
@@ -113,7 +115,7 @@ Source: morningstar.com/articles/752485/fund-fees-predict-future-success-or-fail
 
 ### John C. Bogle (1929-2019)
 
-Founder of Vanguard, creator of the first index fund.
+Founder of Vanguard, creator of the first index fund for individual investors (1976).
 
 | Book | Year | Key Idea |
 |------|------|----------|
@@ -133,7 +135,7 @@ Key quotes:
 
 ### Burton G. Malkiel
 
-Princeton professor, author of efficient market theory.
+Princeton professor who popularized the efficient market hypothesis (its author is Eugene Fama).
 
 | Book | Year | Key Idea |
 |------|------|----------|

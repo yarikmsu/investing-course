@@ -111,8 +111,8 @@ Fill in the table:
 | ⚠️ **Bad** | Personal loans | 10-20% | Pay off first! |
 | ⚠️ **Bad** | Payday loans | 100%+ | Pay off immediately! |
 | ⚠️ **Bad** | Auto loan (expensive car) | 8-15% | Pay off or sell |
-| 🟡 **Neutral** | Student loans | 5-8% | Pay on schedule |
-| 🟡 **Neutral** | Auto loan (affordable car) | 5-10% | Pay on schedule |
+| 🟡 **Neutral** | Student loans | 5-8% | Below 7%: on schedule. From 7%: after the match, pay off early |
+| 🟡 **Neutral** | Auto loan (affordable car) | 5-10% | Below 7%: on schedule. From 7%: after the match, pay off early |
 | ✅ **Acceptable** | Mortgage | 3-7% | Can invest in parallel |
 | ✅ **Acceptable** | Business loan | 5-10% | If profitable |
 
@@ -168,6 +168,10 @@ Conclusion: Paying off 20% debt = a guaranteed
 │   (free money — don't miss it!)
 └── Debt interest rate < 6-7%
 
+🟡 MATCH FIRST, THEN THE DEBT:
+└── Rate 7-10%: paying it off earns about what stocks
+    are expected to, but without the risk
+
 ✗ CANNOT invest if:
 ├── Have credit card debt
 ├── Debt interest rate > 10%
@@ -220,7 +224,7 @@ MAXIMUM: 12 months of expenses
 
 ```
 ✓ SUITABLE:
-├── High-Yield Savings Account (HYSA) — ~3.5-4.3% APY (check current rates)
+├── High-Yield Savings Account (HYSA) — best rates ~4-4.5% APY in December 2026 (check)
 ├── Money Market Account
 ├── Short-term Treasury Bills
 └── Savings account at a reliable bank
@@ -301,6 +305,9 @@ KNOWLEDGE:
 ### Test Results
 
 ```
+⚠️ Check questions 1, 2 and 5 first (debt, emergency fund, horizon).
+Even one "No" means start there, even with 9 points.
+
 9-10 points: ✅ YOU'RE READY!
 You can start investing.
 Proceed to the Quick Start guide.
@@ -355,11 +362,11 @@ Budgeting:
 └── Simple spreadsheet in Excel/Google Sheets — free
 
 Debt payoff:
-├── unbury.me — payoff calculator
+├── undebt.it — payoff calculator
 └── Envelope method for expense control
 
 Emergency fund:
-├── HYSA: Marcus, Ally, Discover
+├── HYSA: Marcus, Ally
 └── Automatic transfers at any bank
 ```
 
@@ -440,7 +447,7 @@ Emergency fund:
 
 ### Calculators
 
-- [unbury.me](https://unbury.me/) — debt payoff calculator
+- [undebt.it](https://undebt.it/) — debt payoff calculator
 - [NerdWallet Emergency Fund Calculator](https://www.nerdwallet.com/article/banking/emergency-fund-calculator) — emergency fund sizing
 
 ---

@@ -43,7 +43,7 @@ After completing this module, you'll be able to:
 - World's largest exchange
 - Founded in 1792
 - Located on Wall Street, New York
-- Trades major companies: Berkshire Hathaway, Johnson & Johnson, Walmart
+- Trades major companies: Berkshire Hathaway, Johnson & Johnson, JPMorgan Chase
 - Symbol: white facade with columns
 
 #### NASDAQ
@@ -97,6 +97,11 @@ After completing this module, you'll be able to:
 | Pre-market | 4:00 AM - 9:30 AM | Lower liquidity |
 | Regular | 9:30 AM - 4:00 PM | Main trading session |
 | After-hours | 4:00 PM - 8:00 PM | Lower liquidity |
+| Overnight | 9:00 PM - 4:00 AM | Lowest liquidity |
+
+> ℹ️ Nasdaq and NYSE Arca launched the overnight session on December 6, 2026: trading now
+> runs 23 hours a day, 5 days a week, if your broker supports it. A long-term investor
+> doesn't need it: spreads are wider at night. Buy during the regular session.
 
 ### Market Holidays (Exchange Closed)
 
@@ -120,7 +125,8 @@ For Pacific Time (PT):
 - Market opens: 6:30 AM PT
 - Market closes: 1:00 PM PT
 
-Daylight saving time may shift the schedule by 1 hour.
+Outside the US, the schedule can shift by 1 hour when the US
+changes its clocks (March and November).
 ```
 
 ---
@@ -129,7 +135,8 @@ Daylight saving time may shift the schedule by 1 hour.
 
 ### S&P 500
 
-Index of 500 largest American companies.
+Index of 500 large American companies. A committee picks them: size alone is
+not enough, a company must also be profitable.
 
 ```
 Characteristics:
@@ -246,9 +253,8 @@ Buy/sell at specified price or better.
 Becomes market order when specified price is reached.
 
 ```
-Used for:
-├── Limiting losses (Stop-Loss)
-└── Locking in profits (Take-Profit)
+Used for limiting losses (Stop-Loss).
+Profits are locked in with a limit order (Take-Profit).
 ```
 
 > ⚠️ Stop-Loss and Take-Profit are market-timing tools that work against a long-term buy-and-hold strategy. A stop-loss can knock you out of a position on a temporary dip right before the market recovers. A passive index investor doesn't need them.

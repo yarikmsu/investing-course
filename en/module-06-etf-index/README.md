@@ -239,7 +239,9 @@ According to [SPIVA (S&P Indices Versus Active)](https://www.spglobal.com/spdji/
 | 5 years | ~75% |
 | 10 years | ~85% |
 | 15 years | **~90%** |
-| 20 years | **~95%** |
+| 20 years | **~92%** |
+
+> The 15- and 20-year shares are as of year-end 2023. The one-year share varies a lot: 65% in 2024 and 79% in 2025.
 
 ```
 Why this happens:

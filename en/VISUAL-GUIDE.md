@@ -75,21 +75,21 @@ $10,000 × 30 years × 3% difference = almost $100,000!
 Investor A: started at 25, $200/mo until 35 (10 years)
 Investor B: started at 35, $200/mo until 65 (30 years)
 
-Both at 8% annually:
+Both at 7% annually:
 
                         Investor A      Investor B
 Invested:               $24,000         $72,000
-Value at 65:            $400,000        $298,000
+Value at 65:            $281,000        $244,000
 
 Investor A invested 3X LESS,
 but accumulated MORE thanks to early start!
 
 Visually:
-Investor A: ▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ → $400k
+Investor A: ▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ → $281k
             ↑ investing     ↑ money works on its own
             25              35                       65
 
-Investor B: ░░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ → $298k
+Investor B: ░░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ → $244k
                       ↑ started late, catching up
                       35                            65
 ```
@@ -165,9 +165,9 @@ Lump sum captures all the growth
 ### Historically: Lump Sum vs DCA
 
 ```
-Vanguard study (US, 1926-2011):
+Vanguard study (global stocks, 1976-2022):
 
-In roughly two-thirds of cases (~67%) lump sum beat DCA;
+In roughly two-thirds of cases (68%) lump sum beat DCA;
 in about one-third DCA came out ahead
 
 BUT! The average gap in ending wealth is small (~2%),
@@ -191,18 +191,18 @@ Conclusion:
 Expense      Final           Lost to
 Ratio        Amount          Fees
 ─────────────────────────────────────────
-0.03%        $756,000        $5,000      ← VTI, VOO
-0.10%        $744,000        $17,000
-0.50%        $678,000        $83,000     ← Average mutual fund
-1.00%        $614,000        $147,000    ← Active funds
-1.50%        $556,000        $205,000
+0.03%        $754,800        $6,400      ← VTI, VOO
+0.10%        $740,200        $21,100
+0.50%        $661,400        $99,800     ← Typical mutual fund
+1.00%        $574,300        $186,900    ← Active funds
+1.50%        $498,400        $262,800
 
 Difference between 0.03% and 1%:
 
-0.03%: ████████████████████████████████████████████████ $756k
-1.00%: ███████████████████████████████████████░░░░░░░░░ $614k
+0.03%: ████████████████████████████████████████████████ $755k
+1.00%: █████████████████████████████████████░░░░░░░░░░░ $574k
                                               ↑
-                                         $142,000 lost!
+                                         $180,500 lost!
 ```
 
 ### Expense Ratio of Popular ETFs
@@ -216,18 +216,18 @@ SCHD            0.06%               ~$1,097
 QQQ             0.18%               ~$3,280
 SPY             0.09%               ~$1,646
 ──────────────────────────────────────────────────────
-Average         0.50%               ~$9,050
+Average         0.50%               ~$9,000
 mutual fund
 ──────────────────────────────────────────────────────
-Active          1.00%               ~$17,850
+Active          1.00%               ~$17,630
 fund
 
 Savings over 30 years (VTI vs 1% active fund):
 
-VTI:    ████████████████████████████████████████ $756k
-Active: █████████████████████████████████░░░░░░░ $614k
+VTI:    ████████████████████████████████████████ $755k
+Active: ██████████████████████████████░░░░░░░░░░ $574k
                                          ↑
-                                    DIFFERENCE $142k
+                                    DIFFERENCE $181k
 ```
 
 ---
@@ -343,7 +343,8 @@ SYSTEMATIC RISK (cannot be eliminated):
 │ ● Geopolitical events                    │
 │ ● Pandemics                              │
 │                                          │
-│ Solution: long-term horizon              │
+│ What helps: bonds, stocks from several   │
+│ countries, a 10+ year horizon            │
 └──────────────────────────────────────────┘
 ```
 
@@ -378,14 +379,15 @@ Good diversification:
 ### The Largest S&P 500 Drops Since 1970
 
 ```
-Crisis              Drop       Recovery          Growth After
+Crisis              Drop       Recovery          Growth from Low
 ────────────────────────────────────────────────────────────
-1973-74 (oil)       -48%       7.5 years         +70% in 5 yrs
-1987 (Black Monday) -34%       2 years           +96% in 5 yrs
+1973-74 (oil)       -48%       7.5 years         +76% in 5 yrs
+1980-82 (rates)     -27%       2 years           +225% in 5 yrs
+1987 (Black Monday) -34%       2 years           +93% in 5 yrs
 2000-02 (dot-com)   -49%       7 years           +101% in 5 yrs
 2008-09 (financial) -57%       5.5 years         +178% in 5 yrs
-2020 (COVID)        -34%       6 months          +77% in 3 yrs
-2022 (inflation)    -25%       2 years           +46% in 1.5 yrs
+2020 (COVID)        -34%       6 months          +76% in 3 yrs
+2022 (inflation)    -25%       2 years           +43% in 1.5 yrs
 
 Conclusion: the US market has recovered every time,
 but the wait from peak to new high ran
@@ -400,7 +402,7 @@ from 6 months to 7.5 years
 ### Visualization of Drops and Recoveries
 
 ```
-S&P 500: from ~17 (1950) to ~5,900 (end 2024)
+S&P 500 in points, not to scale: from ~17 (1950) to ~5,900 (end 2024)
 
          │                                        ╭──────
 $4000    │                                   ╭────╯
@@ -527,7 +529,7 @@ TAXABLE ACCOUNT (regular brokerage):
 │      ↓              ↓                 ↓              │
 │ Taxes          Taxes on         Taxes on             │
 │ paid           dividends        profit               │
-│                annually         (LTCG 15%)           │
+│                annually         (LTCG 0/15/20%)      │
 └──────────────────────────────────────────────────────┘
 
 TRADITIONAL IRA/401(k):
@@ -554,7 +556,7 @@ ROTH IRA:
 ```
 $10,000 profit — how much remains after taxes?
 
-SHORT-TERM (< 1 year):
+SHORT-TERM (1 year or less):
 ├── Taxed as ordinary income
 ├── Rate 22-37% (depends on income)
 ├── At 24%: $10,000 - $2,400 = $7,600
@@ -581,8 +583,11 @@ STEP 1: Sell VTI at $1,500 loss
 STEP 2: Immediately buy VOO (similar ETF, different index)
 STEP 3: $1,500 loss reduces taxes
 
-Tax savings (at 24% rate):
-$1,500 × 24% = $360 savings
+Tax savings (24% rate, loss against ordinary income):
+$1,500 × 24% = $360 now
+
+This is mostly a deferral: VOO's basis is lower ($8,500), so the
+tax on a future sale will be higher.
 
 ⚠️ Important: cannot buy "substantially identical"
    asset 30 days before or after (Wash Sale Rule)
@@ -606,7 +611,7 @@ r = annual return (decimal)
 n = number of years
 
 Example:
-$10,000 × (1 + 0.10)^20 = $67,275
+$10,000 × (1 + 0.07)^20 = $38,697
 ```
 
 ### Regular Investment Calculator (formula)
@@ -618,8 +623,8 @@ PMT = monthly contribution
 r = monthly return (annual / 12)
 n = number of months
 
-Example ($500/mo, 10%, 20 years):
-$500 × [((1 + 0.00833)^240 - 1) / 0.00833] = $382,846 (payments at start of month)
+Example ($500/mo, 7%, 20 years, payments at month end):
+$500 × [((1 + 0.07/12)^240 - 1) / (0.07/12)] = $260,463
 ```
 
 ### Online Tools
@@ -655,7 +660,7 @@ Recommended calculators:
 │                                                             │
 │  Rebalancing: once a year or when deviation >5%             │
 │                                                             │
-│  LTCG tax: 15% (hold > 1 year)                              │
+│  LTCG tax: 0/15/20% (hold > 1 year)                         │
 │                                                             │
 │  401(k) limit 2027: $25,500 (+$8,500 if 50+)                │
 │  IRA limit 2026/2027: $7,500 (+$1,100 if 50+)               │
