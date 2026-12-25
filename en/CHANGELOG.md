@@ -25,6 +25,15 @@ A log of significant course updates.
   tax-gain harvesting example now respects that limit.
 - How to fix an excess IRA contribution, and why a Roth conversion can't be undone.
 
+**Wrong statements and examples:**
+- Form 1099-B: Box 1b is the purchase date and Box 1c the sale date (they were swapped).
+- W-8BEN: the treaty rate is most often 15% and depends on the country; the form is valid
+  through the end of the third calendar year after you sign it.
+- The AMT can return with a very large gain in one year; a 2027 example was added.
+- Examples recalculated: NIIT at $600,000 of income, tax-loss savings, the trader's taxes
+  in Investor Stories, rebalancing in Module 6.
+- MLP payouts are not dividends; the 4% rule describes US history, not a guarantee.
+
 ---
 
 ## 2026-12 — Experienced-investor review

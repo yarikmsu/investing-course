@@ -328,7 +328,8 @@ Social Security is at most 85% taxable usually cut the actual tax to
 Important to understand:
 ├── This is NOT 15% (LTCG rate) — this is ordinary income tax
 ├── With high withdrawals, rate can reach 22-37%
-└── Roth IRA would have avoided this tax entirely
+└── A Roth IRA has no tax at withdrawal: you paid it earlier,
+    before contributing
 ```
 
 > 💡 **Practical takeaway:** If you expect high income in retirement, Roth IRA is more advantageous. If you have high income now but will have lower income in retirement — Traditional is better.

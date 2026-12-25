@@ -288,11 +288,18 @@ In ROTH (best for growth):
 > ℹ️ **AMT almost certainly doesn't affect you.** The Alternative Minimum
 > Tax (AMT) targets aggressive tax schemes and is largely irrelevant to an
 > ordinary index investor — especially since the OBBBA (2025) kept the AMT
-> exemptions high. Two exceptions where it can still surface:
+> exemptions high. Three exceptions where it can still surface:
 > (1) **private-activity-bond** interest inside some municipal-bond funds
 > is an AMT preference item (keep it in mind for the muni-fund choice
-> above); (2) exercising **ISOs** (incentive stock options). Outside those
-> two cases, there is nothing about AMT to worry about.
+> above); (2) exercising **ISOs** (incentive stock options); (3) **a very large
+> gain in a single year**.
+>
+> Since 2026 the AMT exemption fades out faster. In 2027 it starts to shrink at
+> income of $515,950 (single) or $1,031,900 (MFJ) and is gone at $701,950 or
+> $1,321,300. Example: $200,000 of wages plus a $500,000 long-term gain from
+> selling a portfolio at once in 2027, single: AMT adds about $15,400 on top of
+> the regular tax. Selling a lot? Run Form 6251 first, or split the sale over
+> two years.
 
 #### Optimization Example
 
@@ -490,11 +497,12 @@ Catch-up contributions (for 50+):
 ├── IRA: $1,100 additional (2026 and 2027)
 ├── 401(k): $8,000 additional in 2026, $8,500 in 2027
 ├── For ages 60-63: enhanced catch-up of $11,250 in 2026, $11,750 in 2027
-└── High earners (prior-year wages above a threshold: $150k in 2025 → 2026
+└── High earners (prior-year wages from THIS employer above a threshold: $150k in 2025 → 2026
     contributions; $155k in 2026 → 2027 contributions):
     catch-up must be Roth — requirement is effective for 2026 (the Notice 2023-62
     transition period ended after 2025); IRS final regs generally apply from 2027,
-    but good-faith compliance is required for 2026
+    but good-faith compliance is required for 2026.
+    If the plan has no Roth option, you can't make catch-up contributions at all
 
 New opportunities:
 ├── Automatic enrollment in 401(k) (from 2025)

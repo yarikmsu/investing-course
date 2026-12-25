@@ -50,7 +50,7 @@ permalink: /GLOSSARY/
 
 **Capital Gain** — An increase in asset value. Realized when sold, unrealized while holding.
 
-**Capital Gains Tax** — Tax on profit from selling investments. Short-term (under 1 year) taxed as ordinary income, long-term at preferential rates.
+**Capital Gains Tax** — Tax on profit from selling investments. Short-term (1 year or less) taxed as ordinary income, long-term at preferential rates.
 
 **Compound Interest** — Interest on interest. The main force of long-term investing. $10,000 at 7% for 30 years = $76,000+.
 
