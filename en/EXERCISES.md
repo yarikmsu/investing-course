@@ -100,6 +100,18 @@ Answer the questions:
 % bonds = 100% - % stocks = ____%
 ```
 
+Then adjust for your profile from Step 1. If your answers point to different
+profiles, take the most cautious one.
+
+| Profile | Stock share |
+|---------|-------------|
+| Conservative | "100 minus age" or less |
+| Moderate | "110 minus age" |
+| Aggressive | up to "115 minus age" |
+
+> ⚠️ Money you need within 5 years doesn't follow the formula: keep it in cash and
+> short-term bonds.
+
 ### Step 3: Allocate $10,000
 
 | ETF | Description | Your % | Your Amount |
@@ -112,20 +124,22 @@ Answer the questions:
 <details>
 <summary markdown="span"><b>Sample portfolios</b></summary>
 
-**Aggressive (25-35 years):**
-- VTI: 70% = $7,000
+The course portfolio from [Module 6](/investing-course/en/module-06-etf-index/):
+
+**Age 30 (80% stocks):**
+- VTI: 60% = $6,000
 - VXUS: 20% = $2,000
-- BND: 10% = $1,000
+- BND: 20% = $2,000
 
-**Moderate (40-50 years):**
-- VTI: 55% = $5,500
+**Age 45 (65% stocks):**
+- VTI: 50% = $5,000
 - VXUS: 15% = $1,500
-- BND: 30% = $3,000
+- BND: 35% = $3,500
 
-**Conservative (55+ years):**
-- VTI: 35% = $3,500
+**Age 60 (50% stocks):**
+- VTI: 40% = $4,000
 - VXUS: 10% = $1,000
-- BND: 55% = $5,500
+- BND: 50% = $5,000
 
 </details>
 

@@ -273,20 +273,52 @@ Recommendation:
 
 ## Lesson 6.4: Model ETF Portfolios
 
-### Simple Portfolio (2 ETFs)
+### The Course's Default Portfolio (3 ETFs)
+
+This is the classic Bogleheads three-fund portfolio. The stock share follows the
+"110 minus age" rule (Lesson 6.6); the rest goes into bonds.
+
+| Age | VTI (US stocks) | VXUS (international stocks) | BND (bonds) | Stocks / bonds |
+|-----|-----------------|-----------------------------|-------------|----------------|
+| **30** | 60% | 20% | 20% | 80 / 20 |
+| **45** | 50% | 15% | 35% | 65 / 35 |
+| **60** | 40% | 10% | 50% | 50 / 50 |
+
+Between these ages, move gradually: about 1 percentage point a year from stocks to
+bonds. Other pages of the course refer back to this table.
+
+> ⚠️ **This is a deliberate bet on the US, not a neutral middle.** The US is about
+> 60% of the world stock market and other countries about 40% (that is how VT is
+> built). In the course portfolio the US is 75-80% of stocks. The usual
+> arguments for a tilt: you spend in dollars, and large US companies already earn
+> money all over the world. What can go wrong: US leadership is not guaranteed. Over 2000-2009
+> the whole US market returned −3% with dividends, while international stocks
+> returned +28%. Over 2010-2024 it was the other way round: +561% versus +101%.
+>
+> **Don't want to make this bet?** Keep the same bond share and hold all your stocks
+> in VT: at age 30 that is 80% VT and 20% BND.
+
+**What you would have lived through** (with dividends, rebalanced yearly):
+
+| Portfolio | 2007-2009 drop | Back to its previous high | 2022 |
+|-----------|----------------|---------------------------|------|
+| Age 30: 60/20/20 | −46% | February 2011 | −18% |
+| Age 45: 50/15/35 | −38% | November 2010 | −17% |
+| Age 60: 40/10/50 | −29% | March 2010 | −16% |
+
+> ℹ️ Our calculation from daily prices of older share classes of the same Vanguard
+> funds (VTSMX, VGTSX, VBMFX), before taxes and without new contributions. Past drops are not a
+> limit on future ones.
+
+### Even Simpler (2 ETFs)
 
 ```
-"Lazy Portfolio":
+"Lazy Portfolio" for age 30:
 ├── VTI (US Stocks): 80%
 └── BND (US Bonds): 20%
 
-For whom:
-├── Beginning investors
-├── Long-term goals
-└── Minimal maintenance
-
-Variation for young investors (100% stocks):
-└── VTI: 100%
+Pro: one fund fewer
+Con: an even bigger bet on the US — no international stocks at all
 ```
 
 > 💡 **The simplest option is a single fund: a target-date index fund.** A
@@ -300,35 +332,13 @@ Variation for young investors (100% stocks):
 > and the bond sleeve generate distributions) — there, separate ETFs are better.
 > Choose an index-based fund, not an actively managed one.
 
-### Classic Three-Fund Portfolio
-
-```
-"Three-Fund Portfolio" (Bogleheads):
-├── VTI (US Stocks): 60%
-├── VXUS (International Stocks): 20%
-└── BND (Bonds): 20%
-
-Advantages:
-├── Global diversification
-├── Simplicity
-├── Low fees
-└── Set it and forget it
-```
-
-> ⚠️ **This is a US tilt, not a neutral default.** By market capitalization, roughly
-> 40% of global stocks are outside the US (that's how much ex-US sits in VT). In this
-> portfolio ex-US = VXUS 20% out of 80% in stocks, i.e. only ~25% of equities ex-US —
-> well below the market-cap weight. That's a legitimate, deliberate home-country tilt,
-> but it's a bet on continued US leadership, not a "market-neutral" middle. To be
-> market-cap-neutral, hold ~40% of your equities outside the US (or simply hold VT).
-
 ### Four-Fund Portfolio
 
 ```
-Adding international bonds:
-├── VTI (US Stocks): 50%
+Splitting the bonds of the course portfolio (age 30) between the US and the world:
+├── VTI (US Stocks): 60%
 ├── VXUS (International Stocks): 20%
-├── BND (US Bonds): 20%
+├── BND (US Bonds): 10%
 └── BNDX (International Bonds): 10%
 ```
 
@@ -359,15 +369,19 @@ Downside: may lag stocks in bull markets
 > single largest position is extremely sensitive to rising rates. If you use this
 > model, understand what makes it "stable" and where its weak point is.
 
-### Aggressive Growth (for young investors)
+### 100% Stocks: A Deliberate Choice, Not the Default
 
 ```
-100% stocks, maximum growth (broad market):
+No bonds, stocks at market-cap weight:
 ├── VTI (US Stocks): 60%
 └── VXUS (International Stocks): 40%
 
-⚠️ High volatility!
-Only for long-term horizon (15+ years)
+⚠️ In 2007-2009 this portfolio lost 58%
+   and only regained its previous high in February 2013.
+Suitable if all of these are true:
+├── horizon of 15+ years
+├── stable income and a full emergency fund
+└── you have lived through a 30%+ drop and sold nothing
 ```
 
 > ⚠️ **"Aggressive" in the passive sense means more stocks and fewer bonds — not a bet
@@ -491,12 +505,12 @@ Consider your personal situation.
 ```
 Life cycle example:
 
-Age 25: ████████████████████░░░░ 90% stocks
-Age 35: ███████████████████░░░░░ 80% stocks
-Age 45: ██████████████████░░░░░░ 70% stocks
-Age 55: █████████████████░░░░░░░ 60% stocks
-Age 65: ██████████████░░░░░░░░░░ 50% stocks
-Age 75: ████████████░░░░░░░░░░░░ 40% stocks
+Age 25: █████████████████░░░ 85% stocks
+Age 35: ███████████████░░░░░ 75% stocks
+Age 45: █████████████░░░░░░░ 65% stocks
+Age 55: ███████████░░░░░░░░░ 55% stocks
+Age 65: █████████░░░░░░░░░░░ 45% stocks
+Age 75: ███████░░░░░░░░░░░░░ 35% stocks
 ```
 
 ---

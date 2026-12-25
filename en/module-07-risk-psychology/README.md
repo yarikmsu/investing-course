@@ -236,12 +236,12 @@ Mistakes:
 ```
 Research shows:
 
-What determines portfolio returns:
+What explains the SWINGS in a portfolio's returns over time:
 ├── Asset Allocation: ~90%
-├── Market Timing: ~5%
-└── Stock Selection: ~5%
+└── Market Timing and Stock Selection: the rest
 
-Conclusion: Asset allocation is the key decision!
+This does NOT mean allocation produces 90% of the return itself.
+Conclusion: your stock share decides how rough the ride will be.
 ```
 
 > 📖 Source: Brinson, Hood, Beebower (1986) "Determinants of Portfolio Performance". Disputed: Ibbotson (2010) showed smaller impact. Core insight holds: allocation matters more than stock picking.
@@ -266,6 +266,12 @@ Aggressive:
 ├── Bonds: 10%
 └── Cash: 0%
 ```
+
+> ℹ️ **These are three general models, not the course portfolio.** The course starts
+> from "110 minus age" (80% stocks at 30) and shifts it by profile: conservative,
+> "100 minus age" or less; aggressive, up to "115 minus age" (85% at 30). If your
+> answers below point to different profiles, take the most cautious one. Money you
+> need within 5 years doesn't follow the formula: keep it in cash and short-term bonds.
 
 ### Determining Risk Profile
 
@@ -344,51 +350,40 @@ Important: Answer honestly, not how you "should" answer.
 
 | Age | Stocks | Bonds | Volatility* | Max drawdown** |
 |-----|--------|-------|-------------|----------------|
-| 25 | 90% | 10% | High (~17%) | -50% |
-| 35 | 80% | 20% | Moderately high (~15%) | -44% |
-| 45 | 70% | 30% | Moderate (~13%) | -37% |
-| 55 | 60% | 40% | Moderately low (~11%) | -30% |
-| 65 | 50% | 50% | Low (~9%) | -25% |
-| 75 | 40% | 60% | Very low (~7%) | -20% |
+| 25 | 85% | 15% | High (~13%) | -49% |
+| 35 | 75% | 25% | Moderately high (~12%) | -44% |
+| 45 | 65% | 35% | Moderate (~10%) | -38% |
+| 55 | 55% | 45% | Moderately low (~9%) | -32% |
+| 65 | 45% | 55% | Low (~8%) | -26% |
+| 75 | 35% | 65% | Very low (~6%) | -20% |
 
-*Expected standard deviation of annual returns.
-**Approximate maximum peak-to-trough drawdown (as in 2008-2009, S&P 500 ~-57%).
+*Standard deviation of monthly returns, annualized, 1996-2026. Calendar-year returns swung a bit more: from ~15% at age 25 to ~7% at age 75.
+**Deepest drawdown in 1996-2026 with dividends: 2007-2009, except age 75, where it was 2021-2022.
+Our calculation from Vanguard funds VTSMX, VGTSX and VBMFX; about a quarter of stocks are international.
 Note: bonds do NOT always cushion the fall — in rate-shock years (2022)
 they declined too, so even conservative portfolios lost money.
 
 > ℹ️ **These are guidelines, not exact targets.** The course's baseline rule is
 > "110 minus age" (see [Module 6](/investing-course/en/module-06-etf-index/)): at
-> 25 that's ~85% stocks, at 65 ~45%. The table above is deliberately a touch more
-> aggressive — it matches "115 minus age" — a legitimate choice for high risk
-> tolerance and a long horizon. Your exact stock share depends on how well you
+> 25 that's ~85% stocks, at 65 ~45%. A touch more aggressive, "115 minus age", is a
+> legitimate choice for high risk tolerance and a long horizon. Your exact stock share depends on how well you
 > tolerate drawdowns, not on one formula; treat these values as a range, not a
 > hard target.
 
 ```
-Specific portfolio examples:
+The course portfolio (Module 6) and what it went through:
 
-Young investor (25-35 years):
-├── VTI 70% (US stocks)
-├── VXUS 20% (International)
-└── BND 10% (Bonds)
-    → Expected return: ~8-9%/year
-    → Prepared for drop: up to -45%
+Age 30: VTI 60% / VXUS 20% / BND 20%
+└── 2007-2009: -46%, back to its high in February 2011
 
-Middle age (45-55 years):
-├── VTI 50% (US stocks)
-├── VXUS 15% (International)
-├── BND 25% (Bonds)
-└── BNDX 10% (Int'l Bonds)
-    → Expected return: ~6-7%/year
-    → Prepared for drop: up to -30%
+Age 45: VTI 50% / VXUS 15% / BND 35%
+└── 2007-2009: -38%, back to its high in November 2010
 
-Pre-retirement (60-65 years):
-├── VTI 35% (US stocks)
-├── VXUS 10% (International)
-├── BND 40% (Bonds)
-└── TIPS 15% (Inflation-protected)
-    → Expected return: ~5-6%/year
-    → Prepared for drop: up to -20%
+Age 60: VTI 40% / VXUS 10% / BND 50%
+└── 2007-2009: -29%, back to its high in March 2010
+
+Test yourself: $100,000 in the age-30 portfolio
+would have become about $54,000. Would you have held on?
 ```
 
 ### How 60/40 Portfolio vs 100% Stocks Performed
@@ -396,19 +391,19 @@ Pre-retirement (60-65 years):
 ```
 Comparison in 2008 crisis:
 
-100% stocks (S&P 500):
-├── Drop: -57%
-├── Time to recovery: 4 years
-└── $100,000 → $43,000 at bottom
+100% stocks (whole US market, with dividends):
+├── Drop: -55%
+├── From peak to new high: ~4.4 years (March 2012)
+└── $100,000 → $45,000 at bottom
 
-60/40 portfolio (60% S&P 500, 40% bonds):
-├── Drop: ~-30%
-├── Time to recovery: 2 years
-└── $100,000 → $70,000 at bottom
+60/40 portfolio (60% US stocks, 40% bonds):
+├── Drop: -34%
+├── From peak to new high: ~2.5 years (April 2010)
+└── $100,000 → $66,000 at bottom
 
 Difference:
-├── 60/40 fell about 27 percentage points less
-├── Recovered 2 years EARLIER
+├── 60/40 fell about 21 percentage points LESS
+├── Recovered almost 2 years EARLIER
 └── Psychologically much easier to endure
 ```
 

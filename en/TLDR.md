@@ -23,9 +23,10 @@ permalink: /TLDR/
 1. Build an emergency fund (3-6 months of expenses)
 2. Pay off credit-card debt
 3. Open a brokerage account (Fidelity, Schwab, or IBKR)
-4. Buy VTI or VOO
-5. Set up automatic purchases
-6. Forget about it for 10-20 years
+4. Make a first purchase: VTI or VOO
+5. Set up automatic purchases of the course portfolio (below)
+6. Rebalance once a year, otherwise leave it alone for
+   10-20 years
 ```
 
 ---
@@ -42,19 +43,22 @@ permalink: /TLDR/
 
 ## 📊 What to Invest In?
 
-### For beginners (one ETF):
+### Your first purchase (one ETF):
 ```
 VTI — the entire US market (~3,500 companies)
 Expense Ratio: 0.03% (almost free)
 ```
 
-### A simple portfolio (2-3 ETFs):
+### The course portfolio (3 ETFs):
 ```
-Young (25-40):            Middle (40-55):          Conservative (55+):
-├── VTI: 80%             ├── VTI: 60%             ├── VTI: 40%
-└── BND: 20%             ├── VXUS: 20%            ├── VXUS: 20%
-                         └── BND: 20%             └── BND: 40%
+Age 30:                  Age 45:                  Age 60:
+├── VTI: 60%             ├── VTI: 50%             ├── VTI: 40%
+├── VXUS: 20%            ├── VXUS: 15%            ├── VXUS: 10%
+└── BND: 20%             └── BND: 35%             └── BND: 50%
 ```
+Stock share = 110 minus your age. The US weighs more here than in the world market:
+that is a deliberate bet. The reasons and the alternatives are in
+[Module 6](/investing-course/en/module-06-etf-index/).
 
 ### What these are:
 ```
@@ -133,7 +137,8 @@ Day 1:   Choose a broker
 Day 2-3: Open an account
 Day 4:   Transfer $500
 Day 5:   Buy VTI
-Day 6-7: Set up automation
+Day 6-7: Set up automation, then split it by your
+         portfolio weights
 
 Done! You're an investor. 🎉
 ```

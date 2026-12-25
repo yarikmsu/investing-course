@@ -36,6 +36,12 @@ A log of significant course updates.
 - 3M is no longer a Dividend Aristocrat: it cut its dividend in 2024.
 - Macro context as of December 2026: the Fed is raising rates again, CAPE ~38.
 
+**One default portfolio:**
+- VTI/VXUS/BND: age 30 is 60/20/20, age 45 is 50/15/35, age 60 is 40/10/50. Pages
+  used to give different advice. The US tilt is called what it is: a deliberate bet.
+- The weights now come with what the portfolio went through in 2007-2009 and 2022.
+- QQQ and 100% stocks are described as deliberate choices, not model portfolios.
+
 ---
 
 ## 2026-07 — Content & product review

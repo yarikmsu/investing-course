@@ -531,7 +531,8 @@ VTI + VXUS Pros:
 ├── Tax-loss harvesting between them
 └── Slightly lower total expense ratio (0.04% vs 0.06%)
 
-For most people, VT is an excellent choice!
+VT is the neutral worldwide choice. The course portfolio
+deliberately holds more of the US: see Module 6.
 ```
 
 ### Who VT Is For
@@ -554,14 +555,11 @@ For most people, VT is an excellent choice!
 ### "Lazy Portfolio" Example
 
 ```
-Simplest portfolio in the world:
-
-VT (100%)
-
-OR
+The whole world in two funds (age 30):
 
 VT (80%) + BND (20%)
 
+Add BND as you age: its share ≈ your age minus 10.
 Done. Rebalance once a year.
 Nothing else needed.
 ```
@@ -698,10 +696,10 @@ How this works in practice:
 └── For rebalancing (sell bonds, buy stocks on dips)
 
 ❌ NOT SUITABLE FOR:
-├── Young aggressive investors (0% bonds OK)
-├── Those seeking maximum growth
 ├── As the only investment
-└── With 20+ year horizon (stocks alone may be better)
+└── Those who chose 100% stocks on purpose and accept the
+    bigger drawdowns (Module 6). It isn't the course default:
+    at 30 the course portfolio holds 20% bonds
 ```
 
 ### How Much BND to Hold?
@@ -717,10 +715,10 @@ Age        Stocks    Bonds
 55 years   55%       45%
 65 years   45%       55%
 
-Or more aggressive:
-├── Under 40: 0-10% bonds
-├── 40-55 years: 20-30% bonds
-└── 55+ years: 40-60% bonds
+Or slightly more aggressive ("115 minus age"):
+├── Age 30: 15% bonds
+├── Age 45: 30% bonds
+└── Age 60: 45% bonds
 ```
 
 > ⚠️ **Why even young investors should consider a small bond sleeve.** 100% equities
@@ -757,50 +755,35 @@ Or more aggressive:
 ### For Beginning Investors
 
 ```
-Simplest choice:
+First purchase:
+└── VTI — the whole US market in one fund
 
-If you believe in the US:
-└── VTI (or VOO) — 100%
-
-If you want the whole world:
-└── VT — 100%
-
-If you want balance:
-└── VTI (80%) + BND (20%)
-
-Start with one ETF. You can always add complexity later.
-```
-
-### By Risk Profile
-
-```
-Aggressive (25-35 years):
-├── VTI: 70%
-├── VXUS: 20%
-└── QQQ: 10% (optional tech tilt, not the base)
-
-Moderate (35-50 years):
+The course portfolio (age 30) to build towards:
 ├── VTI: 60%
 ├── VXUS: 20%
 └── BND: 20%
 
-Conservative (50+ years):
-├── VTI: 40%
-├── VXUS: 10%
-└── BND: 50%
+If you don't want a US tilt:
+└── VT (80%) + BND (20%)
 
-Ultra-simple (any age):
-└── VT: 100%
+Start with one ETF and add the others with your next contributions.
 ```
 
-> ℹ️ **QQQ here is a deliberate tech overweight, not the "base."** Be honest about
-> the math: the broad US index is already ~38% technology, so 70% VTI alone is
-> ~26% tech — already past the course's ~20% sector guideline before you add
-> anything. A ~half-tech QQQ slice pushes it higher still. So this 10% QQQ isn't a
-> way to "stay under 20%" — it's an intentional bet on tech on top of an index
-> that's already tech-heavy (see the concentration warnings in the VOO and QQQ
-> sections). Keep such a tilt small if you take it, and know it's a bet; the
-> market-neutral core is just VTI + VXUS.
+### By Age
+
+| Age | VTI | VXUS | BND |
+|-----|-----|------|-----|
+| 30 | 60% | 20% | 20% |
+| 45 | 50% | 15% | 35% |
+| 60 | 40% | 10% | 50% |
+
+> 📖 Where these weights come from, what the US tilt risks and how the portfolio got
+> through 2008: [Module 6](/investing-course/en/module-06-etf-index/).
+
+> ⚠️ **QQQ is not part of the course portfolio.** The broad US index is already about
+> 38% technology, so QQQ is an extra bet on the sector you already own most of. If
+> you still want to make it, keep QQQ at 10% or less and take it out of VTI: for
+> example, VTI 50%, QQQ 10%, VXUS 20%, BND 20%.
 
 ### Key Takeaways
 

@@ -569,7 +569,7 @@ Practical takeaway:
 
 > ⚠️ **The neutral point is the market, not "100% US."** By market capitalization, the
 > world is roughly 60% US and 40% ex-US (that's exactly how VT is built). So a 20-25%
-> ex-US allocation (as in the classic three-fund VTI 60% / VXUS 20%) is not a neutral
+> ex-US allocation (as in the course portfolio: VTI 60% / VXUS 20%) is not a neutral
 > default — it's a deliberate US home-country tilt. That's a legitimate choice, but it's
 > a bet that the US keeps outperforming the rest of the world, not a "safe middle."
 

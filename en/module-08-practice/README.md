@@ -304,44 +304,42 @@ Option 2: Fractional shares
 Capital: $10,000
 Monthly investments: $500
 Goal: Retirement in 30 years
-Profile: Aggressive
+Course portfolio: 110 - 30 = 80% stocks
 
 Allocation:
-├── VTI (US Total Stock): 70% = $7,000
+├── VTI (US Total Stock): 60% = $6,000
 ├── VXUS (International): 20% = $2,000
-└── BND (Bonds): 10% = $1,000
+└── BND (Bonds): 20% = $2,000
 
-Actions:
+Actions (fractional shares, December 2026 prices):
 Month 1:
-├── Buy VTI: 28 shares × $250 = $7,000
-├── Buy VXUS: 33 shares × $60 = $1,980
-└── Buy BND: 13 shares × $77 = $1,001
+├── Buy VTI: $6,000 ≈ 16.7 shares at $359
+├── Buy VXUS: $2,000 ≈ 25.8 shares at $77.5
+└── Buy BND: $2,000 ≈ 28.3 shares at $70.7
 
 Monthly ($500):
-├── VTI: $350 (70%)
+├── VTI: $300 (60%)
 ├── VXUS: $100 (20%)
-└── BND: $50 (10%)
+└── BND: $100 (20%)
 ```
 
-### Example: Conservative Investor Portfolio (55 years old)
+### Example: Pre-Retirement Portfolio (60 years old)
 
 ```
 Capital: $200,000
 Monthly investments: $1,000
-Goal: Retirement in 10 years
-Profile: Moderate
+Goal: Retirement in 5-7 years
+Course portfolio: 110 - 60 = 50% stocks
 
 Allocation:
 ├── VTI (US Total Stock): 40% = $80,000
 ├── VXUS (International): 10% = $20,000
-├── BND (US Bonds): 35% = $70,000
-└── BNDX (Int'l Bonds): 15% = $30,000
+└── BND (US Bonds): 50% = $100,000
 
 Monthly ($1,000):
 ├── VTI: $400
 ├── VXUS: $100
-├── BND: $350
-└── BNDX: $150
+└── BND: $500
 ```
 
 ### Example: Dividend Portfolio for Passive Income
@@ -450,7 +448,7 @@ Portfolio Visualizer:
 
 Example using Portfolio Visualizer:
 1. Go to portfoliovisualizer.com/backtest-portfolio
-2. Enter: VTI 70%, VXUS 20%, BND 10%
+2. Enter: VTI 60%, VXUS 20%, BND 20%
 3. Set period (e.g., 2010-2024)
 4. Click "Analyze Portfolios"
 5. View returns, volatility, drawdowns
@@ -872,9 +870,9 @@ Useful resources:
     },
     {
       "q": "What portfolio suits a beginner 30-year-old investor?",
-      "options": ["100% in a single stock", "100% bonds", "50% crypto, 50% gold", "70-80% VTI plus VXUS and BND (or 90% VTI + 10% BND)"],
+      "options": ["100% in a single stock", "100% bonds", "50% crypto, 50% gold", "60% VTI, 20% VXUS, 20% BND"],
       "correct": 3,
-      "explain": "A beginner is best served by a simple diversified portfolio built on VTI with some VXUS and BND."
+      "explain": "110 minus 30 = 80% stocks (VTI and VXUS) and 20% bonds (BND)."
     }
   ]
 }
@@ -901,11 +899,11 @@ Useful resources:
 <summary markdown="span"><b>Question 3:</b> What simple portfolio is suitable for a beginner 30-year-old investor?</summary>
 
 **Answer:**
-- VTI (US Stocks): 70-80%
-- VXUS (International Stocks): 10-20%
-- BND (Bonds): 10-20%
+- VTI (US Stocks): 60%
+- VXUS (International Stocks): 20%
+- BND (Bonds): 20%
 
-Or simply: 90% VTI + 10% BND.
+The stock share follows "110 minus age": 80%. Simpler, but without international stocks: 80% VTI + 20% BND.
 
 </details>
 

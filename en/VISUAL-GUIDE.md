@@ -251,41 +251,43 @@ Age         Stocks      Bonds       Visualization
 █ = stocks    ░ = bonds
 ```
 
-### Three Risk Profiles
+### The Course Portfolio at Three Ages
 
 ```
-AGGRESSIVE (25-40 years):
+AGE 30 (80% stocks):
 ┌─────────────────────────────────────────┐
-│ VTI     ████████████████████████  70%   │
-│ VXUS    ██████████                20%   │
-│ BND     ████                      10%   │
+│ VTI     ████████████████████████  60%   │
+│ VXUS    ████████                  20%   │
+│ BND     ████████                  20%   │
 └─────────────────────────────────────────┘
 Growth potential: HIGH
 Volatility:       HIGH
 For: young, long horizon
 
 
-MODERATE (40-55 years):
+AGE 45 (65% stocks):
 ┌─────────────────────────────────────────┐
-│ VTI     ████████████████████      55%   │
+│ VTI     ████████████████████      50%   │
 │ VXUS    ██████                    15%   │
-│ BND     ████████████              30%   │
+│ BND     ██████████████            35%   │
 └─────────────────────────────────────────┘
 Growth potential: MEDIUM
 Volatility:       MEDIUM
 For: middle age, balance
 
 
-CONSERVATIVE (55+ years):
+AGE 60 (50% stocks):
 ┌─────────────────────────────────────────┐
-│ VTI     ████████████              35%   │
+│ VTI     ████████████████          40%   │
 │ VXUS    ████                      10%   │
-│ BND     ██████████████████████    55%   │
+│ BND     ████████████████████      50%   │
 └─────────────────────────────────────────┘
 Growth potential: LOW
 Volatility:       LOW
 For: near retirement, preservation
 ```
+
+> 📖 Why these weights, and what the US tilt risks: [Module 6](/investing-course/en/module-06-etf-index/).
 
 ---
 
