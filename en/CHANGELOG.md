@@ -42,6 +42,14 @@ A log of significant course updates.
 - The weights now come with what the portfolio went through in 2007-2009 and 2022.
 - QQQ and 100% stocks are described as deliberate choices, not model portfolios.
 
+**Honest returns and real worst cases:**
+- Savings examples use 7% and show today's money; 10% is history only. Forecasts
+  name the firm and the date.
+- The worst case is now 1929-1932 (−86%, 25 years), and Japan is added (−82%, 34
+  years).
+- 2020 is no longer called a 40% drop, and "the bigger the drop, the more you should
+  buy" is replaced by contributing and rebalancing.
+
 ---
 
 ## 2026-07 — Content & product review

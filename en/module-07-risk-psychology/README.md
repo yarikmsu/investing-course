@@ -722,7 +722,7 @@ Market decline:
 ├── S&P 500: -34% in 33 days (fastest in history!)
 ├── Fell from 3386 to 2237 points
 ├── February 19, 2020 → March 23, 2020
-└── Recovery to peak: August 2020 (5 months!)
+└── Recovery to peak: August 2020 (6 months from the peak, 5 from the bottom)
 
 Uniqueness:
 ├── Fastest bear market ever
@@ -808,7 +808,7 @@ LESSON: Even after "non-working diversification" of 2022,
 ├──────────────────┼──────────────┼──────────────┼──────────────┼──────────────┤
 │ S&P 500 decline  │ ~-49%        │ -57%         │ -34%         │ -25%         │
 │ Decline duration │ ~31 months   │ 17 months    │ 33 days      │ 10 months    │
-│ Time to recover  │ ~7 years     │ ~5.5 years   │ 5 months     │ ~2 years     │
+│ Time to recover  │ ~7 years     │ ~5.5 years   │ 6 months     │ ~2 years     │
 │ Cause            │ Tech bubble  │ Mortgage     │ Pandemic     │ Inflation    │
 │ Bonds            │ +positive    │ +5%          │ +7%          │ -13%         │
 └──────────────────┴──────────────┴──────────────┴──────────────┴──────────────┘
@@ -823,16 +823,34 @@ LESSON: Even after "non-working diversification" of 2022,
 > recovered earlier — around 2012. The "Bonds" row is total return (with coupons): for
 > BND in 2022 that was ~−13% (about −17% on price alone).
 
+### Japan 1989: 34 Years to a New High
+
+```
+Nikkei 225 (price, no dividends):
+├── December 1989: 38,916 (peak)
+├── March 2009:     7,055 (-82%)
+└── February 2024: new high, 34 years later
+
+Why it matters:
+├── Japan was a rich country with the world's second-largest economy
+├── The US market has waited that long only once: 1929-1954 (25 years)
+└── Nobody knows in advance which country will be next
+```
+
+> 💡 That is the case for three protections: stocks from **several countries** (VXUS
+> beside VTI, or VT alone), bonds by age, and regular contributions instead of one
+> purchase at the peak.
+
 ### Main Lessons
 
 ```
-1. Crises ALWAYS end
+1. The US market has so far recovered after every crisis
    ├── 2000-2002: recovery took ~7 years
    ├── 2008: recovery took ~5.5 years
-   ├── 2020: recovery took 5 months
+   ├── 2020: recovery took 6 months
    ├── 2022: recovery took ~2 years
    └── Every time the market reached new highs
-       (but it can take years — see 2000-2002)
+       (but it can take years, and in Japan it took 34)
 
 2. Impossible to predict the bottom
    ├── In 2009 many waited for "even lower"

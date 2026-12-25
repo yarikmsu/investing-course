@@ -311,25 +311,25 @@ Why DCA is popular despite the statistics:
 
 ### 📈 Accumulation with Regular Investing
 
-Investing **$500/month** in S&P 500 (historically ~10% annually):
+Investing **$500/month** in stocks. Plan with 7%, and test the plan at 5%:
 
-| Timeframe | Invested | Total at 10% | Profit |
-|-----------|----------|--------------|--------|
-| 5 years | $30,000 | ~$39,000 | +$9,000 |
-| 10 years | $60,000 | ~$103,000 | +$43,000 |
-| 20 years | $120,000 | ~$380,000 | +$260,000 |
-| 30 years | $180,000 | **~$1,130,000** | +$950,000 |
+| Timeframe | Invested | 5% (cautious) | **7%** | 7% in today's money | 10% (as in the past) |
+|-----------|----------|---------------|--------|---------------------|----------------------|
+| 10 years | $60,000 | $77,600 | **$86,500** | $67,600 | $102,400 |
+| 20 years | $120,000 | $205,500 | **$260,500** | $159,000 | $379,700 |
+| 30 years | $180,000 | $416,100 | **$610,000** | $290,800 | $1,130,200 |
 
-> 💰 **$500/month could grow to roughly a million over 30 years** — thanks to compound
-> interest. But this is an illustration, not a promise.
+> 💰 **$500/month for 30 years at 7% is about $610,000**, of which $430,000 comes from
+> compound growth. But this is an illustration, not a promise.
 
 > ⚠️ **Two important caveats.**
-> - **10% is a historical US market AVERAGE**, not a guarantee. The actual path depends
+> - **10% is a historical US market AVERAGE**, not a guarantee. Forecasts for the next
+>   10-15 years are lower: [Vanguard](https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html) 5-7%, [J.P. Morgan](https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-releases-2027-long-term-capital-market-assumptions/) 7.5% a year before inflation (October 2026). The actual path depends
 >   on the sequence of returns (sequence risk): two portfolios with the same average
 >   return but a different order of good and bad years end up at different values.
-> - **This is a nominal figure.** Adjusted for ~2.5% annual inflation, ~$1.13M in 30
->   years is roughly **$540k in today's dollars** — about half as much in purchasing
->   power. Plan your goals in real (inflation-adjusted) terms.
+> - **These are nominal figures.** At 2.5% annual inflation, $610,000 in 30 years buys
+>   what **$291,000 buys today**, less than half. Plan your goals in real
+>   (inflation-adjusted) terms.
 
 ---
 

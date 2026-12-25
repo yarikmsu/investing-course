@@ -111,9 +111,9 @@ $100 → $95,000 in 10 years of discipline
 > ⚠️ **This is an illustration, not a forecast.** The year-by-year figures
 > are a composite model, not a real track record. 2014–2024 was an unusually
 > strong decade for US equities; the ~11% annual return shown here is neither
-> normal nor a promise. Past returns don't guarantee future ones: forward-looking
-> estimates of real (after-inflation) returns for the next 10 years are
-> materially lower — roughly 4–6% per year (see the CAPE section in ADVANCED.md).
+> normal nor a promise. Past returns don't guarantee future ones: Vanguard and
+> J.P. Morgan expect US stocks to return about 5–7.5% a year before inflation over
+> the next 10–15 years (see the CAPE section in [ADVANCED](/investing-course/en/ADVANCED/)).
 > The power of this story is the discipline and consistency, not any specific percentage.
 
 ### Key Lesson
@@ -322,8 +322,8 @@ Voice of panic:
 
 2. Looked at history
    ├── 2008: -37%, recovery in 4 years
-   ├── 2020: -34%, recovery in 5 months
-   └── Market has ALWAYS recovered
+   ├── 2020: -34%, recovery in 6 months
+   └── The US market has so far always recovered
 
 3. Continued investing
    ├── DCA $2,000/month—no skipping

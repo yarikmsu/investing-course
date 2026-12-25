@@ -122,17 +122,16 @@ Fill in the table:
 Situation:
 ├── Credit card debt: $5,000 at 20% APR
 ├── Available money: $5,000
-└── Expected investment return: 10%
+└── Expected investment return: 7%
 
 Option A: Invest
-├── After one year: $5,500 in investments
+├── After one year: $5,350 in investments
 ├── Debt grew to: $6,000
-└── Net result: -$500
+└── Net result: $5,350 - $6,000 = -$650
 
 Option B: Pay off debt
-├── Debt: $0
-├── Saved on interest: $1,000
-└── Net result: +$1,000
+├── Debt: $0, investments: $0
+└── Net result: $0, which is $650 better
 
 Conclusion: Paying off 20% debt = a guaranteed
            20% return. Investments have historically

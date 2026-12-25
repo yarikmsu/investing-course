@@ -246,11 +246,14 @@ Why this happens:
 ├── High fees (1-2% vs 0.03%)
 ├── Trading costs (frequent transactions)
 ├── Tax inefficiency
-├── Difficulty consistently beating the market
-└── Survivorship bias (failed funds close)
+└── Difficulty consistently beating the market
 ```
 
-> 💡 **Practical takeaway:** By buying a simple index ETF for 0.03%, you automatically beat 90%+ of professional managers over a 15+ year horizon.
+> ℹ️ **Survivorship bias** is not a reason they lag; it is what hides the lag. Failed
+> funds close and drop out of the rankings, so the average of the survivors looks
+> better than reality. SPIVA counts the closed funds.
+
+> 💡 **Practical takeaway:** By buying a simple index ETF for 0.03%, you would historically have beaten about 90% of active funds over 15 years.
 
 ### Comparing Similar ETFs
 

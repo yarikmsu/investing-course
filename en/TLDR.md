@@ -102,18 +102,19 @@ BND  = US bonds
 ## 📈 What to Expect?
 
 ```
-Average historical S&P 500 return: ~10% per year
+At $500/month and 7% per year (in brackets: today's
+money, at 2.5% inflation):
+├── After 10 years: ~$87,000  (~$68,000)
+├── After 20 years: ~$260,000 (~$159,000)
+└── After 30 years: ~$610,000 (~$291,000)
 
-At $500/month and 10% per year:
-├── After 10 years: ~$100,000
-├── After 20 years: ~$380,000
-├── After 30 years: ~$1.13M
+Why 7%:
+├── In the past the S&P 500 returned ~10% a year before inflation
+└── Forecasts for the next 10-15 years are lower: Vanguard 5-7%,
+    J.P. Morgan 7.5% a year before inflation (October 2026)
 
 ⚠️ This is not a guarantee! The market is volatile.
-   Individual years can be -20% or +30%.
-   10% is a nominal return; the real (after-inflation)
-   return is lower (~6-7%), and forecasts for the next
-   10 years are around 4-6% real.
+   Single years range from -37% (2008) to +30%.
 ```
 
 ---

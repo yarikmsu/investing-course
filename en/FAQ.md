@@ -28,7 +28,7 @@ faq:
   - q: "When should I sell?"
     a: "Almost never. Sell only when you reach a goal, need to rebalance, critically need the money or your life circumstances change, but not because the market dropped or an expert predicted a crash."
   - q: "What should I do if the market drops 20% or 40%?"
-    a: "Nothing, or buy more. A 20% drop happens every 3-4 years and a 40% drop is rare (2008, 2020). Do not sell, because history shows the market recovers."
+    a: "Do not sell, keep contributing and rebalance to your target weights. The S&P 500 has fallen 20% or more about once every 7 years, and 40% or more three times since 1950 (1973-74, 2000-02, 2007-09). The US market has recovered every time, but it sometimes took 5-7 years."
   - q: "What taxes will I pay?"
     a: "US residents: qualified dividends and long-term gains 0-20%, ordinary income up to 37%, plus a 3.8% NIIT for high earners. Non-residents: dividends 30% (or the applicable treaty rate with W-8BEN, which may be 0%, 10%, or 15%), 0% US tax on portfolio capital gains (but US real-property gains under FIRPTA, and non-residents present 183+ days in the US, can still be taxed), plus US estate tax on US-situs assets above 60000 dollars and tax in your own country."
   - q: "Do I need an accountant?"
@@ -44,9 +44,9 @@ faq:
   - q: "How many different ETFs do I need in my portfolio?"
     a: "1-3 is enough. The course portfolio at age 30 is VTI 60%, VXUS 20% and BND 20%. Simpler: VTI 80% and BND 20%. For a first purchase, VTI alone will do. More ETFs is not better, and simplicity is an advantage."
   - q: "What should I do if the market drops?"
-    a: "Turn off financial news, avoid checking your portfolio daily, continue regular investing, buy more if you can and do not sell. After every drop the market has recovered."
+    a: "Turn off financial news, avoid checking your portfolio daily, continue regular investing, rebalance to your target weights and do not sell. The US market has so far recovered after every drop, but sometimes it took years."
   - q: "When will I become rich?"
-    a: "It depends on your plan. At 500 dollars a month at 10% annually: about 100000 after 10 years, 380000 after 20, 1130000 after 30 and 3160000 after 40 years. Larger contributions, an earlier start and reinvested dividends speed it up."
+    a: "It depends on your plan. At 500 dollars a month and 7% a year: about 87000 after 10 years, 260000 after 20, 610000 after 30 and 1310000 after 40 years. In today's money that is roughly 68000, 159000, 291000 and 489000. Larger contributions, an earlier start and reinvested dividends speed it up."
   - q: "Can I beat the market myself?"
     a: "Statistically no: about 90% of active funds and 95% of individual traders underperform the index because of fees, emotions and the impossibility of predicting the future. It is simpler to buy the index."
   - q: "What is enough for retirement?"
@@ -78,9 +78,16 @@ You CANNOT lose everything if:
 ├── You don't use leverage
 └── You use regulated brokers
 
-Fact: In 150 years of S&P 500 history, it has NEVER gone to zero.
-Even in the worst crisis (2008-2009) it dropped ~57%, then recovered.
+But you CAN lose a lot, for a long time (S&P 500 price, no dividends):
+├── 1929-1932: -86%, no new high until 1954 (25 years)
+├── 2007-2009: -57%, new high in 2013 (5.5 years)
+└── Japan, Nikkei 225: -82% from 1989 to 2009,
+    no new high until 2024 (34 years)
 ```
+
+> 💡 Japan is the main argument for owning stocks from more than one country.
+> Dividends shorten the wait: with them, and after inflation, the US market was back
+> at its 1929 level by the end of 1936.
 
 ---
 
@@ -123,7 +130,8 @@ Modern brokers allow:
 └── Investing with no minimum deposit
 
 Example:
-$100/month × 30 years × 10% annually = $227,000
+$100/month × 30 years × 7% annually ≈ $122,000
+(≈ $58,000 in today's money)
 
 The main thing — start and do it regularly.
 ```
@@ -282,23 +290,24 @@ DON'T sell if:
 
 ### 12. What should I do if the market drops 20%? 40%?
 
-**Short answer:** Nothing. Or buy more.
+**Short answer:** Don't sell, keep contributing, rebalance.
 
 ```
 At 20% drop:
-├── This is normal, happens every 3-4 years
+├── This is normal: 11 times since 1950, about once every 7 years
 ├── Continue regular purchases
-├── If you have extra money — buy more
 └── DON'T sell
 
 At 40% drop:
-├── Rare, but happens (2008, 2020)
-├── Emotionally difficult, but...
-├── This is the best opportunity to buy
-├── History shows: market recovers
+├── Rare: 1973-74 (-48%), 2000-02 (-49%), 2007-09 (-57%)
+├── Getting back to the previous high took 5.5-7.5 years
+├── Check that your emergency fund is intact
 └── DON'T sell
 
-Rule: The bigger the drop — the more you should buy.
+Rule: rebalance to your target weights.
+That already means buying what got cheaper, within set limits.
+DON'T invest your emergency fund and DON'T borrow to
+"buy the bottom": nobody knows in advance where it is.
 ```
 
 ---
@@ -473,13 +482,14 @@ Checklist during market drop:
 □ Turn off financial news
 □ Don't check portfolio every day
 □ Continue regular investments
-□ If you have spare money — buy more
-□ Remember: this is temporary
+□ Check your weights and rebalance if they are off by >5%
+□ Remember: a recovery can take years
 □ Re-read your investment plan
 □ DON'T sell
 
-History: After every drop, the market recovered.
-Every. Single. Time.
+History: the US market has recovered after every drop.
+For drops of 20% or more, the wait from peak to new high ran
+from 6 months (2020) to 25 years (1929).
 ```
 
 ---
@@ -489,11 +499,11 @@ Every. Single. Time.
 **Short answer:** Depends on your definition of "rich" and your plan.
 
 ```
-$500/month at 10% annually:
-├── After 10 years: ~$100,000
-├── After 20 years: ~$380,000
-├── After 30 years: ~$1,130,000
-├── After 40 years: ~$3,160,000
+$500/month at 7% annually (in brackets: today's money):
+├── After 10 years: ~$87,000    (~$68,000)
+├── After 20 years: ~$260,000   (~$159,000)
+├── After 30 years: ~$610,000   (~$291,000)
+└── After 40 years: ~$1,310,000 (~$489,000)
 
 Accelerators:
 ├── Higher monthly contribution
@@ -504,7 +514,7 @@ Accelerators:
 Investing is a marathon, not a sprint.
 ```
 
-> ℹ️ Figures assume monthly contributions compounded monthly (≈10.47% effective annual) — the same convention as Module 5. With annual compounding the 30/40-year totals are lower (≈$1.03M / $2.78M).
+> ℹ️ Monthly contributions and compounding, 2.5% yearly inflation, as in [Module 5](/investing-course/en/module-05-strategies/), which also shows 5% and 10%. This is an illustration, not a promise.
 
 ---
 

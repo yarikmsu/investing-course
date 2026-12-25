@@ -182,11 +182,12 @@ The Four Pillars of Investing:
 | Period | Decline | Recovery |
 |--------|---------|----------|
 | 1929-1932 | -86% | ~25 years to new high |
-| 1973-1974 | -48% | ~7 years |
+| 1973-1974 | -48% | ~7.5 years |
 | 2000-2002 | -49% | ~7 years |
-| 2007-2009 | -57% | ~5 years |
-| 2020 (COVID) | -34% | ~5 months |
+| 2007-2009 | -57% | ~5.5 years |
+| 2020 (COVID) | -34% | ~6 months |
 | 2022 | -25% | ~2 years (new highs by early 2024) |
+| For comparison: Japan, Nikkei 225, 1989-2009 | -82% | ~34 years (February 2024) |
 
 ```
 Data sources:
@@ -210,6 +211,15 @@ Bonds (1926-2023):
 ├── Inflation-adjusted: ~2-3%
 └── Source: Ibbotson SBBI
 ```
+
+### Return Forecasts for US Stocks
+
+| Firm | Forecast per year, before inflation | Horizon | Date |
+|------|-------------------------------------|---------|------|
+| [Vanguard](https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html) | 5-7% | 10 years | October 2026 |
+| [J.P. Morgan](https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-releases-2027-long-term-capital-market-assumptions/) | 7.5% (large caps) | 10-15 years | October 2026 |
+
+> ℹ️ Forecasts move with the market: at the end of 2025 Vanguard's range was 3.9-5.9%.
 
 ---
 
