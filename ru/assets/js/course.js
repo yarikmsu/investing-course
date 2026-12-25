@@ -280,7 +280,7 @@
     rUS: "Основной курс", rUSd: "Курс написан для резидентов США — начните с быстрого старта и проходите модули по порядку.",
     rNon: "Раздел «Нерезиденты США»", rNond: "Вы инвестируете из-за пределов США — есть отдельный раздел про брокеров, налоги и форму W-8BEN.",
     rRu: "Раздел «Россияне»", rRud: "Для резидентов России есть отдельный раздел про санкционные ограничения и налоговую отчётность.",
-    ctaQuick: "Быстрый старт →", ctaCross: "Счета за границей или студенческая виза", ctaModules: "Все модули", ctaOpen: "Открыть раздел →"
+    ctaQuick: "Быстрый старт →", ctaCross: "Счета за границей или студенческая виза", ctaRuCit: "У меня гражданство РФ", ctaModules: "Все модули", ctaOpen: "Открыть раздел →"
   } : {
     heading: "Find your path",
     q1: "Do you live in the US?", q2: "",
@@ -296,7 +296,7 @@
   };
   var RESULTS = {
     us: { title: L.rUS, desc: L.rUSd, ctas: [ { t: L.ctaQuick, href: base + "/QUICKSTART/", primary: true }, { t: L.ctaModules, href: base + "/modules/" }, { t: L.ctaCross, href: base + "/CROSS-BORDER/" } ] },
-    nonres: { title: L.rNon, desc: L.rNond, ctas: [ { t: L.ctaOpen, href: base + "/NON-RESIDENTS/", primary: true } ] },
+    nonres: { title: L.rNon, desc: L.rNond, ctas: [ { t: L.ctaOpen, href: base + "/NON-RESIDENTS/", primary: true } ].concat(isRU ? [ { t: L.ctaRuCit, href: base + "/RUSSIA/" } ] : []) },
     russia: { title: L.rRu, desc: L.rRud, ctas: [ { t: L.ctaOpen, href: base + "/RUSSIA/", primary: true } ] }
   };
   function el(tag, css, text) {
