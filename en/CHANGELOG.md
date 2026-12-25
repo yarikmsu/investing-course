@@ -50,6 +50,14 @@ A log of significant course updates.
 - 2020 is no longer called a 40% drop, and "the bigger the drop, the more you should
   buy" is replaced by contributing and rebalancing.
 
+**Stories and crash tables recalculated:**
+- The stories are labelled as worked examples; their ETF portfolios use actual VTI,
+  VXUS and BND returns with dividends.
+- The "$10,000 at the peak" tables (2007, 2020, 2022) include dividends and run to
+  December 2026.
+- Fixed the DCA and DRIP examples. 2022 was the worst year for a 60/40 portfolio
+  since 2008, not 1937.
+
 ---
 
 ## 2026-07 — Content & product review

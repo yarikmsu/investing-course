@@ -426,11 +426,12 @@ From 2024's height — these are small notches.
 Investor bought S&P 500 AT THE VERY PEAK before 2008 crisis:
 
 October 2007: bought at $100
-March 2009:   worth $43 (−57%) ← crisis bottom
-March 2013:   worth $100 (0%) ← recovered
-December 2024:worth $380 (+280%)
+March 2009:    worth $45 (−55%) ← crisis bottom
+April 2012:    worth $100 (0%) ← recovered
+December 2026: worth $673 (+573%)
+(with dividends reinvested)
 
-Even buying AT THE VERY PEAK yielded +280% over 17 years!
+Even buying AT THE VERY PEAK yielded +573% over 19 years!
 
 Lesson: time in market > timing the market
 ```

@@ -697,16 +697,18 @@ What investors felt:
 ```
 
 ```
-If you invested $10,000 in S&P 500 in October 2007 (at peak):
+If you invested $10,000 in S&P 500 in October 2007 (at peak)
+and reinvested dividends:
 
-March 2009 (bottom):    $4,300  (-57%)
-March 2013 (5.5 years): $10,500 (+5%)
-October 2017 (10 years): $18,700 (+87%)
-October 2022 (15 years): $26,400 (+164%)
-January 2025 (17 years): $38,000+ (+280%)
+March 2009 (bottom):      $4,500  (-55%)
+March 2013 (5.5 years):   $11,300 (+13%)
+October 2017 (10 years):  $20,200 (+102%)
+October 2022 (15 years):  $31,000 (+210%)
+December 2026 (19 years): $67,300 (+573%)
 
-LESSON: Even investing at the VERY PEAK of the worst crisis,
-        after 15 years you tripled your money.
+LESSON: Even investing at the VERY PEAK before the 2008 crisis,
+        after 15 years you tripled your money (before inflation).
+        But you were under water for the first 4.5 years.
 ```
 
 ### COVID Crash 2020: The Fastest Drop and Recovery
@@ -732,13 +734,14 @@ Uniqueness:
 ```
 
 ```
-If you invested $10,000 in S&P 500 February 19, 2020 (at peak):
+If you invested $10,000 in S&P 500 February 19, 2020 (at peak)
+and reinvested dividends:
 
 March 23, 2020 (bottom):   $6,600  (-34%)
-August 2020 (6 months):    $10,300 (+3%)
-February 2021 (1 year):    $11,800 (+18%)
-February 2022 (2 years):   $13,900 (+39%)
-Mid-2026 (~6 years):       ~$19,500 (+95%)
+August 2020 (6 months):    $10,100 (+1%)
+February 2021 (1 year):    $11,700 (+17%)
+February 2022 (2 years):   $13,300 (+33%)
+December 2026 (~7 years):  $23,900 (+139%)
 
 LESSON: Those who panicked and sold in March 2020,
         missed one of the best rallies in history.
@@ -750,14 +753,14 @@ LESSON: Those who panicked and sold in March 2020,
 What happened:
 ├── Inflation reached 9.1% (June 2022) — 40-year high
 ├── Fed began aggressive rate hikes
-├── Rates rose from 0.25% to 5.25% in 18 months
+├── Rates rose from 0.25% to 5.50% in 16 months
 └── End of "cheap money" era
 
 Market decline:
 ├── S&P 500: -25% (January 2022 → October 2022)
 ├── NASDAQ: -33% (tech suffered more)
 ├── BND (bonds): ~-17% by price / -13% total return for the year
-└── 60/40 portfolio had worst year since 1937
+└── A 60/40 portfolio lost ~17%, its worst year since 2008
 
 Uniqueness of 2022:
 ├── Stocks AND bonds fell simultaneously
@@ -789,12 +792,13 @@ for corporate and high-yield bonds than for US Treasuries.
 > and on BND's duration in [ETF-ANALYSIS](/investing-course/en/ETF-ANALYSIS/).
 
 ```
-If you invested $10,000 in S&P 500 January 3, 2022 (at peak):
+If you invested $10,000 in S&P 500 January 3, 2022 (at peak)
+and reinvested dividends:
 
-October 2022 (bottom):     $7,500  (-25%)
+October 2022 (bottom):     $7,600  (-24%)
 December 2022 (1 year):    $8,100  (-19%)
-December 2023 (2 years):   $10,600 (+6%)
-January 2025 (3 years):    $12,000+ (+20%)
+December 2023 (2 years):   $10,300 (+3%)
+December 2026 (5 years):   $16,400 (+64%)
 
 LESSON: Even after "non-working diversification" of 2022,
         patient investors came out ahead in 2 years.
@@ -871,7 +875,8 @@ Why it matters:
    └── Need to be in market to not miss the rally
 
 5. Patience — the investor's main quality
-   ├── $10,000 in 2007 → $38,000+ in 2025
+   ├── $10,000 in October 2007 → $67,300 in December 2026
+│   (S&P 500 with dividends)
    ├── Through any crisis
    ├── Without trying to guess the market
    └── Simply by staying invested

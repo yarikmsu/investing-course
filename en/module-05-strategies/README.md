@@ -282,7 +282,7 @@ Scenario 3: Volatile market (V-shaped)
 ──────────────────────────────────────────────────────
 Falls -20% in first 6 months, then +25%
 Lump Sum: $6,000 × 0.80 × 1.25 = $6,000 (no change)
-DCA: Buy cheap in middle → ~$6,450 (+$450)
+DCA: Buy cheap in middle → ~$6,700 (+$700)
 Winner: DCA
 ```
 
@@ -399,8 +399,11 @@ Automatic dividend reinvestment:
 
 Example over 30 years:
 ├── Initial investment: $10,000
-├── Without DRIP (7% growth): ~$76,000
-├── With DRIP (7% growth + 3% yield): ~$170,000
+├── Without DRIP: shares (7% growth) ~$76,000 + cash
+│   dividends (3% a year) ~$28,000 = ~$104,000
+├── With DRIP (7% growth + 3% dividends): ~$174,500
+└── Difference: ~$70,000, earned on the reinvested
+    dividends (before taxes; if the cash just sits there)
 ```
 
 ### Dividend ETFs

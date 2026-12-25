@@ -101,7 +101,7 @@ Don't want to read the whole course? Start here:
 | [TLDR](./TLDR/) | Brief summary of entire course |
 | [Exercises](./EXERCISES/) | Interactive assignments and goal simulator |
 | [ETF Analysis](./ETF-ANALYSIS/) | Detailed analysis of 5 popular ETFs (VOO, VTI, QQQ, VT, BND) |
-| [Investor Stories](./INVESTOR-STORIES/) | Real case studies: mistakes, successes, lessons |
+| [Investor Stories](./INVESTOR-STORIES/) | Worked examples: mistakes, successes, lessons |
 | [Visual Guide](./VISUAL-GUIDE/) | Charts, diagrams, cheat sheets |
 | [Checklists](./CHECKLISTS/) | 6 checklists for every stage |
 | [Templates](./TEMPLATES/) | Templates for planning and tracking |
