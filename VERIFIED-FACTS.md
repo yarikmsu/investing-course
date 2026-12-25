@@ -72,15 +72,15 @@ Ordinary brackets, 2027 (Rev. Proc. 2026-35), upper limit of each bracket:
 
 | Rule | Value | Source |
 |---|---|---|
-| FBAR (FinCEN Form 114) | all foreign accounts together > $10,000 on any day; due April 15, automatic extension to October 15; filed with FinCEN | IRS, FBAR page |
-| Form 8938, living in the US | > $50,000 at year end or > $75,000 any day; MFJ $100,000 / $150,000; penalty up to $10,000 | IRS, Form 8938 / FBAR comparison |
+| FBAR (FinCEN Form 114) | sum of each account's highest value in the year > $10,000; due April 15, automatic extension to October 15; filed with FinCEN | IRS, FBAR page; Pub. 5569 |
+| Form 8938, living in the US | > $50,000 at year end or > $75,000 any day; MFJ $100,000 / $150,000; living abroad $200,000 / $300,000, MFJ $400,000 / $600,000; penalty $10,000 plus up to $50,000 after an IRS notice | IRS, Form 8938 / FBAR comparison |
 | Form 8621 (PFIC), Part I exception | all PFICs ≤ $25,000 at year end (MFJ $50,000) and no excess distribution or sale; the §1291 tax itself still applies | Form 8621 instructions |
 | Schedule B, Part III | required if there was any foreign account, whatever its size | Schedule B instructions, 2026 |
 | Blocked foreign income | may be deferred with a separate information return | IRS Pub. 54, Rev. Rul. 74-351 |
 | Students on F, J, M, Q | days don't count for the first 5 calendar years; teachers and researchers on J, Q: 2 of 6 years; Form 8843 | IRS Pub. 519 |
 | Nonresident's capital gains | 30% (or treaty rate) of net US-source gain with 183+ days in the year and a US tax home; most students have one from arrival; Form 1040-NR, Schedule NEC | IRS, capital gains of nonresident students |
-| SEPP / 72(t) payments | must run until the later of 5 years or age 59½; otherwise 10% on all earlier payments plus interest | IRS Pub. 590-B |
-| Excess IRA contribution | 6% a year (Form 5329) unless withdrawn with earnings by the due date with extensions, or within 6 months of April 15 if the return was on time | IRS Pub. 590-A |
+| SEPP / 72(t) payments | must run until the later of 5 years or age 59½; otherwise 10% on all earlier payments plus interest; one switch to the RMD method allowed at any time; death, disability and an empty account are exempt | IRS Pub. 590-B |
+| Excess IRA contribution | 6% a year (Form 5329) unless withdrawn with earnings by the due date with extensions, or within 6 months of April 15 if the return was on time; later it can use a following year's unused limit; a late withdrawal is taxable if total contributions topped the annual limit | IRS Pub. 590-A |
 | Roth conversion | can't be recharacterized since 2018; an RMD can't be converted | IRS Pub. 590-A, 590-B |
 | ACA premium tax credit | nothing above 400% of the poverty line since 2026, no repayment cap; 2027 coverage uses 2026 guidelines: $15,960 × 4 = **$63,840** for one, $21,640 × 4 = **$86,560** for two | IRS, premium tax credit Q&A; HHS poverty guidelines |
 
