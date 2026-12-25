@@ -750,17 +750,17 @@ I-Bond rate:
 ├── Inflation rate — changes every 6 months
 └── Composite rate = Fixed + (2 × Inflation) + (Fixed × Inflation)
 
-Example (May 2026, 6-month rate):
-├── Fixed rate: 0.90%
-├── Inflation rate (semiannual): 1.67%
-├── Composite: ~4.26% annually (verify on TreasuryDirect)
+Example (issued November 2026 - April 2027, 6-month rate):
+├── Fixed rate: 1.40%
+├── Inflation rate (semiannual): 2.04%
+├── Composite: 5.51% annually (verify on TreasuryDirect)
 └── If inflation rises → rate rises
 
 Historical perspective:
 ├── 2022 (peak inflation): I-Bonds yielded 9.62%!
 ├── 2023: dropped to 5-6%
 ├── 2024–2025: ~3–4% (Nov 2024 composite = 3.11%)
-├── 2026: ~4.3%
+├── 2026: 4.26% (May), 5.51% (November)
 └── I-Bonds CANNOT have negative rate
 ```
 

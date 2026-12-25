@@ -245,7 +245,7 @@ Total:           24.3%  = $2,430
 vs TX resident: only $1,500 (saves $930!)
 ```
 
-> 💡 **Tip:** Check your state's rates at [Tax Foundation](https://taxfoundation.org/data/all/state/state-income-tax-rates-2025/)
+> 💡 **Tip:** Check your state's rates at [Tax Foundation](https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/)
 
 > ℹ️ **States tax more than capital gains.** States generally tax dividends and
 > bond interest at the same rate as ordinary income. But two exceptions lower the

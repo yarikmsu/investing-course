@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Glossary
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 parent: "Reference"
 nav_order: 1
 description: "Investment terms and definitions"
@@ -22,7 +22,7 @@ permalink: /GLOSSARY/
 
 **Active Management** — An investment strategy where a manager attempts to beat the market by selecting individual stocks. Usually associated with higher fees.
 
-**Asset Allocation** — Distribution of a portfolio among asset classes (stocks, bonds, real estate). The main factor determining returns and risk.
+**Asset Allocation** — Distribution of a portfolio among asset classes (stocks, bonds, real estate). The main factor determining a portfolio's risk and the size of its swings.
 
 **ADR (American Depositary Receipt)** — A certificate representing shares of a foreign company, traded on US exchanges.
 
@@ -228,8 +228,8 @@ permalink: /GLOSSARY/
 | Term | Description |
 |------|-------------|
 | Taxable Brokerage Account | Regular investment account without tax benefits |
-| Traditional IRA | Contributions reduce taxable income, taxed on withdrawal |
-| Roth IRA | Contributions from after-tax income, tax-free withdrawal |
+| Traditional IRA | Contributions often reduce taxable income (depends on income and a workplace plan), taxed on withdrawal |
+| Roth IRA | Contributions from after-tax income; tax-free withdrawal after 59½ and 5 years from the first contribution |
 | 401(k) | Employer retirement plan, often with matching |
 | Roth 401(k) | 401(k) with after-tax contributions, like Roth IRA |
 | HSA (Health Savings Account) | Triple tax advantage for medical expenses |
@@ -250,7 +250,7 @@ permalink: /GLOSSARY/
 | BND | Vanguard Total Bond Market | US bonds |
 | BNDX | Vanguard Total International Bond | International bonds |
 | VNQ | Vanguard Real Estate | US real estate (REITs) |
-| QQQ | Invesco QQQ | NASDAQ-100 (tech sector) |
+| QQQ | Invesco QQQ | NASDAQ-100: the exchange's 100 largest non-financial companies, more than half tech |
 | SCHD | Schwab US Dividend Equity | US dividend stocks |
 | VYM | Vanguard High Dividend Yield | High dividend US stocks |
 
@@ -278,7 +278,7 @@ permalink: /GLOSSARY/
 |---------|-------------|---------|
 | Rule of 72 | 72 ÷ return = years to double | 72 ÷ 7% = ~10 years |
 | Expense Ratio Impact | ER × portfolio = annual fee | 0.03% × $100,000 = $30 |
-| 4% Rule | Portfolio × 4% = safe withdrawal | $1,000,000 × 4% = $40,000/year |
+| 4% Rule | Portfolio × 4% = a guide for the first year's withdrawal, not a guarantee | $1,000,000 × 4% = $40,000/year |
 | Dividend Yield | Annual dividend ÷ price × 100% | $4 ÷ $100 = 4% |
 | P/E Ratio | Price ÷ earnings per share | $150 ÷ $5 = 30 |
 

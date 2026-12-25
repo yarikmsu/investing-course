@@ -6,9 +6,9 @@ description: "25 key questions about investing"
 permalink: /FAQ/
 faq:
   - q: "Will I lose all my money?"
-    a: "With diversification it is extremely unlikely. You can only lose everything with leverage, a single-company bet or fraudulent schemes. In 150 years the S&P 500 has never gone to zero."
+    a: "With diversification it is extremely unlikely. You can lose everything with leverage, a single-company bet or fraudulent schemes. The US market has never gone to zero, but it fell 86% in 1929-1932 and 57% in 2007-2009."
   - q: "Is now a bad time to invest?"
-    a: "No, the best time is always now. Investing immediately captures about 92% of perfect timing's gain, and even the worst timer beats staying in cash. Time in the market beats timing the market."
+    a: "No, the best time is always now. Investing immediately works almost as well as perfect timing, and even the worst timer beats staying in cash. Time in the market beats timing the market."
   - q: "Do I have too little money to start?"
     a: "No, you can start with 1 dollar. Modern brokers allow fractional shares with no minimum deposit. The main thing is to start and do it regularly."
   - q: "I don't understand finance at all, can I still invest?"
@@ -16,7 +16,7 @@ faq:
   - q: "What if my broker goes bankrupt?"
     a: "Your assets are protected: SIPC insures up to 500000 dollars, assets are held separately from the broker's funds and transferred to another broker in bankruptcy. Cryptocurrencies are not protected by SIPC."
   - q: "The market is at all-time highs, isn't it too late to enter?"
-    a: "No, the S&P 500 spends about 30% of its time at all-time highs and that is normal. The long-term trend is growth, so enter and stay invested."
+    a: "No, on about 30% of trading days the S&P 500 closes within 2% of its record, and that is normal. The long-term trend is growth, so enter and stay invested."
   - q: "What is a realistic amount to start with?"
     a: "About 100-500 dollars for a first purchase. A good plan: a first purchase around 500 dollars, then 100-500 monthly, increasing contributions with each raise."
   - q: "Which broker is best for my situation?"
@@ -179,7 +179,8 @@ Major brokers (Fidelity, Schwab, IBKR):
 **Short answer:** The market is often at highs — that's normal.
 
 ```
-Fact: S&P 500 spends ~30% of its time at all-time highs.
+Fact (1950-2026): on ~30% of trading days the S&P 500 closes within
+2% of its record, and about every 13th day sets a new one.
 
 If you had waited for a "correction":
 ├── In 2013 the market was "too high" — grew another 300%

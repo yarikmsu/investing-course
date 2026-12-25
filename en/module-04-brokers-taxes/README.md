@@ -345,7 +345,9 @@ Advantages:
 └── After 65 — works like Traditional IRA
 
 Requirements:
-└── High-deductible health plan (HDHP)
+└── High-deductible health plan (HDHP). Since 2026, bronze and
+    catastrophic plans from the ACA exchange also qualify
+    (IRS Notice 2026-5)
 
 2026 limit: $4,400 (individual) / $8,750 (family)
 2027 limit: $4,500 (individual) / $9,000 (family)

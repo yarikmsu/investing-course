@@ -58,6 +58,17 @@ A log of significant course updates.
 - Fixed the DCA and DRIP examples. 2022 was the worst year for a 60/40 portfolio
   since 2008, not 1937.
 
+**The remaining pages reread (modules 0 and 2, tools, glossary, exercises):**
+- Visual guide: the fee-loss table was wrong. A fund charging 1% takes ~$180,500
+  from $100,000 over 30 years, not $142,000. Examples now use 7%.
+- The checklists no longer suggest buying "on sale": contribute as planned,
+  rebalance, leave the emergency fund alone. Card debt now means "not ready".
+- Updated the I bond rate (5.51%), 23/5 trading, HSA access for bronze plans and
+  Mind the Gap 2026. Replaced dead links.
+- FAQ: the S&P 500 doesn't "spend 30% of its time at highs"; on 30% of days it closes
+  within 2% of its record.
+- New CI check: fund fees, and matching dollar amounts and percentages in RU and EN.
+
 ---
 
 ## 2026-07 — Content & product review

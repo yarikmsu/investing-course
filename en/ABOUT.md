@@ -71,7 +71,7 @@ This course is based on the **Bogleheads** philosophy — an investment approach
 
 - [Bogleheads.org](https://www.bogleheads.org/) — official community forum
 - [Bogleheads Wiki](https://www.bogleheads.org/wiki/Main_Page) — Bogleheads encyclopedia
-- [Vanguard Research](https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/research.html) — Vanguard research
+- [Vanguard Research](https://investor.vanguard.com/investor-resources-education) — Vanguard research
 
 ---
 
@@ -121,12 +121,12 @@ Why free:
 Research shows:
 
 SPIVA Scorecard (S&P Global, 2023):
-├── 87% of active funds underperformed S&P 500 over 15 years
+├── 88% of active funds underperformed S&P 500 over 15 years
 ├── 92% of active funds underperformed over 20 years
 └── Reason: high fees + inability to consistently predict the market
 
 Vanguard Research:
-├── Each 1% in fees reduces capital by ~25% over 35 years
+├── Each 1% in fees reduces capital by ~28% over 35 years
 ├── Low costs are the main predictor of fund success
 └── Simple portfolios work as well as complex ones
 ```

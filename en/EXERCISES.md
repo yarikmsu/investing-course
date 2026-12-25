@@ -190,11 +190,9 @@ There is no guarantee: Japan's market only regained its 1989 high in 2024. That 
 <details>
 <summary markdown="span"><b>C) Buy more at low prices</b></summary>
 
-✅ **Excellent choice (if you have spare cash).**
+✅ **Good choice, if it means rebalancing to your target weights.**
 
-Buying during a drop = buying at a discount. Rebalancing requires buying depreciated assets.
-
-"Buy when there's blood in the streets" — Baron Rothschild
+Rebalancing already is buying what got cheaper, within set limits. Don't touch your emergency fund and don't borrow: the market can fall further, and nobody knows in advance where the bottom is.
 
 </details>
 
@@ -231,7 +229,7 @@ _________________________________
 **Maria** started investing at 25, $300/month.
 **Peter** started at 35, $500/month.
 
-Both invest until 65 at 8% annually.
+Both invest until 65 at 7% annually.
 
 Who will have more at retirement?
 
@@ -240,13 +238,13 @@ Who will have more at retirement?
 
 **Maria (40 years of investing):**
 - Invested: $300 × 12 × 40 = $144,000
-- Accumulated: **$1,045,000**
+- Accumulated: **$787,000**
 
 **Peter (30 years of investing):**
 - Invested: $500 × 12 × 30 = $180,000
-- Accumulated: **$745,000**
+- Accumulated: **$610,000**
 
-**Conclusion:** Maria invested $36,000 LESS but accumulated $300,000 MORE!
+**Conclusion:** Maria invested $36,000 LESS but accumulated $177,000 MORE!
 
 Time matters more than contribution amount.
 
@@ -325,14 +323,14 @@ Result after 30 years = $100,000 × (1.0600)^30 = $_______
 <summary markdown="span"><b>Show solution</b></summary>
 
 **Cheap ETF (0.03%):**
-$100,000 × (1.0697)^30 = **$753,000**
+$100,000 × (1.0697)^30 = **$755,000**
 
 **Expensive fund (1.00%):**
 $100,000 × (1.0600)^30 = **$574,000**
 
-**Difference: $179,000!**
+**Difference: ~$180,500!**
 
-That's almost **double the initial capital** lost to fees!
+Fees took **1.8 times what you invested at the start**!
 
 **Conclusion:** Expense ratio is critical. Choose ETFs with fees <0.10%.
 
@@ -486,12 +484,14 @@ Or use an online calculator: [investor.gov/calculator](https://www.investor.gov/
 | Starting capital | $10,000 |
 | Return | 7% |
 
-**Required monthly contribution:** ~$550
+**Required monthly contribution:** ~$490
 
-**Calculation:**
-- $10,000 grows to ~$107,000 ($10,000 × 1.07^35)
-- Contributions ~$550/mo ≈ $6,600/yr for 35 years → ~$912,000
-- Total: ~$912,000 (contributions) + ~$107,000 (starting) ≈ $1,019,000 — goal met ✅
+**Calculation (formula from step 3, r = 7% ÷ 12, n = 420):**
+- $10,000 grows to ~$115,000
+- Contributions of $490/mo for 35 years → ~$883,000
+- Total: ~$998,000, almost exactly the goal
+
+⚠️ At 2.5% inflation, that million in 35 years buys what ~$421,000 buys today. If you need a million in today's money, set the goal at ~$2,370,000.
 
 </details>
 
@@ -506,7 +506,7 @@ Or use an online calculator: [investor.gov/calculator](https://www.investor.gov/
 | Starting capital | $5,000 |
 | Return | 5% (more conservative for short term) |
 
-**Required monthly contribution:** ~$1,000
+**Required monthly contribution:** ~$930
 
 **Important:** For short timeframes, use more conservative investments or savings accounts.
 
@@ -524,7 +524,7 @@ Or use an online calculator: [investor.gov/calculator](https://www.investor.gov/
 | Starting capital | $0 |
 | Return | 7% |
 
-**Required monthly contribution:** ~$580
+**Required monthly contribution:** ~$570
 
 **Tip:** Use a 529 plan for tax benefits.
 

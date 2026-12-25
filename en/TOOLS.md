@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Tools
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 parent: "Reference"
 nav_order: 3
 description: "Calculators, brokers, and investor resources"
@@ -44,8 +44,8 @@ permalink: /TOOLS/
 | **Fidelity** | $0 | $0 | Excellent support, fractional shares |
 | **Charles Schwab** | $0 | $0 | Wide selection, banking services |
 | **Vanguard** | $0 | $0 | Creators of index investing |
-| **Robinhood** | $0 | $0 | Simple interface (for beginners) |
-| **M1 Finance** | $0 | $100 | Automatic rebalancing |
+| **Robinhood** | $0 | $0 | Simple interface (⚠️ see below) |
+| **M1 Finance** | $0 per trade; $3/mo if balance < $10,000 | $100 | Automatic rebalancing |
 
 ```
 Recommendation for beginners:
@@ -67,11 +67,11 @@ Recommendation for beginners:
 |--------|-----------|----------|
 | **Interactive Brokers** | 200+ countries | Main choice for non-residents |
 | **Saxo Bank** | Europe, Asia | European broker |
-| **eToro** | 100+ countries | Social trading |
+| **eToro** | 100+ countries | Social trading; ⚠️ some products are CFDs, not the securities themselves |
 
 ```
 Recommendation for non-residents:
-└── Interactive Brokers — the only serious choice
+└── Interactive Brokers — the main choice
     ├── Low commissions
     ├── Access to all markets
     └── W-8BEN online
@@ -87,7 +87,7 @@ Recommendation for non-residents:
 |------|-------------|
 | [investor.gov/calculator](https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator) | Official SEC calculator |
 | [nerdwallet.com/calculator](https://www.nerdwallet.com/calculator/compound-interest-calculator) | Simple and visual |
-| [bankrate.com](https://www.bankrate.com/calculators/savings/compound-savings-calculator.aspx) | With visualization |
+| [bankrate.com](https://www.bankrate.com/banking/savings/compound-savings-calculator/) | With visualization |
 
 ### Retirement Calculators
 
@@ -205,7 +205,7 @@ Example: compare VTI and VOO over 10 years
 | Source | Description | |
 |--------|-------------|:-:|
 | [tradingview.com](https://www.tradingview.com) | Charts and technical analysis | 💰 |
-| [stockcharts.com](https://stockcharts.com) | Professional charts | 💰 |
+| [chartschool.stockcharts.com](https://chartschool.stockcharts.com/) | Guide to reading charts | 🆓 |
 | [macrotrends.net](https://www.macrotrends.net) | Long-term trends | 🆓 |
 | [fred.stlouisfed.org](https://fred.stlouisfed.org) | Federal Reserve economic data | 🆓 |
 
