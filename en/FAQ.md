@@ -32,7 +32,7 @@ faq:
   - q: "What taxes will I pay?"
     a: "US residents: qualified dividends and long-term gains 0-20%, ordinary income up to 37%, plus a 3.8% NIIT for high earners. Non-residents: dividends 30% (or the applicable treaty rate with W-8BEN, which may be 0%, 10%, or 15%), 0% US tax on portfolio capital gains (but US real-property gains under FIRPTA, and non-residents present 183+ days in the US, can still be taxed), plus US estate tax on US-situs assets above 60000 dollars and tax in your own country."
   - q: "Do I need an accountant?"
-    a: "To start, no, if you only hold ETFs in a regular account and your situation is simple. You need one for complex tax situations, a large non-resident portfolio or income from several countries."
+    a: "To start, no, if you only hold ETFs in a regular account and your situation is simple. You need one for complex tax situations, a large non-resident portfolio, accounts abroad or income from several countries."
   - q: "What is W-8BEN and why should I complete it?"
     a: "It is a form for non-US residents that confirms you are not a US resident and reduces the 30% dividend tax to the applicable treaty rate, which may be 0%, 10%, or 15% (or no reduction if there is no treaty). It is valid for 3 years and should be completed immediately when opening an account."
   - q: "How do I report in my country?"
@@ -360,8 +360,12 @@ Needed if:
 ├── Complex tax situation
 ├── You're a non-resident with a large portfolio
 ├── You have income from multiple countries
+├── You live in the US with accounts or funds abroad
+├── You're in the US on a student visa (F, J, M, Q)
 └── You're unsure about something
 ```
+
+> 🌍 Accounts abroad and student visas: [Ties to Two Countries](/investing-course/en/CROSS-BORDER/)
 
 ---
 

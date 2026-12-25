@@ -3,7 +3,7 @@ layout: default
 title: "Advanced Strategies"
 last_reviewed: 2026-07-15
 parent: "For Different Audiences"
-nav_order: 2
+nav_order: 3
 description: "Tax-loss harvesting, Roth conversion, Estate planning"
 permalink: /ADVANCED/
 ---
@@ -197,7 +197,8 @@ Caveats — this is the whole point, get them right:
 └── So harvest gains ONLY up to the remaining room under the ceiling
 
 (c) The gain RAISES your MAGI/AGI — knock-on effects:
-├── ACA (Obamacare) premium subsidies may shrink
+├── Your ACA (Obamacare) subsidy may vanish COMPLETELY —
+│   see the box below
 ├── More of your Social Security becomes taxable (up to 85%)
 ├── IRMAA — Medicare premium surcharges (Part B/D)
 └── Look at the whole picture, not just the 0% rate
@@ -213,11 +214,25 @@ Caveats — this is the whole point, get them right:
     (a conversion also fills the bracket and competes for the same room)
 ```
 
-> 💡 **Example (2027).** A single retiree with $30,000 of taxable income has
-> $21,050 of headroom below the 0% ceiling ($51,050). They sell VTI
-> with a $20,500 long-term gain and rebuy it immediately: federal tax on
-> the gain is **$0**, and the basis is stepped up by $20,500. Another $550
-> of gain on top and the excess would have fallen into the 15% bracket.
+> 🔴 **ACA marketplace insurance: a cliff, not a slope.** Since 2026 the subsidy
+> (premium tax credit) is available only up to 400% of the federal poverty line.
+> One dollar more and it is gone completely, and you repay everything already
+> paid to the insurer that year: there is no repayment cap any more.
+> For 2027 coverage the line is **$63,840** for one person and **$86,560** for two
+> (outside Alaska and Hawaii). Capital gains, Roth conversions and the untaxed
+> part of Social Security all count as income. As of December 2026, Congress had
+> not extended the earlier, more generous subsidies.
+
+> 💡 **Example (2027).** An early retiree lives alone with $46,600 of ordinary
+> income. After the $16,600 standard deduction, $30,000 is taxable, which leaves
+> $21,050 below the 0% ceiling ($51,050). But their insurance comes from the ACA
+> marketplace, and the $63,840 line is only $17,240 away. They sell VTI with a
+> $17,000 long-term gain and rebuy it at once: income is $63,600, federal tax on
+> the gain is **$0**, the subsidy is safe and the basis is up by $17,000.
+>
+> With a $20,500 gain the tax would also be $0. But income of $67,100 would
+> cross the line, and the whole year's subsidy would have to be repaid. Without
+> marketplace insurance, only the $21,050 limit matters.
 >
 > ⚠️ This is educational material, not tax advice. Realizing the gain
 > raises MAGI (ACA, SS taxation, IRMAA) and may be taxed by your state —
@@ -350,6 +365,11 @@ When it's beneficial:
 ├── Have money outside IRA to pay the tax
 └── Young age (more time for growth)
 ```
+
+> 🔴 **Three checks before you convert:**
+> 1. **You can't undo it.** Since 2018 a conversion is final. Many people convert in December, when the year's income is already clear.
+> 2. **Marketplace insurance.** The converted amount counts as income and can cost you the whole ACA subsidy (see Tax-Gain Harvesting above).
+> 3. **RMD first.** From age 73, take this year's required distribution, then convert. A converted RMD counts as an excess contribution, taxed at 6% a year.
 
 #### Roth Conversion Ladder (for early retirement)
 

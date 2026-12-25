@@ -15,6 +15,18 @@ A log of significant course updates.
 
 ---
 
+## 2026-12 — Tax review (CPA)
+
+**Gaps that could have been expensive:**
+- New page, [Ties to Two Countries](/investing-course/en/CROSS-BORDER/): US residents with
+  accounts and funds abroad (FBAR, Form 8938, PFIC) and students on F, J, M, Q visas.
+- SEPP: payments can't stop before the later of 5 years or age 59½.
+- Since 2026 the ACA subsidy vanishes completely above 400% of the poverty line; the
+  tax-gain harvesting example now respects that limit.
+- How to fix an excess IRA contribution, and why a Roth conversion can't be undone.
+
+---
+
 ## 2026-12 — Experienced-investor review
 
 **Errors that could have cost readers money:**

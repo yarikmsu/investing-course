@@ -112,6 +112,8 @@ Are you a US Resident?
           + Complete W-8BEN form!
 ```
 
+> 🌍 In the US on a student visa (F, J, M, Q), or do you still have accounts abroad? Read [Ties to Two Countries](/investing-course/en/CROSS-BORDER/): your taxes and reports are different.
+
 ### Step-by-Step Process
 
 ```

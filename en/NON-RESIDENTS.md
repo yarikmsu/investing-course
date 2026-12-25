@@ -36,6 +36,8 @@ Examples:
 └── Other international investors
 ```
 
+> 🎓 **Living in the US on an F, J, M or Q visa?** The IRS probably sees you as a nonresident too, but you usually owe 30% on gains. Your section is [Ties to Two Countries](/investing-course/en/CROSS-BORDER/).
+
 ---
 
 ## Key Restrictions for Non-Residents
@@ -942,6 +944,8 @@ When moving to the US:
 > non-willful; willful up to the greater of ~$160k or 50% of the balance).
 > This stacks on top of the PFIC reporting for any UCITS funds you hold.
 >
+> All the forms, thresholds and deadlines in one table: [Ties to Two Countries](/investing-course/en/CROSS-BORDER/).
+>
 > ⚠️ This is educational material, not tax advice — verify on IRS.gov and
 > consult a cross-border specialist.
 
@@ -968,7 +972,7 @@ Important:
 ```
 Investing in the US for non-residents:
 ├── ✅ Accessible through international brokers (IB)
-├── ✅ No capital gains tax in US
+├── ✅ Usually no US tax on capital gains (exception: 183+ days in the US)
 ├── ⚠️ Dividend tax 15-30% (withheld)
 ├── ❌ No access to IRA, 401(k), HSA
 └── 📋 Need to declare in your residence country
