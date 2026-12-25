@@ -875,7 +875,8 @@ Why it matters:
    └── Need to be in market to not miss the rally
 
 5. Patience — the investor's main quality
-   ├── $10,000 in 2007 → $38,000+ in 2025
+   ├── $10,000 in October 2007 → $67,300 in December 2026
+│   (S&P 500 with dividends)
    ├── Through any crisis
    ├── Without trying to guess the market
    └── Simply by staying invested

@@ -460,8 +460,9 @@ Plus:
 ├── Service subscriptions: ~$3,000
 └── TOTAL hidden costs: $23,000
 
-$50,000 → ~$71,900 minus $23,000 of costs = ~$48,900
-After costs: about 0% annually
+$50,000 → ~$71,900 minus $11,000 of commissions and
+subscriptions = ~$60,900: about 4% annually before taxes
+Minus $12,000 of taxes = ~$48,900: about 0% annually
 
 What if I had just bought VTI in 2012?
 ├── $50,000 → ~$99,000 by the end of 2016 (before taxes)
@@ -477,7 +478,7 @@ What happened:
 ├── Calculated real results over 5 years
 ├── Realized: S&P 500 beat me every year (except the first)
 ├── Counted time: 5,000+ hours on trading
-├── Counted money: $23,000 on commissions and services
+├── Counted money: $23,000 on commissions, services and taxes
 └── Read John Bogle's "The Little Book of Common Sense Investing"
 
 Realization:
@@ -535,7 +536,8 @@ Portfolio:
 └── Time spent: ~40 hours over 7 years
 
 Comparison with first 5 years:
-├── Active trading: ~0% annually after costs, 5,000 hours
+├── Active trading: ~4% annually after costs, before taxes,
+│   5,000 hours
 │   (S&P 500 over the same years: 14.7% annually)
 └── Passive: 10.2% annually, 40 hours
     (S&P 500 over the same years: 13.4% annually)
@@ -546,8 +548,8 @@ Comparison with first 5 years:
 ```
                         Active          Passive
 ────────────────────────────────────────────────────
-Return (annually)       ~0%             10.2%
-after costs
+Return (annually)       ~4%             10.2%
+after costs, before taxes
 Time per year           1,000 hours     6 hours
 Commissions             $1,600/year     ~$20-110/year
 Stress                  High            Minimal
@@ -569,7 +571,7 @@ been negative in real terms over some decades).
 ```
 ┌────────────────────────────────────────────────────────────┐
 │  "I spent 5 years trying to beat the market.              │
-│   Spent 5,000 hours and $23,000 on commissions.           │
+│   Spent 5,000 hours and $23,000 on costs and taxes.       │
 │   And lost to simple VTI.                                  │
 │                                                            │
 │   Now I spend 30 minutes a month and get the market's     │
