@@ -166,16 +166,19 @@ Non-US resident:
 SIPC (Securities Investor Protection Corporation)
 
 What it protects:
-├── Up to $500,000 per brokerage account
+├── Up to $500,000 per customer in each ownership "capacity"
 ├── Including up to $250,000 in cash
 ├── In case of broker bankruptcy
-├── Separate account = separate protection
-└── Joint account = separate protection
+└── Capacities: individual, joint, Traditional IRA, Roth IRA —
+    each has its own $500,000 limit
+
+⚠️ Two individual accounts at the SAME broker are one capacity:
+   they are added together and share one $500,000 limit
 
 Does NOT protect:
 ├── Market losses
 ├── Poor investment decisions
-├── Broker fraud
+├── Buying worthless or "junk" securities
 ├── Cryptocurrencies
 ├── Forex
 └── Commodity futures
@@ -187,7 +190,7 @@ Additional protection:
 └── Ask broker: "Excess SIPC coverage?"
 ```
 
-> 💡 **Practical tip:** If you have >$500,000, consider splitting between two brokers for maximum SIPC protection.
+> 💡 **Practical tip:** If you have >$500,000 in one capacity, consider splitting it between two **brokers** — a second account of the same type at the same broker adds no protection. 📖 Source: [SIPC](https://www.sipc.org/for-investors/investors-with-multiple-accounts)
 
 ---
 
@@ -413,20 +416,24 @@ If you have a limited budget, contribute in this order:
    └── Example: employer gives 50% match up to 6%
        → contribute at least 6% of salary
 
-2. Roth IRA up to limit ($7,500)     ← Tax diversification
+2. HSA up to limit ($4,400/$8,750)   ← Triple benefit (if HDHP)
+   └── No federal tax on contribution, growth or medical withdrawals
+
+3. Roth IRA up to limit ($7,500)     ← Tax diversification
    └── Tax-free growth and withdrawal
 
-3. 401(k) up to limit ($24,500)      ← Reduces taxes now
+4. 401(k) up to limit ($24,500)      ← Reduces taxes now
    └── If Roth 401(k) available — consider 50/50
-
-4. HSA up to limit ($4,400/$8,750)   ← Triple benefit (if HDHP)
-   └── Can be used as retirement account
 
 5. Taxable account                    ← No limits
    └── Flexibility, but fewer tax benefits
 ```
 
 > 💡 **Why is match priority #1?** If employer gives 50% match, that's an instant 50% return on your money. No investment can give such guaranteed returns.
+
+> 💡 **Why is the HSA right after the match?** It's the only account where the contribution, the growth and the withdrawal (for medical costs) are all free of federal tax. This is the usual order, not a rule: if an HDHP doesn't suit your health needs, don't choose one just for the HSA. And if your 401(k) has cheap funds and you want the deduction now, steps 3 and 4 can swap.
+
+> ⚠️ **California and New Jersey don't follow the federal HSA rules.** Contributions aren't deductible on the state return, and interest and gains inside the account are generally taxed by the state every year. The federal benefit stays, so an HSA is often still worth it, but count the state tax and check your state's current instructions.
 
 ### Withdrawal Rules and Penalties
 

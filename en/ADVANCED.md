@@ -53,12 +53,12 @@ Example:
 ├── Bought VTI for $10,000
 ├── VTI dropped to $8,000 (loss of $2,000)
 ├── Sell VTI, realize $2,000 loss
-├── Immediately buy ITOT (similar ETF)
+├── Immediately buy VOO (similar ETF, different index)
 └── Savings: $2,000 × 15% = $300 in taxes
 ```
 
 > ℹ️ **Important: TLH mainly DEFERS tax, it doesn't erase it.**
-> Buying the replacement (ITOT) gives you a lower basis, so the
+> Buying the replacement (VOO) gives you a lower basis, so the
 > harvested loss largely resurfaces as a bigger future gain. The
 > durable benefit comes from the deferral (time value of money), the
 > up-to-$3,000/yr offset against ordinary income at a higher rate
@@ -75,19 +75,29 @@ Wash Sale Rule (30-Day Rule):
 └── Applies to ALL your accounts (including IRA)
 
 What counts as "substantially identical":
-├── Same asset (VTI → VTI) ❌
-├── ETF tracking same index from different provider ⚠️ (debatable)
-├── Similar but different index ✓
-└── Example: VTI (Total Market) → VOO (S&P 500) ✓
+Two questions: is the index the same, and do the holdings overlap?
+├── Same fund (VTI → VTI) ❌
+├── Same index, different provider (VOO → SPY) ❌ best avoided
+├── Different index, nearly the same holdings (VTI → ITOT)
+│   ⚠️ gray area
+└── Different index AND a different set of holdings
+    (VTI → VOO) ✓ most conservative
 
-Conservative (defensible) approach — swap to a DIFFERENT index:
+Conservative (defensible) approach — a different index AND different coverage:
 ├── VTI (Total Market) ↔ VOO (S&P 500)
-├── VOO (S&P 500) ↔ VXF (Extended Market) or VTI (Total Market)
-├── VXUS (total ex-US) ↔ a different international index
-└── BND (aggregate) ↔ a different bond index
+├── VOO (S&P 500) ↔ VXF (Extended Market)
+├── VXUS (total ex-US) ↔ VEA (developed markets only)
+└── BND (aggregate) ↔ VGIT (Treasuries only)
 
-⚠️ Gray area — swapping WITHIN the same index:
-├── VTI ↔ ITOT, SCHB, SPTM (all = Total Market)
+⚠️ Gray area — nearly the same holdings:
+├── VTI ↔ ITOT, SCHB (different indexes: CRSP, S&P, Dow Jones,
+│   but almost the same stocks inside)
+├── VXUS ↔ IXUS (different indexes, similar holdings)
+├── BND ↔ AGG, SCHZ (almost the same index — higher risk)
+├── The IRS has not said where the line is
+└── Widely used, but not officially approved
+
+❌ Best avoided — THE SAME index:
 ├── VOO ↔ IVV, SPY, SPLG (all = S&P 500)
 ├── The IRS has never ruled that two ETFs tracking the same
 │   index are NOT "substantially identical"
@@ -723,10 +733,12 @@ TIPS (Treasury Inflation-Protected Securities):
 | Purchase limit | $10,000/year | Unlimited |
 | Liquidity | 1 year lock-up | Instant |
 | Minimum | $25 | 1 ETF share price |
-| State tax | No | Yes |
+| State tax | No | No — on TIPS income* |
 | Volatility | No | Yes (price fluctuates) |
 | TreasuryDirect | Required | Through broker |
 | For IRA | Cannot hold | Can hold |
+
+\* TIPS interest and inflation adjustments are exempt from state tax, like other US Treasuries. A fund passes this on only for its share of income from US government obligations, and a gain on selling the **fund's shares** is state-taxable as usual.
 
 #### How I-Bonds Work
 
