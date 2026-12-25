@@ -13,7 +13,7 @@ permalink: /SOURCES/
 
 > All key claims in this course are backed by research and official data.
 >
-> **Last updated:** May 2026
+> **Last updated:** December 2026
 
 ---
 
@@ -226,6 +226,12 @@ Source: IRS.gov
 ├── HSA: $4,400 individual / $8,750 family
 └── SEP IRA: lesser of $72,000 or 25% of income
 
+2027 (Notice 2026-66; HSA from Rev. Proc. 2026-24):
+├── 401(k): $25,500 (+ $8,500 if 50+)
+├── IRA: $7,500 (+ $1,100 if 50+)
+├── HSA: $4,500 individual / $9,000 family
+└── SEP IRA: lesser of $75,000 or 25% of income
+
 Updates published October-November each year.
 Link: irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions
 ```
@@ -238,6 +244,11 @@ Source: IRS.gov
 Long-Term Capital Gains (2026):
 ├── 0%: up to $49,450 (single) / $98,900 (married)
 ├── 15%: up to $545,500 (single) / $613,700 (married)
+└── 20%: above these thresholds
+
+Long-Term Capital Gains (2027, Rev. Proc. 2026-35):
+├── 0%: up to $51,050 (single) / $102,100 (married)
+├── 15%: up to $563,200 (single) / $633,600 (married)
 └── 20%: above these thresholds
 
 Link: irs.gov/taxtopics/tc409

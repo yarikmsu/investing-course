@@ -220,9 +220,9 @@ By geography:
 | SPY | SPDR S&P 500 | S&P 500 | 0.09% |
 | VOO | Vanguard S&P 500 | S&P 500 | 0.03% |
 | VTI | Vanguard Total Stock | Entire US market | 0.03% |
-| QQQ | Invesco NASDAQ-100 | NASDAQ-100 | 0.20% |
-| VEA | Vanguard FTSE Developed | Developed markets | 0.05% |
-| VWO | Vanguard FTSE Emerging | Emerging markets | 0.08% |
+| QQQ | Invesco NASDAQ-100 | NASDAQ-100 | 0.18% |
+| VEA | Vanguard FTSE Developed | Developed markets | 0.03% |
+| VWO | Vanguard FTSE Emerging | Emerging markets | 0.06% |
 | BND | Vanguard Total Bond | US bonds | 0.03% |
 | VNQ | Vanguard Real Estate | US real estate | 0.12% |
 
@@ -258,7 +258,7 @@ Compare:
 | Tax efficiency | Higher | Lower |
 | Automatic investments | Easy (fractional shares) | Easy |
 
-> ℹ️ *As of 2026, the practical ETF minimum is ~$1 thanks to fractional shares at Fidelity and Vanguard (Schwab offers fractional buys via Stock Slices, a narrower lineup). Many flagship index funds now have no minimum (Fidelity ZERO funds = $0; Schwab SWPPX/SWTSX = $0), though some share classes still carry one (e.g., Vanguard Admiral shares are often ~$3,000). Automatic recurring purchases are available for both ETFs (via fractional shares) and mutual funds. ETFs keep their tax-efficiency edge — the in-kind creation/redemption mechanism largely avoids capital-gains distributions.
+> ℹ️ *As of 2026, the practical ETF minimum is ~$1 thanks to fractional shares: at Fidelity and Schwab for most US stocks and ETFs, at Vanguard only for Vanguard's own ETFs. Many flagship index funds now have no minimum (Fidelity ZERO funds = $0; Schwab SWPPX/SWTSX = $0), though some share classes still carry one (e.g., Vanguard Admiral shares are often ~$3,000). Automatic recurring purchases are available for both ETFs (via fractional shares) and mutual funds. ETFs keep their tax-efficiency edge — the in-kind creation/redemption mechanism largely avoids capital-gains distributions.
 
 ### Types of Mutual Funds
 

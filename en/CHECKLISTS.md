@@ -377,12 +377,13 @@ Current allocation:
 □ Checked unrealized gains
    □ Large gains → Don't sell unnecessarily
 □ Maximized contributions to tax-advantaged accounts?
-   □ 401(k): invested $_______ of $24,500 (2026)
-      (+$8,000 catch-up at 50+, or +$11,250 at ages 60-63,
-       which REPLACES the $8,000 rather than stacking on it)
-   □ IRA: invested $_______ of $7,500 (2026) (+$1,100 at 50+)
-   □ HSA (if applicable): invested $_______ of $4,400 self-only /
-      $8,750 family (2026) (+$1,000 at 55+)
+   □ 401(k): invested $_______ of $25,500 (2027; $24,500 in 2026)
+      (2027: +$8,500 catch-up at 50+, or +$11,750 at ages 60-63,
+       which REPLACES the $8,500 rather than stacking on it)
+   □ IRA: invested $_______ of $7,500 (2026 and 2027) (+$1,100 at 50+)
+      2026 contributions are allowed until April 15, 2027
+   □ HSA (if applicable): invested $_______ of $4,500 self-only /
+      $9,000 family (2027; $4,400 / $8,750 in 2026) (+$1,000 at 55+)
 ```
 
 ### Data Updates

@@ -355,10 +355,13 @@ Examples (as of writing):
 ├── Johnson & Johnson (JNJ) — 60+ years
 ├── Coca-Cola (KO) — 60+ years
 ├── Procter & Gamble (PG) — 60+ years
-├── 3M (MMM) — 60+ years
 ├── Walmart (WMT) — 50+ years
 └── McDonald's (MCD) — 45+ years
 ```
+
+> ⚠️ **A long streak is not a guarantee.** 3M (MMM) raised its dividend for more
+> than 60 years in a row, then cut it by more than half in 2024 after spinning
+> off its healthcare business, and dropped out of the Aristocrats.
 
 ### Key Metrics
 

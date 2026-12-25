@@ -92,7 +92,7 @@ Key factors:
 | Feature | Fidelity | Schwab | Vanguard | Interactive Brokers | Robinhood |
 |---------|----------|--------|----------|--------------------:|-----------|
 | **Stock/ETF commission** | $0 | $0 | $0 | $0 (Lite) | $0 |
-| **Fractional shares** | ✅ | ✅ | ❌ | ✅ | ✅ |
+| **Fractional shares** | ✅ | ✅ | Vanguard ETFs only | ✅ | ✅ |
 | **Minimum to open** | $0 | $0 | $0 | $0 | $0 |
 | **Research** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐ |
 | **Mobile app** | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
@@ -216,7 +216,7 @@ Individual Retirement Account with tax-deferred growth.
 ```
 Characteristics:
 ├── Contributions reduce taxable income — NOT always (see below)
-├── 2026 limit: $7,500 ($8,600 if 50+)
+├── 2026 and 2027 limit: $7,500 ($8,600 if 50+)
 ├── Requires earned income (compensation) ≥ the amount contributed
 ├── Tax-deferred growth (taxed on withdrawal)
 ├── Tax on withdrawal
@@ -227,16 +227,16 @@ Characteristics:
 > ⚠️ **The deduction is not automatic.** If **neither you nor your spouse** is
 > covered by a workplace retirement plan (401(k), etc.), your contribution is
 > **fully deductible at any income.** Once either spouse is covered, the
-> deduction phases out over a 2026 MAGI range — and **which** range applies
+> deduction phases out over a MAGI range — and **which** range applies
 > depends on **who** is covered (being covered yourself phases out far earlier
 > than only your spouse being covered):
 >
-> | Your situation (2026) | MAGI phase-out range |
-> |---|---|
-> | Single / HoH | $81,000–$91,000 |
-> | MFJ (you are covered) | $129,000–$149,000 |
-> | MFJ (only spouse is covered) | $242,000–$252,000 |
-> | MFS | $0–$10,000 (not indexed) |
+> | Your situation | 2026 phase-out (MAGI) | 2027 phase-out (MAGI) |
+> |---|---|---|
+> | Single / HoH | $81,000–$91,000 | $83,000–$93,000 |
+> | MFJ (you are covered) | $129,000–$149,000 | $133,000–$153,000 |
+> | MFJ (only spouse is covered) | $242,000–$252,000 | $250,000–$260,000 |
+> | MFS (not indexed) | $0–$10,000 | $0–$10,000 |
 >
 > Above the top of the range the contribution becomes **nondeductible** —
 > its basis is tracked on **Form 8606**. This is precisely the setup for the
@@ -251,7 +251,7 @@ Retirement account with tax now, but no tax later.
 ```
 Characteristics:
 ├── Contributions from after-tax income
-├── 2026 limit: $7,500 ($8,600 if 50+)
+├── 2026 and 2027 limit: $7,500 ($8,600 if 50+)
 ├── Requires earned income (compensation) ≥ the amount contributed
 ├── Tax-FREE growth
 ├── Tax-FREE withdrawal (after 59.5)
@@ -272,6 +272,7 @@ Employer-sponsored retirement plan.
 Characteristics:
 ├── Contributions reduce taxable income
 ├── 2026 limit: $24,500 ($32,500 if 50+)
+├── 2027 limit: $25,500 ($34,000 if 50+)
 ├── Often includes employer matching
 ├── Limited investment choices
 └── Can rollover to IRA when changing jobs
@@ -288,6 +289,7 @@ Types:
 | Tax deduction | Yes | No | Yes |
 | Tax on withdrawal | Yes | No | Yes |
 | 2026 contribution limit | $7,500 | $7,500 | $24,500 |
+| 2027 contribution limit | $7,500 | $7,500 | $25,500 |
 | Employer match | No | No | Possible |
 | RMD | Yes | **No** | Yes* |
 
@@ -346,6 +348,7 @@ Requirements:
 └── High-deductible health plan (HDHP)
 
 2026 limit: $4,400 (individual) / $8,750 (family)
+2027 limit: $4,500 (individual) / $9,000 (family)
 ```
 
 > ⚠️ **Penalty and tax on non-medical withdrawals:**
@@ -378,7 +381,7 @@ Qualified Expenses:
 | Parameter | Value |
 |-----------|-------|
 | Contribution limit | ~$300K-$500K lifetime (varies by state) |
-| Annual contribution without gift tax | $19,000 (or $95K superfunding over 5 years) |
+| Annual contribution without gift tax | 2026: $19,000 (or $95K superfunding over 5 years)<br>2027: $20,000 (or $100K) |
 | Penalty for non-qualified | 10% + tax on earnings |
 
 > ⚠️ **Form 709 for superfunding.** A gift to any one recipient above $19,000
@@ -391,14 +394,16 @@ Qualified Expenses:
 > $76K draws down your lifetime exemption. **Done correctly, the election spreads
 > it as $19K/year, each fully covered by the annual exclusion — so no gift tax
 > and no lifetime-exemption use** at exactly $95K. You dip into the lifetime
-> exemption ($15M per person, 2026) only if you give above the electable amount,
-> or make other gifts to that same beneficiary during the 5 years.
+> exemption ($15M per person in 2026, $15.48M in 2027) only if you give above the
+> electable amount, or make other gifts to that same beneficiary during the
+> 5 years. **From 2027 the exclusion is $20,000**, so superfunding rises to $100K
+> ($200K per couple).
 
 > ⚠️ **SECURE 2.0 (from 2024):** Unused 529 funds can be rolled into the beneficiary's Roth IRA (up to $35K lifetime, account must be open 15+ years).
 >
 > But $35K is a **lifetime** cap, not a one-shot move. The binding limits:
 > - Each year's rollover is capped at that year's Roth contribution limit
->   ($7,500 for 2026; $8,600 if 50+), and that cap is **reduced** by any other
+>   ($7,500 for 2026 and 2027; $8,600 if 50+), and that cap is **reduced** by any other
 >   Traditional/Roth IRA contributions the beneficiary made that year (they share one cap).
 > - The **beneficiary** (not the parent) must have earned income at least equal
 >   to the rollover amount.
@@ -416,13 +421,13 @@ If you have a limited budget, contribute in this order:
    └── Example: employer gives 50% match up to 6%
        → contribute at least 6% of salary
 
-2. HSA up to limit ($4,400/$8,750)   ← Triple benefit (if HDHP)
+2. HSA up to limit                   ← Triple benefit (if HDHP)
    └── No federal tax on contribution, growth or medical withdrawals
 
-3. Roth IRA up to limit ($7,500)     ← Tax diversification
+3. Roth IRA up to limit              ← Tax diversification
    └── Tax-free growth and withdrawal
 
-4. 401(k) up to limit ($24,500)      ← Reduces taxes now
+4. 401(k) up to limit                ← Reduces taxes now
    └── If Roth 401(k) available — consider 50/50
 
 5. Taxable account                    ← No limits
@@ -574,17 +579,22 @@ After owner's death (since 2020):
 
 > 💡 **Strategy:** Roth Conversion before age 73 allows avoiding RMD and passing more to heirs tax-free. Details in [ADVANCED](/investing-course/en/ADVANCED/).
 
-### Current Limits 2026
+### Current Limits: 2026 and 2027
 
-| Account | 2026 Limit | 50+ Limit | Note |
-|---------|------------|-----------|------|
-| Traditional/Roth IRA | $7,500 | $8,600 | Per person (catch-up $1,100) |
-| 401(k)/403(b) | $24,500 | $32,500 | + employer match (catch-up $8,000) |
-| 401(k) catch-up 60–63 | — | up to $11,250 | Enhanced catch-up (SECURE 2.0) |
-| HSA (individual) | $4,400 | $5,400 (55+) | Requires HDHP (catch-up 55+: $1,000) |
-| HSA (family) | $8,750 | $9,750 (55+) | Requires HDHP |
+| Account | 2026 | 2026, 50+ | 2027 | 2027, 50+ | Note |
+|---------|------|-----------|------|-----------|------|
+| Traditional/Roth IRA | $7,500 | $8,600 | $7,500 | $8,600 | Per person (catch-up $1,100) |
+| 401(k)/403(b) | $24,500 | $32,500 | $25,500 | $34,000 | + employer match (catch-up $8,000 / $8,500) |
+| 401(k), ages 60–63 | — | $35,750 | — | $37,250 | Enhanced catch-up $11,250 / $11,750 (SECURE 2.0) |
+| HSA (individual) | $4,400 | $5,400 (55+) | $4,500 | $5,500 (55+) | Requires HDHP (catch-up 55+: $1,000) |
+| HSA (family) | $8,750 | $9,750 (55+) | $9,000 | $10,000 (55+) | Requires HDHP |
 
-> ℹ️ 2025 limits (for reference): IRA $7,000, 401(k) $23,500, HSA $4,300/$8,550.
+> 📅 **You can make 2026 IRA and HSA contributions until the tax-filing deadline,
+> April 15, 2027.** Tell your broker which year the contribution is for. 2026
+> payroll contributions to a 401(k) end on December 31.
+>
+> ℹ️ Sources: IRS Notice 2025-67 and Notice 2026-66 (IRA, 401(k)); Rev. Proc.
+> 2025-19 and Rev. Proc. 2026-24 (HSA).
 >
 > ⚠️ **The HSA catch-up is age 55+ (not 50!).** It is a fixed $1,000 **per
 > eligible spouse**, and each spouse's catch-up must go into **their own HSA**
@@ -593,7 +603,7 @@ After owner's death (since 2020):
 > $8,750+$1,000=$9,750 (family) — and all $9,750 may sit in that one
 > accountholder's own HSA. For a married couple to capture **both** catch-ups you
 > need **two separate HSAs**: the combined 2026 family ceiling is
-> $8,750+$1,000+$1,000=$10,750, but the second spouse's $1,000 catch-up must go
+> $8,750+$1,000+$1,000=$10,750 (2027: $11,000), but the second spouse's $1,000 catch-up must go
 > into **their own** HSA. So a single HSA tops out at $9,750; $10,750 cannot sit
 > in one account.
 
@@ -603,10 +613,10 @@ After owner's death (since 2020):
 
 | Year | Status | Full Contribution | Partial Contribution | Prohibited |
 |------|--------|-------------------|----------------------|------------|
-| **2025** | Single | up to $150,000 | $150,001-$165,000 | above $165,000 |
-| **2025** | MFJ | up to $236,000 | $236,001-$246,000 | above $246,000 |
 | **2026** | Single | up to $153,000 | $153,001-$168,000 | above $168,000 |
 | **2026** | MFJ | up to $242,000 | $242,001-$252,000 | above $252,000 |
+| **2027** | Single | up to $158,000 | $158,001-$173,000 | above $173,000 |
+| **2027** | MFJ | up to $250,000 | $250,001-$260,000 | above $260,000 |
 
 ### 💡 Calculating Partial Contribution (Phase-out)
 
@@ -614,10 +624,10 @@ After owner's death (since 2020):
 Formula:
 Contribution = $7,500 × (1 - (Your MAGI - Lower threshold) ÷ Phase-out range)
 
-Example (2026, Single, MAGI = $160,500):
-├── Lower threshold: $153,000
-├── Range: $168,000 - $153,000 = $15,000
-├── Excess: $160,500 - $153,000 = $7,500
+Example (2027, Single, MAGI = $165,500):
+├── Lower threshold: $158,000
+├── Range: $173,000 - $158,000 = $15,000
+├── Excess: $165,500 - $158,000 = $7,500
 ├── Coefficient: $7,500 ÷ $15,000 = 0.5
 ├── Contribution: $7,500 × (1 - 0.5) = $3,750
 └── You can contribute up to $3,750 to Roth IRA
@@ -735,10 +745,10 @@ Step 5: Start investing
       "explain": "With a Roth IRA you pay tax now and withdraw tax-free; with a Traditional IRA contributions cut your tax now but tax is paid on withdrawal."
     },
     {
-      "q": "What is the 401(k) contribution limit for 2026?",
-      "options": ["$7,000", "$24,500", "$50,000", "$100,000"],
+      "q": "What is the 401(k) contribution limit for 2027?",
+      "options": ["$7,500", "$25,500", "$50,000", "$100,000"],
       "correct": 1,
-      "explain": "The 2026 employee 401(k) contribution limit is $24,500 (with a catch-up for ages 50+)."
+      "explain": "The 2027 employee 401(k) contribution limit is $25,500 (it was $24,500 in 2026; there is a catch-up for ages 50+)."
     }
   ]
 }
@@ -761,9 +771,9 @@ Step 5: Start investing
 </details>
 
 <details>
-<summary markdown="span"><b>Question 3:</b> What is the 401(k) contribution limit for 2026?</summary>
+<summary markdown="span"><b>Question 3:</b> What is the 401(k) contribution limit for 2027?</summary>
 
-**Answer:** $24,500 (or $32,500 for ages 50+; ages 60–63 get an enhanced catch-up, for $35,750 total).
+**Answer:** $25,500 (or $34,000 for ages 50+; ages 60–63 get an enhanced catch-up, for $37,250 total). In 2026: $24,500 / $32,500 / $35,750.
 
 </details>
 

@@ -129,7 +129,7 @@ For niche ETFs:
 
 | Ticker | Provider | Expense Ratio | Description |
 |--------|----------|---------------|-------------|
-| QQQ | Invesco | 0.20% | Original NASDAQ-100 |
+| QQQ | Invesco | 0.18% | Original NASDAQ-100 |
 | QQQM | Invesco | 0.15% | Mini version, cheaper |
 
 ### International
@@ -212,7 +212,7 @@ Investing **$10,000** for 30 years at 7% annual return:
 | Expense Ratio | Total | Fees over 30 years | You Lost |
 |---------------|-------|-------------------|----------|
 | 0.03% (VOO) | **$75,500** | ~$700 | — |
-| 0.20% (QQQ) | $72,000 | ~$4,100 | $3,500 |
+| 0.18% (QQQ) | $72,400 | ~$3,700 | $3,100 |
 | 0.50% (active fund) | $66,100 | ~$10,000 | $9,400 |
 | 1.00% (expensive fund) | **$57,400** | ~$18,700 | **$18,100** |
 

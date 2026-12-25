@@ -9,7 +9,7 @@ permalink: /ABOUT/
 
 # About This Course
 
-> **Last updated:** January 2026
+> **Last updated:** December 2026
 
 ---
 
