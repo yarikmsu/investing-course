@@ -57,6 +57,16 @@ Ordinary brackets, 2027 (Rev. Proc. 2026-35), upper limit of each bracket:
 | QQQ | 0.18% | Invesco |
 | VWRA, VWCE | 0.14% | Vanguard Europe, 28 July 2026 fee cut |
 
+## Other facts checked in December 2026
+
+| Fact | Value | Source |
+|---|---|---|
+| I bond rate, issued Nov 2026 – Apr 2027 | 5.51% (fixed 1.40%, semiannual inflation 2.04%) | TreasuryDirect |
+| HSA eligibility from 2026 | bronze and catastrophic exchange plans count as HDHPs | IRS Notice 2026-5 |
+| Investor return gap, 10 years to Dec 2025 | 8.7% vs 9.9% a year, ~1.2 pp | Morningstar, US Mind the Gap 2026 |
+| Lump sum beat cost averaging | 68% of the time, global stocks, 1976–2022 | Vanguard, 2023 |
+| S&P 500 closes 1950–2026 | 8% of days a record, 31% within 2% of one | own calculation, Yahoo Finance |
+
 ## Contribution & account limits (2025–2026)
 
 | Item | 2025 | 2026 | Source |

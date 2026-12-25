@@ -3,6 +3,7 @@ name: Content quality gate
 # Гейт качества контента (BL-401):
 #   - внутренние ссылки должны соответствовать объявленным permalink
 #   - наборы файлов ru/ и en/ должны совпадать (кроме RUSSIA.md)
+#   - комиссии фондов — как в VERIFIED-FACTS.md, суммы и проценты в RU и EN совпадают
 #   - расхождение структуры заголовков RU/EN — предупреждение в логе
 on:
   push:
@@ -22,3 +23,6 @@ jobs:
 
       - name: Check links and RU/EN parity
         run: python3 scripts/check-parity.py
+
+      - name: Check fund fees and RU/EN figures
+        run: python3 scripts/check-facts.py

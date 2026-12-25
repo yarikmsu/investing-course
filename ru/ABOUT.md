@@ -71,7 +71,7 @@ permalink: /ABOUT/
 
 - [Bogleheads.org](https://www.bogleheads.org/) — официальный форум сообщества
 - [Bogleheads Wiki](https://www.bogleheads.org/wiki/Main_Page) — энциклопедия Bogleheads
-- [Vanguard Research](https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/research.html) — исследования Vanguard
+- [Vanguard Research](https://investor.vanguard.com/investor-resources-education) — исследования Vanguard
 
 ---
 
@@ -121,12 +121,12 @@ permalink: /ABOUT/
 Исследования показывают:
 
 SPIVA Scorecard (S&P Global, 2023):
-├── 87% активных фондов проиграли S&P 500 за 15 лет
+├── 88% активных фондов проиграли S&P 500 за 15 лет
 ├── 92% активных фондов проиграли за 20 лет
 └── Причина: высокие комиссии + невозможность стабильно предсказывать рынок
 
 Исследование Vanguard:
-├── Каждый 1% комиссии уменьшает капитал на ~25% за 35 лет
+├── Каждый 1% комиссии уменьшает капитал на ~28% за 35 лет
 ├── Низкие расходы — главный предиктор успеха фонда
 └── Простые портфели работают не хуже сложных
 ```
