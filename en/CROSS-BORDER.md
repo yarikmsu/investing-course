@@ -168,14 +168,14 @@ Brokers usually don't withhold this 30% and don't warn you about it. You work it
 |-------------|--------------|
 | Visa holder | US residency usually ends when you leave for good. Give your broker a W-8BEN instead of a W-9. From then on the US takes 30% or the treaty rate from dividends, and US stocks and US ETFs above $60,000 can face [US estate tax](/investing-course/en/NON-RESIDENTS/) |
 | US citizen | Nothing ends. You still file Form 1040, FBAR and Form 8938 every year |
-| Green Card holder | Leaving isn't enough. You stay a US tax resident until you formally give up the card, lose it by an official decision, or claim residence in the other country under a tax treaty |
+| Green Card holder | Leaving isn't enough. You stay a US tax resident until you formally give up the card, lose it by an official decision, or claim residence in the other country under a tax treaty. After 8 years with the card, any of these three can bring in the exit tax below |
 
 - **Ask your broker before you go.** Some US brokers restrict or close the accounts of customers who move abroad.
-- **An IRA or 401(k) can stay where it is.** Once you are a nonresident, a withdrawal usually comes with 30% withholding, or less under a treaty.
+- **An IRA or 401(k) can stay where it is.** Once you are a nonresident, a withdrawal usually comes with 30% withholding, or less under a treaty. Before age 59½ you usually owe another 10% on top. Nobody withholds it: you report it yourself on Form 5329.
 
 ### The Exit Tax
 
-It applies to people who give up US citizenship and to people who had a Green Card in at least 8 of the last 15 tax years. You owe it if **any one** of these is true:
+It applies to people who give up US citizenship and to people who had a Green Card in at least 8 of the last 15 tax years. Claiming residence in another country under a treaty counts as giving up the card. The rules apply to you if **any one** of these is true:
 
 - Your average yearly federal income tax for the last 5 years was above $211,000 (leaving in 2026) or $218,000 (leaving in 2027).
 - Your net worth is $2,000,000 or more.
@@ -192,7 +192,7 @@ How it works (§877A):
     a resident usually don't count here
 ```
 
-> ⚠️ **The third condition catches people with little money too.** Miss Form 8854 and you owe the exit tax whatever your wealth. If you have held a Green Card for 6 or 7 years and may leave, talk to a specialist before the eighth tax year begins: even part of a year counts.
+> ⚠️ **The third condition catches people with little money too.** Miss Form 8854 and these rules apply whatever your wealth: gains above the exempt amount are taxed, and so is your whole IRA. Not filing the form can also cost a $10,000 penalty. If you have held a Green Card for 6 or 7 years and may leave, talk to a specialist before the eighth tax year begins: even part of a year counts.
 
 ---
 

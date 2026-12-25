@@ -512,7 +512,8 @@ New opportunities:
 ├── Student loan payments = employer match eligible
 ├── Emergency savings account in 401(k)
 ├── 529 → Roth IRA (up to $35,000, after 15 years)
-├── Saver's Match from 2027: up to $1,000 a year on a low income
+├── Saver's Match from 2027: up to $1,000 a year on a low income,
+│   claimed on Form 8880-A
 └── Retirement for part-time workers (500+ hours)
 ```
 

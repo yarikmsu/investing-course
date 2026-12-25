@@ -364,7 +364,7 @@ Requirements:
 >   **completely tax-free** — that's the "triple" benefit.
 
 > ⚠️ **When you must stop contributing to an HSA:**
-> - **Medicare.** From the first month you are enrolled, your limit is zero. If you sign up after 65, coverage can be backdated, and HSA contributions for those months become excess with a 6% tax. Stop contributing before you apply.
+> - **Medicare.** From the first month you are enrolled, your limit is zero. If you sign up after 65, coverage is backdated by up to 6 months (but not to before you turned 65), and HSA contributions for those months become excess with a 6% tax. So stop contributing 6 months before you apply for Medicare **or Social Security**: claiming Social Security after 65 starts Medicare Part A too.
 > - **A regular health FSA**, yours or your spouse's, that can pay your medical bills. A limited-purpose FSA (dental and vision) is fine.
 
 ### 529 Plan (College Savings)
@@ -443,7 +443,7 @@ If you have a limited budget, contribute in this order:
 
 > 💡 **Why is match priority #1?** If employer gives 50% match, that's an instant 50% return on your money. No investment can give such guaranteed returns.
 
-> 🎁 **New from 2027: the Saver's Match.** The government adds 50% to the first $2,000 you put into an IRA or 401(k), up to $1,000 a year per person. You get the full match with income (MAGI) up to $20,500 single, $30,750 head of household or $41,000 for a couple filing jointly. It shrinks to zero at $35,500, $53,250 and $71,000. You must be 18 or older, not a full-time student and not someone's dependent. The match goes into a traditional account, not a Roth. It replaces the Saver's Credit for retirement contributions (IRS Notice 2026-48).
+> 🎁 **New from 2027: the Saver's Match.** The government adds 50% to the first $2,000 you put into an IRA or 401(k), up to $1,000 a year per person. You get the full match with income (MAGI) up to $20,500 single, $30,750 head of household or $41,000 for a couple filing jointly. It shrinks to zero at $35,500, $53,250 and $71,000. You must be 18 or older, not a full-time student and not someone's dependent. It is **not automatic**: you claim it on Form 8880-A with your 2027 return, filed in 2028, even if you owe no tax. If you qualify, put the first $2,000 into an IRA or 401(k) **before** the HSA: the HSA earns no match. The match goes into a traditional account, not a Roth. It replaces the Saver's Credit for retirement contributions (IRS Notice 2026-48).
 
 > 💡 **Why is the HSA right after the match?** It's the only account where the contribution, the growth and the withdrawal (for medical costs) are all free of federal tax. This is the usual order, not a rule: if an HDHP doesn't suit your health needs, don't choose one just for the HSA. And if your 401(k) has cheap funds and you want the deduction now, steps 3 and 4 can swap.
 
