@@ -102,7 +102,7 @@ Let's say you bought stock and sold it for a **$10,000** profit.
 | **Long-term** | 2 years | 15%** | **$1,500** | $8,500 |
 | | | **Difference** | **$900** | |
 
-*At income ~$150,000 (24% rate); the 37% rate applies only above $640,600. **At income $50,000-$500,000.
+*At income ~$150,000 (24% rate); the 37% rate applies only above $640,600 (2026) or $661,375 (2027). **At income $50,000-$500,000.
 
 > 📊 **Conclusion:** By waiting another 6 months, you save **$900** on taxes — that's 9% of your profit!
 
@@ -114,7 +114,7 @@ Rule of thumb:
 └──────────────────────────────────────────────────┘
 ```
 
-### Long-Term Capital Gains Tax Rates (2025-2026)
+### Long-Term Capital Gains Tax Rates (2025-2027)
 
 > ⚠️ **Important:** Long-term capital gains are taxed at **0%, 15%, or 20%** — depending on your taxable income. NOT everyone pays 15%!
 
@@ -126,6 +126,9 @@ Rule of thumb:
 | **2026** | | | |
 | Single | up to $49,450 | $49,451-$545,500 | above $545,500 |
 | Married Filing Jointly | up to $98,900 | $98,901-$613,700 | above $613,700 |
+| **2027** | | | |
+| Single | up to $51,050 | $51,051-$563,200 | above $563,200 |
+| Married Filing Jointly | up to $102,100 | $102,101-$633,600 | above $633,600 |
 
 > ℹ️ The TCJA brackets were made permanent by the OBBBA (2025) — there was no sharp jump in rates in 2026. See the OBBBA section below.
 
@@ -148,6 +151,16 @@ Short-term gains (holding < 1 year) are taxed as **ordinary income** on a progre
 | 35% | $256,226-$640,600 | $512,451-$768,700 |
 | 37% | above $640,600 | above $768,700 |
 
+| Rate | Single (2027) | Married Filing Jointly (2027) |
+|---|---|---|
+| 10% | up to $12,800 | up to $25,600 |
+| 12% | $12,801-$52,025 | $25,601-$104,050 |
+| 22% | $52,026-$109,125 | $104,051-$218,250 |
+| 24% | $109,126-$208,325 | $218,251-$416,650 |
+| 32% | $208,326-$264,550 | $416,651-$529,100 |
+| 35% | $264,551-$661,375 | $529,101-$793,650 |
+| 37% | above $661,375 | above $793,650 |
+
 > ⚠️ **The difference can be huge:** At income $150,000, a $10,000 short-term gain is taxed at **24%** = $2,400, while long-term is **15%** = $1,500. Savings of $900!
 
 ### 📜 One Big Beautiful Bill Act (OBBBA, 2025) — What Changed
@@ -159,12 +172,13 @@ Short-term gains (holding < 1 year) are taxed as **ordinary income** on a progre
 ├── TCJA income tax rates made PERMANENT
 │   └── The expected jump in rates in 2026 did NOT happen
 ├── Standard deduction raised and locked in
-│   └── 2025: $15,750 (single) / $31,500 (MFJ); indexed thereafter
-├── State tax deduction cap (SALT): $40,000 (2025), $40,400 (2026)
+│   ├── 2025: $15,750 (single) / $31,500 (MFJ); indexed thereafter
+│   └── 2026: $16,100 / $32,200; 2027: $16,600 / $33,200
+├── State tax deduction cap (SALT): $40,400 (2026), $40,804 (2027)
 │   └── Cap & threshold both rise ~1%/yr through 2029, then revert to $10,000 (2030);
-│       reduced above $505,000 MAGI (2026; $500k base, also +1%/yr)
+│       reduced above $505,000 MAGI (2026) or $510,050 (2027)
 ├── New deduction for seniors 65+: up to $6,000 per person (2025-2028)
-├── Estate tax exemption: $15M (2026), permanent + indexed
+├── Estate tax exemption: $15M (2026), $15.48M (2027); permanent + indexed
 └── New savings accounts for children ("Trump Accounts")
 ```
 
@@ -604,7 +618,7 @@ Schedule B:
 | **Form 8889** | HSA contributions and distributions | HSA (Module 4) |
 | **Form 8960** | NIIT 3.8% → Schedule 2, Line 12 | Investment income (above) |
 | **Form 1116** | Foreign Tax Credit (if foreign tax > $300 single / $600 MFJ) | Dividends / Box 7 (above) |
-| **Form 709** | Gifts over $19,000/yr / 5-year 529 superfunding | 529 (Module 4) |
+| **Form 709** | Gifts to one person over $19,000 for 2026 ($20,000 for 2027) / 5-year 529 superfunding | 529 (Module 4) |
 
 > ℹ️ **Form 5498** is issued by your broker/custodian (usually in May): it
 > confirms IRA contributions, account FMV, and RMDs. You don't file it — it's

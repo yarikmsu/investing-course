@@ -542,7 +542,7 @@ Line 10: Для стандартной ставки по дивидендам о
 
 ```
 Для гражданина/резидента США:
-└── Освобождение ~$15 млн (2026) → почти никто не платит
+└── Освобождение ~$15 млн (2026-2027) → почти никто не платит
 
 Для НЕРЕЗИДЕНТА США (NRA):
 ├── Освобождение всего $60,000
@@ -742,8 +742,8 @@ Distributing (распределяющие):
 | VUAA | Vanguard S&P 500 | S&P 500 | 0.07% | Acc | LSE (USD) |
 | SXR8 | iShares Core S&P 500 | S&P 500 | 0.07% | Acc | Xetra (EUR) |
 | **Весь мир** | | | | | |
-| VWRA | Vanguard FTSE All-World | FTSE All-World | 0.22% | Acc | LSE (USD) |
-| VWCE | Vanguard FTSE All-World | FTSE All-World | 0.22% | Acc | Xetra (EUR) |
+| VWRA | Vanguard FTSE All-World | FTSE All-World | 0.14% | Acc | LSE (USD) |
+| VWCE | Vanguard FTSE All-World | FTSE All-World | 0.14% | Acc | Xetra (EUR) |
 | SWDA | iShares MSCI World | MSCI World | 0.20% | Acc | LSE (GBP) |
 | IWDA | iShares MSCI World | MSCI World | 0.20% | Acc | LSE (USD), Амстердам (EUR) |
 | EUNL | iShares MSCI World | MSCI World | 0.20% | Acc | Xetra (EUR) |

@@ -1000,7 +1000,7 @@ Or simply: 90% VTI + 10% BND.
 </details>
 
 <details>
-<summary markdown="span"><b>Question 14:</b> What is the IRA contribution limit for 2026?</summary>
+<summary markdown="span"><b>Question 14:</b> What is the IRA contribution limit for 2026 and 2027?</summary>
 
 **Answer:** $7,500 per year ($8,600 for age 50+). The limit is combined for Traditional and Roth IRA.
 
@@ -1010,7 +1010,7 @@ Or simply: 90% VTI + 10% BND.
 <summary markdown="span"><b>Question 15:</b> What's the advantage of 401(k) over IRA?</summary>
 
 **Answer:**
-- Higher limit: $24,500 per year (vs $7,500 for IRA)
+- Higher limit: $25,500 in 2027 (vs $7,500 for IRA)
 - Employer matching — free money from employer
 - Automatic payroll deductions
 

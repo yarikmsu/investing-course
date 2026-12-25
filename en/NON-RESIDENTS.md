@@ -533,7 +533,7 @@ that remain after the owner's death — regardless of where the owner lived.
 
 ```
 For a US citizen/resident:
-└── Exemption ~$15 million (2026) → almost no one pays
+└── Exemption ~$15 million (2026-2027) → almost no one pays
 
 For a NON-RESIDENT alien (NRA):
 ├── Exemption is only $60,000
@@ -730,8 +730,8 @@ Recommendation:
 | VUAA | Vanguard S&P 500 | S&P 500 | 0.07% | Acc | LSE (USD) |
 | SXR8 | iShares Core S&P 500 | S&P 500 | 0.07% | Acc | Xetra (EUR) |
 | **All World** | | | | | |
-| VWRA | Vanguard FTSE All-World | FTSE All-World | 0.22% | Acc | LSE (USD) |
-| VWCE | Vanguard FTSE All-World | FTSE All-World | 0.22% | Acc | Xetra (EUR) |
+| VWRA | Vanguard FTSE All-World | FTSE All-World | 0.14% | Acc | LSE (USD) |
+| VWCE | Vanguard FTSE All-World | FTSE All-World | 0.14% | Acc | Xetra (EUR) |
 | SWDA | iShares MSCI World | MSCI World | 0.20% | Acc | LSE (GBP) |
 | IWDA | iShares MSCI World | MSCI World | 0.20% | Acc | LSE (USD), Amsterdam (EUR) |
 | EUNL | iShares MSCI World | MSCI World | 0.20% | Acc | Xetra (EUR) |

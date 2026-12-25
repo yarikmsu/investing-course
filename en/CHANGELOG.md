@@ -28,6 +28,14 @@ A log of significant course updates.
   are exempt from state tax.
 - Wash sales: one position on every page, with VTI → VOO as the lead example.
 
+**2027 figures and stale data:**
+- 2027 limits and thresholds beside 2026: IRA, 401(k), HSA, Roth IRA, capital
+  gains, brackets, standard deduction, estate, gifts, QCD, SALT.
+- Fees: QQQ 0.18%, VEA 0.03%, VWO 0.06%, VWRA/VWCE 0.14%.
+- Vanguard fractional shares cover Vanguard's own ETFs only.
+- 3M is no longer a Dividend Aristocrat: it cut its dividend in 2024.
+- Macro context as of December 2026: the Fed is raising rates again, CAPE ~38.
+
 ---
 
 ## 2026-07 — Content & product review

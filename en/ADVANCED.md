@@ -166,14 +166,14 @@ How it works:
 └── Unlike TLH, there is NO 30-day wait (see caveat (a))
 ```
 
-0% LTCG bracket ceiling (2026, by taxable income):
+0% LTCG bracket ceiling (by taxable income):
 
-| Filing status | 0% bracket ceiling (2026) |
-|---------------|---------------------------|
-| Single | ≈ $49,450 |
-| Married filing jointly | ≈ $98,900 |
+| Filing status | 2026 | 2027 |
+|---------------|------|------|
+| Single | $49,450 | $51,050 |
+| Married filing jointly | $98,900 | $102,100 |
 
-> ℹ️ Thresholds are indexed annually (Rev. Proc. 2025-32) — verify the
+> ℹ️ Thresholds are indexed annually (Rev. Proc. 2025-32 and 2026-35) — verify the
 > ceiling for the current year. This is **taxable** income (after the
 > standard or itemized deduction), not gross income.
 
@@ -213,10 +213,10 @@ Caveats — this is the whole point, get them right:
     (a conversion also fills the bracket and competes for the same room)
 ```
 
-> 💡 **Example.** A single retiree with $30,000 of taxable income has
-> ≈ $19,450 of headroom below the 0% ceiling (≈ $49,450). They sell VTI
-> with a $19,000 long-term gain and rebuy it immediately: federal tax on
-> the gain is **$0**, and the basis is stepped up by $19,000. Another ~$450
+> 💡 **Example (2027).** A single retiree with $30,000 of taxable income has
+> $21,050 of headroom below the 0% ceiling ($51,050). They sell VTI
+> with a $20,500 long-term gain and rebuy it immediately: federal tax on
+> the gain is **$0**, and the basis is stepped up by $20,500. Another $550
 > of gain on top and the excess would have fallen into the 15% bracket.
 >
 > ⚠️ This is educational material, not tax advice. Realizing the gain
@@ -390,7 +390,7 @@ Example:
 The problem:
 ├── Income above Roth IRA limit
 ├── 2026: phase-out $153,000–$168,000 (single) / $242,000–$252,000 (married)
-│   (2025 for reference: $150,000 / $236,000)
+├── 2027: phase-out $158,000–$173,000 (single) / $250,000–$260,000 (married)
 └── Direct Roth contribution prohibited
 
 Solution — Backdoor Roth:
@@ -412,8 +412,9 @@ Mega Backdoor Roth:
 ├── Through after-tax contributions to 401(k)
 ├── Limit: $72,000 in 2026 — IRC §415(c) annual additions (employee + employer
 │   + after-tax), EXCLUDING the 50+ catch-up (so 50+ total $80,000; 60-63 $83,250)
+├── In 2027: $75,000 (50+ total $83,500; 60-63 $86,750)
 ├── Requires employer plan that allows it
-└── After-tax room = §415(c) limit ($72,000 in 2026) − your own
+└── After-tax room = §415(c) limit ($72,000 in 2026, $75,000 in 2027) − your own
     elective deferrals − employer contributions; a large employer
     match reduces or eliminates this room
 ```
@@ -466,10 +467,11 @@ A missed RMD — how to handle it (Form 5329, Part IX):
     secures neither the 10% rate nor the waiver
 
 Catch-up contributions (for 50+):
-├── IRA: $1,100 additional (2026)
-├── 401(k): $8,000 additional (2026, for 50+)
-├── For ages 60-63: enhanced catch-up of $11,250 (SECURE 2.0)
-└── High earners (prior-year wages >$145k, indexed — $150k for 2025 wages):
+├── IRA: $1,100 additional (2026 and 2027)
+├── 401(k): $8,000 additional in 2026, $8,500 in 2027
+├── For ages 60-63: enhanced catch-up of $11,250 in 2026, $11,750 in 2027
+└── High earners (prior-year wages above a threshold: $150k in 2025 → 2026
+    contributions; $155k in 2026 → 2027 contributions):
     catch-up must be Roth — requirement is effective for 2026 (the Notice 2023-62
     transition period ended after 2025); IRS final regs generally apply from 2027,
     but good-faith compliance is required for 2026
@@ -964,7 +966,7 @@ Beneficiary Designations — CRITICALLY IMPORTANT:
 ```
 
 > 💡 **When does the federal estate tax even apply?**
-> The 2026 exemption is **$15 million per individual** ($30 million per couple),
+> The exemption is **$15 million per individual** in 2026 and **$15.48 million** in 2027,
 > made permanent by the OBBBA (2025) and indexed going forward. Most investors are
 > below this threshold and owe no federal estate tax — but check your state's estate
 > tax (some states have a much lower threshold).
@@ -975,15 +977,15 @@ Beneficiary Designations — CRITICALLY IMPORTANT:
 > US-situs assets over $60,000). Deadline: 9 months after death (+6-month
 > extension via Form 4768).
 >
-> To transfer a deceased spouse's unused exclusion (DSUE, up to the full $15M)
+> To transfer a deceased spouse's unused exclusion (DSUE, up to the full amount)
 > to the surviving spouse, the executor MUST file a timely, complete Form 706 —
-> even if the estate is below $15M and owes no tax (IRC §2010(c)(5)(A)). Missing
+> even if the estate is below the threshold and owes no tax (IRC §2010(c)(5)(A)). Missing
 > the deadline is not necessarily fatal: under Rev. Proc. 2022-32, a below-
 > threshold estate can make a late portability election by filing Form 706 within
 > **5 years** of death, with no user fee. Bottom line: file timely (9 mo.) or
 > within the 5-year late window, or the DSUE is lost.
 >
-> On step-up: most sub-$15M estates file no 706 at all; heirs establish the
+> On step-up: most estates below the threshold file no 706 at all; heirs establish the
 > date-of-death values via appraisals and broker date-of-death statements. For
 > taxable estates required to file a 706, consistent basis is reported to heirs
 > via Form 8971/Schedule A (IRC §1014(f)/§6035), not the 706 itself.
@@ -1008,12 +1010,12 @@ Example:
 ├── Bought stock for $50,000
 ├── Grew to $500,000
 ├── Unrealized gain: $450,000
-├── If sold during lifetime (single, little other income):
-│   first ~$49,450 in the 0% LTCG bracket → $0; the rest
-│   (~$384k, after the $16,100 std deduction) at 15% → ~$57,700;
+├── If sold during lifetime (2027, single, little other income):
+│   first $51,050 in the 0% LTCG bracket → $0; the rest
+│   (~$382k, after the $16,600 std deduction) at 15% → ~$57,400;
 │   + NIIT 3.8% on MAGI over $200k → ~$9,500; total ≈ $67,000
 │   (state tax not included)
-├── For high earners (taxable income > $545,500, single 2026)
+├── For high earners (taxable income > $563,200, single 2027)
 │   the rate is 23.8% → ~$107,100
 ├── If heirs sell immediately after death: $0
 └── Step-up wins either way!
@@ -1062,7 +1064,7 @@ Donor-Advised Fund (DAF):
 QCD (Qualified Charitable Distribution):
 ├── For age 70.5+
 ├── Directly from IRA to charity
-├── Up to $108,000/year (2025), $111,000 (2026); amount is indexed
+├── Up to $111,000/year (2026), $114,000 (2027); amount is indexed
 ├── Satisfies RMD
 ├── Not included in income!
 └── Better than withdrawal + donation
@@ -1084,11 +1086,13 @@ Appreciated Stock Donation:
 ### Impact of Interest Rates
 
 ```
-Current situation (January 2026):
-├── Inflation: decreased from peak 9.1% (June 2022)
-├── Fed rate: began declining from peak 5.25-5.50%
-├── Bonds: recovering after 2022 decline
-└── Stocks: high valuations (CAPE ~30+)
+Situation as of December 2026:
+├── Inflation: 3.7% over 12 months (CPI, November 2026); peak was 9.1% (June 2022)
+├── Fed rate: 4.00-4.25%. It was cut to 3.50-3.75% by December 2025,
+│   then raised again in September and December 2026
+├── Bonds: 10-year Treasuries yield ~5.0%, up from ~4.2% a year ago;
+│   prices of bonds you already hold fell, but new ones pay more
+└── Stocks: high valuations (CAPE ~38)
 
 Impact of rates on assets:
 ├── High rates → bonds fall
@@ -1109,8 +1113,8 @@ What investors should do:
 
 ```
 CAPE (Cyclically Adjusted P/E):
-├── Current level: high (~30+)
-├── Historical average: ~17
+├── Level in December 2026: high (~38)
+├── Historical average: ~17-18
 ├── High CAPE → lower expected returns
 └── BUT: doesn't predict short-term movements
 
