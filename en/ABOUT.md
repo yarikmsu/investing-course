@@ -120,9 +120,9 @@ Why free:
 ```
 Research shows:
 
-SPIVA Scorecard (S&P Global, 2023):
-├── 88% of active funds underperformed S&P 500 over 15 years
-├── 92% of active funds underperformed over 20 years
+SPIVA Scorecard (S&P Global, year-end 2025):
+├── 90% of active funds underperformed S&P 500 over 15 years
+├── 93% of active funds underperformed over 20 years
 └── Reason: high fees + inability to consistently predict the market
 
 Vanguard Research:

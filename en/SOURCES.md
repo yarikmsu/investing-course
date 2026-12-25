@@ -46,9 +46,9 @@ permalink: /SOURCES/
 ```
 Research: SPIVA U.S. Scorecard (S&P Dow Jones Indices)
 
-Key data (SPIVA U.S. Scorecard, year-end 2023 — check the latest edition):
-├── 87.98% of active funds underperformed S&P 500 over 15 years
-├── 92.19% of active funds underperformed over 20 years
+Key data (large-cap funds, year-end 2025 — check the latest edition):
+├── 89.93% of active funds underperformed S&P 500 over 15 years
+├── 92.89% of active funds underperformed over 20 years
 ├── Similar pattern across other categories
 └── Data updated twice per year
 

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Module 4: Brokers & Accounts"
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 parent: "Course Modules"
 nav_order: 5
 description: "Choosing a broker, account types, opening a brokerage account"
@@ -29,7 +29,7 @@ permalink: /module-04-brokers-taxes/
 | | |
 |---|---|
 | **Level** | Intermediate |
-| **Time** | ~25 minutes |
+| **Time** | ~50 minutes |
 | **Prerequisites** | [Module 3](/investing-course/en/module-03-instruments/) |
 
 After completing this module, you'll be able to:
@@ -70,7 +70,7 @@ After completing this module, you'll be able to:
 |--------|--------------|----------|
 | Interactive Brokers | Most countries | Best choice for non-residents |
 | Charles Schwab International | Select countries | Full service |
-| Firstrade | Many countries | No commissions |
+| Firstrade | 27 countries | No commissions |
 
 ### Broker Selection Criteria
 
@@ -209,6 +209,17 @@ Characteristics:
 └── Usage flexibility
 ```
 
+When you open one, the broker also asks who will own it:
+
+| Owner | What it means |
+|-------|---------------|
+| **Individual** | One owner. You can name who inherits it (TOD, transfer on death), and it goes to them without probate court |
+| **Joint** (usually JTWROS) | Two owners, often spouses. When one dies, the other owns the whole account |
+| **Custodial** (UTMA/UGMA) | The money is a gift to a child and can't be taken back. The child gets control as an adult: at 18–21, in some states later. Above $2,800 of investment income (2027), a child usually pays tax at the parents' rate |
+| **Living trust** | Your trust owns the account. You stay in control, taxes don't change, and heirs avoid probate |
+
+> 📖 More on beneficiaries and trusts: [Advanced](/investing-course/en/ADVANCED/)
+
 ### Traditional IRA
 
 Individual Retirement Account with tax-deferred growth.
@@ -286,7 +297,7 @@ Types:
 
 | Feature | Traditional IRA | Roth IRA | 401(k) |
 |---------|-----------------|----------|--------|
-| Tax deduction | Yes | No | Yes |
+| Tax deduction | Yes, but with a plan at work it shrinks as income grows | No | Yes |
 | Tax on withdrawal | Yes | No | Yes |
 | 2026 contribution limit | $7,500 | $7,500 | $24,500 |
 | 2027 contribution limit | $7,500 | $7,500 | $25,500 |
@@ -661,6 +672,8 @@ Example (2027, Single, MAGI = $165,500):
 > record the basis) and the conversion-year form (Part II, from the 1099-R).
 > Without a filed 8606 the IRS doesn't see your basis and may tax the conversion
 > a second time.
+
+> ⚠️ **Already have pre-tax money in an IRA? Part of the conversion is taxed.** The IRS counts all your Traditional, SEP and SIMPLE IRAs as one. Example: you hold $92,500 of pre-tax money and add $7,500 without a deduction. After-tax money is 7.5% of the total, so when you convert $7,500, only about $560 is tax-free and about $6,940 is taxed.
 
 ### How to Fix an IRA Mistake
 

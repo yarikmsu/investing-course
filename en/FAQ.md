@@ -1,6 +1,7 @@
 ---
 layout: default
 title: FAQ
+last_reviewed: 2026-12-25
 nav_order: 4
 description: "25 key questions about investing"
 permalink: /FAQ/
@@ -58,6 +59,8 @@ faq:
 ---
 
 # FAQ: 25 Key Questions About Investing in the US
+
+{% include reviewed.html %}
 
 ---
 
@@ -326,6 +329,8 @@ US Residents:
 ├── High earners (MAGI > $200k single / $250k MFJ) also owe the
 │   3.8% NIIT on investment income — effective top rates become
 │   ~23.8% (long-term) and ~40.8% (short-term)
+├── Age 65+: an extra deduction of up to $6,000 per person in
+│   2025-2028; it shrinks above $75,000 of income ($150,000 MFJ)
 └── Use IRA/Roth IRA for tax benefits!
 
 Non-US Residents:

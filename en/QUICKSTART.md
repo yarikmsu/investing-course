@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Quick Start
-last_reviewed: 2026-07-15
+last_reviewed: 2026-12-25
 nav_order: 3
 description: "From zero to first investment in 7 days"
 permalink: /QUICKSTART/
@@ -204,6 +204,8 @@ Don't transfer everything at once:
 
 ### What to Buy?
 
+> 🌍 **Not a US resident? Read [For Non-US Residents](/investing-course/en/NON-RESIDENTS/) before you buy VTI.** If you die owning more than $60,000 of US ETFs, your heirs may owe up to 40% US estate tax. Many non-residents buy Irish (UCITS) ETFs instead, such as VUAA or VWRA. In the EU and the UK, brokers usually don't sell US ETFs to ordinary investors at all.
+
 **For absolute beginners — one ETF:**
 
 ```
@@ -300,6 +302,8 @@ How to set up:
 5. Link bank account
 6. Activate
 ```
+
+> 💡 **Can't choose an ETF there?** Some brokers automate only mutual funds, and Vanguard only its own funds. Then set up an automatic transfer from your bank and buy the ETF by hand once a month.
 
 ### DRIP — Dividend Reinvestment
 

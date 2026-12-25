@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Module 2: Stock Market"
+last_reviewed: 2026-12-25
 parent: "Course Modules"
 nav_order: 3
 description: "NYSE, NASDAQ exchanges. S&P 500, Dow Jones indexes"
@@ -8,6 +9,8 @@ permalink: /module-02-stock-market/
 ---
 
 # Module 2: The US Stock Market
+
+{% include reviewed.html %}
 
 > **IMPORTANT: This is educational material, not financial advice.**
 >
@@ -24,7 +27,7 @@ permalink: /module-02-stock-market/
 | | |
 |---|---|
 | **Level** | Beginner |
-| **Time** | ~25 minutes |
+| **Time** | ~15 minutes |
 | **Prerequisites** | [Module 1](/investing-course/en/module-01-introduction/) |
 
 After completing this module, you'll be able to:

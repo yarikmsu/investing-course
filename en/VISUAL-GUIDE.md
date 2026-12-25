@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Visual Guide
+last_reviewed: 2026-12-25
 parent: "Reference"
 nav_order: 4
 description: "Charts, diagrams, and cheat sheets"
@@ -8,6 +9,8 @@ permalink: /VISUAL-GUIDE/
 ---
 
 # Investor Visual Guide
+
+{% include reviewed.html %}
 
 > ⚠️ **This is educational material, not financial advice.** Consult a licensed financial professional before making investment decisions.
 

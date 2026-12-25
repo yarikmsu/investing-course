@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Module 1: Introduction"
+last_reviewed: 2026-12-25
 parent: "Course Modules"
 nav_order: 2
 description: "Why the US market? Advantages and risks"
@@ -8,6 +9,8 @@ permalink: /module-01-introduction/
 ---
 
 # Module 1: Introduction to US Investing
+
+{% include reviewed.html %}
 
 > **IMPORTANT: This is educational material, not financial advice.**
 >
@@ -24,7 +27,7 @@ permalink: /module-01-introduction/
 | | |
 |---|---|
 | **Level** | Beginner |
-| **Time** | ~30 minutes |
+| **Time** | ~15 minutes |
 | **Prerequisites** | [Module 0](/investing-course/en/module-00-preparation/) |
 
 After completing this module, you'll be able to:

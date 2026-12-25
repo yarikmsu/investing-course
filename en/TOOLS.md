@@ -104,7 +104,7 @@ Recommendation for non-residents:
 |------|-------------|
 | [smartasset.com/taxes](https://smartasset.com/taxes/income-taxes) | Income tax by state |
 | [nerdwallet.com/taxes](https://www.nerdwallet.com/taxes/tax-calculator) | General tax calculator |
-| [taxact.com/tools](https://www.taxact.com/tools) | Various tax tools |
+| [taxact.com](https://www.taxact.com/tools/tax-bracket-calculator) | Tax bracket calculator |
 
 ### Other Useful Calculators
 

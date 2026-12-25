@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Module 8: Practice"
+last_reviewed: 2026-12-25
 parent: "Course Modules"
 nav_order: 9
 description: "Opening an account, first purchase, building a portfolio"
@@ -8,6 +9,8 @@ permalink: /module-08-practice/
 ---
 
 # Module 8: Practical Guide
+
+{% include reviewed.html %}
 
 > **IMPORTANT: This is educational material, not financial advice.**
 >
@@ -24,7 +27,7 @@ permalink: /module-08-practice/
 | | |
 |---|---|
 | **Level** | Intermediate |
-| **Time** | ~60 minutes |
+| **Time** | ~45 minutes |
 | **Prerequisites** | [Modules 0-7](/investing-course/en/) (entire course) |
 
 After completing this module, you'll be able to:
@@ -138,7 +141,7 @@ Step 4: Fund your account
 
 Step 5: Set up automatic investments
 ├── Automatic transfer from bank
-├── Automatic ETF/fund purchases
+├── Automatic ETF/fund purchases (some brokers: mutual funds only)
 └── DRIP (dividend reinvestment)
 ```
 
