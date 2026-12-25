@@ -232,7 +232,7 @@ Lump Sum (one-time investment):
 └── But: psychologically harder
 
 DCA:
-├── Loses to Lump Sum ~33% of the time
+├── Beats Lump Sum only ~33% of the time
 ├── But protects from bad timing
 └── Psychologically more comfortable
 
@@ -603,8 +603,8 @@ Why it matters:
 > matters is what the companies and bonds inside the fund are denominated in:
 > - **VOO, VTI, BND** — almost everything inside is in US dollars → for a non-USD
 >   investor this is effectively a "home currency vs USD" exposure.
-> - **VT, VXUS** — about 40% of the holdings are outside the US (yen, euro, pound,
->   etc.) → the exposure is to a basket of world currencies, not purely USD.
+> - **VT** (~40% outside the US) and **VXUS** (all outside the US) — yen, euro, pound
+>   and others inside → the exposure is to a basket of world currencies, not purely USD.
 >
 > Takeaway: a global fund (VT) incidentally diversifies some currency risk too, but
 > doesn't remove it. Think about returns in your own currency.

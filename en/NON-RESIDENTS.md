@@ -365,7 +365,7 @@ status), but for these countries it does not reduce the dividend rate.
 3. What to look for in the treaty:
    ├── Article 10 or Article 11 (Dividends)
    ├── Paragraph about rate for individuals
-   └── Usually 10-15% for qualified recipients
+   └── Most often 15%; some countries get 10% or 20-25%
 
 4. If no treaty exists:
    └── Rate is automatically 30%

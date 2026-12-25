@@ -83,6 +83,9 @@ Ordinary brackets, 2027 (Rev. Proc. 2026-35), upper limit of each bracket:
 | Excess IRA contribution | 6% a year (Form 5329) unless withdrawn with earnings by the due date with extensions, or within 6 months of April 15 if the return was on time; later it can use a following year's unused limit; a late withdrawal is taxable if total contributions topped the annual limit | IRS Pub. 590-A |
 | Roth conversion | can't be recharacterized since 2018; an RMD can't be converted | IRS Pub. 590-A, 590-B |
 | ACA premium tax credit | nothing above 400% of the poverty line since 2026, no repayment cap; 2027 coverage uses 2026 guidelines: $15,960 × 4 = **$63,840** for one, $21,640 × 4 = **$86,560** for two | IRS, premium tax credit Q&A; HHS poverty guidelines |
+| AMT 2027 | exemption $93,000 single / $144,700 MFJ; shrinks 50¢ per $1 above $515,950 / $1,031,900; gone at $701,950 / $1,321,300; 26% up to $252,500, then 28% | Rev. Proc. 2026-35 §3.11 |
+| Form 1099-B boxes | 1b = date acquired, 1c = date sold, 1d = proceeds, 1e = basis, 1g = wash sale loss disallowed | IRS, Form 1099-B instructions |
+| W-8BEN validity | through December 31 of the third calendar year after signing | IRS, Form W-8BEN instructions |
 
 ## Contribution & account limits (2025–2026)
 

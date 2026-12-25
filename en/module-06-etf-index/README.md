@@ -432,11 +432,11 @@ Expected yield: 3-4%
 Example:
 Initial allocation: 80/20 (stocks/bonds)
 
-After one year (stocks up 25%):
-├── Stocks: $100k × 0.80 × 1.25 = $100k → 87%
-└── Bonds: $100k × 0.20 × 1.02 = $20.4k → 13%
+After two years (stocks up 50%, bonds up 2%):
+├── Stocks: $100k × 0.80 × 1.50 = $120k → 85.5%
+└── Bonds: $100k × 0.20 × 1.02 = $20.4k → 14.5%
 
-New allocation: 87/13
+New allocation: 85.5/14.5
 
 Problem: risk is higher than planned!
 Solution: sell stocks, buy bonds

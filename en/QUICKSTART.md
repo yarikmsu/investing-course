@@ -135,8 +135,11 @@ Step 3: Verify identity
 
 ⚠️ IMPORTANT for non-residents:
 Complete W-8BEN form immediately after opening account!
-This reduces dividend tax from 30% to 10-15%.
+It cuts the dividend tax from 30% to your country's treaty
+rate (most often 15%; some countries get no reduction).
 ```
+
+> 🌍 Look up your country's rate in the [non-resident table](/investing-course/en/NON-RESIDENTS/).
 
 ### Common Registration Mistakes
 

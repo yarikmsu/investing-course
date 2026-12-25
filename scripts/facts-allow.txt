@@ -19,5 +19,7 @@ ru INVESTOR-STORIES.md 22% 1
 ru INVESTOR-STORIES.md 30% 1
 ru INVESTOR-STORIES.md 80% 2
 ru NON-RESIDENTS.md 30% 1
+ru QUICKSTART.md 30% 1
 ru module-04-taxes/README.md 10% 1
 ru module-04-taxes/README.md 30% 1
+ru module-08-practice/README.md 30% 1

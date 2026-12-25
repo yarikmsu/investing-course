@@ -61,11 +61,12 @@ Qualification criteria:
 ```
 Always ordinary:
 ├── Dividends from REITs (real estate funds)
-├── Dividends from MLPs/LPs (partnerships)
 ├── Interest from money market funds
 ├── Dividends on stocks held less than 61 days
 └── Some foreign dividends
 ```
+
+> ℹ️ **MLP payouts are not dividends.** MLPs (often oil and gas pipelines) are partnerships. Part of the payout, often most of it, counts as your own money coming back: no tax now, but your basis falls and the tax arrives when you sell. You get a Schedule K-1 instead of a 1099-DIV, and inside an IRA this income can be taxed separately (UBTI). Broad index ETFs don't have this complication.
 
 ### 💡 Example: How Dividend Type Affects Tax
 
@@ -84,7 +85,7 @@ Always ordinary:
 
 ```
 Short-Term:
-├── Held asset less than 1 year
+├── Held asset 1 year or less
 └── Rate: same as ordinary income (up to 37%)
 
 Long-Term:
@@ -110,7 +111,7 @@ Let's say you bought stock and sold it for a **$10,000** profit.
 Rule of thumb:
 ┌──────────────────────────────────────────────────┐
 │  If you can wait MORE than 1 year — wait!        │
-│  Savings: from 7% to 22% of profit               │
+│  Savings: from 7% to 20% of profit               │
 └──────────────────────────────────────────────────┘
 ```
 
@@ -135,11 +136,11 @@ Rule of thumb:
 > 💡 **Practical example:**
 > - Income $35,000 (single) + profit $10,000 = **0% tax** on profit!
 > - Income $100,000 (single) + profit $10,000 = **15% tax** = $1,500
-> - Income $600,000 (single) + profit $10,000 = **20% tax** = $2,000
+> - Income $600,000 (single) + profit $10,000 = **20% tax + 3.8% NIIT** = $2,380
 
 ### Short-Term Capital Gains Tax Rates
 
-Short-term gains (holding < 1 year) are taxed as **ordinary income** on a progressive scale:
+Short-term gains (held 1 year or less) are taxed as **ordinary income** on a progressive scale:
 
 | Rate | Single (2026) | Married Filing Jointly (2026) |
 |------|---------------|-------------------------------|
@@ -321,7 +322,8 @@ Order of applying losses:
 ├── Net loss: $6,000
 ├── Deducted from ordinary income: $3,000 (limit!)
 ├── Carryforward to next year: $3,000
-└── Savings this year: $3,000 × 24% = $720
+└── Savings this year: $4,000 × 15% + $3,000 × 24% = $1,320
+    (the loss covered the long-term gain first, then part of your income)
 ```
 
 **Scenario 3: No gains, only losses**
@@ -434,11 +436,11 @@ Loss counted ✅
 What it is:
 ├── Declaration of foreign status
 ├── Application for tax treaty benefits
-└── Valid for 3 years
+└── Valid through the end of the 3rd calendar year after signing
 
 What it provides:
 ├── Reduced dividend tax
-├── From 30% to 10-15% (depends on country)
+├── From 30% to your country's treaty rate (most often 15%)
 └── NRA capital gains are already not US-taxed by statute
     (this follows from the law, NOT from the W-8BEN form itself)
 ```
@@ -448,7 +450,8 @@ What it provides:
 ```
 Dividends:
 ├── Standard rate (no treaty): 30%
-├── Under a tax treaty (W-8BEN): usually 0%, 10%, or 15%
+├── Under a tax treaty (W-8BEN): most often 15%; some countries
+│   get 10% or 20-25%, and some get no reduction
 │   └── The exact rate depends on the country — check the treaty
 └── Withheld by broker automatically
 
@@ -590,7 +593,7 @@ Check ALL sections before filing your return!
 ```
 Form 8949:
 ├── Detail of EACH sale
-├── Part I: Short-term (< 1 year)
+├── Part I: Short-term (1 year or less)
 ├── Part II: Long-term (> 1 year)
 └── Totals transfer to Schedule D
 
@@ -767,7 +770,7 @@ underpayment penalty is computed on **Form 2210**.
 <details>
 <summary markdown="span"><b>Question 1:</b> What is Form W-8BEN and why do non-residents need it?</summary>
 
-**Answer:** W-8BEN is a declaration of foreign status that reduces dividend tax from 30% to the applicable treaty rate (often ~15%, but it varies by country — 0/10/15% or no reduction without a treaty). Valid for 3 years.
+**Answer:** W-8BEN is a declaration of foreign status that reduces dividend tax from 30% to the applicable treaty rate (most often 15%, but it varies by country, and some get no reduction even with a treaty). Valid through the end of the third calendar year after you sign it.
 
 </details>
 

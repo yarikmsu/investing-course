@@ -170,7 +170,7 @@ Step 4: Fund your account
 
 Step 5: Complete W-8BEN form
 ├── Critical for reducing taxes!
-├── Valid for 3 years
+├── Valid through the end of the 3rd calendar year after signing
 └── Needs to be renewed
 ```
 
@@ -517,7 +517,7 @@ Key fields:
 ┌─────────────────────────────────────────────────┐
 │ Box 1a: Total ordinary dividends                │
 │         Total dividend amount                   │
-│         → Taxed as ordinary income              │
+│         → The full amount; Box 1b is part of it │
 ├─────────────────────────────────────────────────┤
 │ Box 1b: Qualified dividends                     │
 │         Qualified dividends                     │
@@ -562,11 +562,11 @@ Key fields:
 │ Box 1g: Wash-sale loss disallowed (adj.)        │
 │         Gain/loss → computed on Form 8949       │
 ├─────────────────────────────────────────────────┤
-│ Box 1c: Date acquired (purchase date)           │
+│ Box 1b: Date acquired (purchase date)           │
 ├─────────────────────────────────────────────────┤
-│ Box 1b: Date sold (sale date)                   │
+│ Box 1c: Date sold (sale date)                   │
 │         If held >1 year = long-term             │
-│         If held <1 year = short-term            │
+│         If held 1 year or less = short-term     │
 └─────────────────────────────────────────────────┘
 
 Example:
@@ -1083,7 +1083,7 @@ The stock share follows "110 minus age": 80%. Simpler, but without international
 <details>
 <summary markdown="span"><b>Question 24:</b> What is W-8BEN form and who needs it?</summary>
 
-**Answer:** A form for non-US residents to reduce dividend tax (usually from 30% to 10-15% under tax treaty). Valid for 3 years.
+**Answer:** A form for non-US residents to reduce dividend tax from 30% to your country's treaty rate (most often 15%; some countries, even with a treaty, get no reduction). Valid through the end of the third calendar year after you sign it.
 
 </details>
 

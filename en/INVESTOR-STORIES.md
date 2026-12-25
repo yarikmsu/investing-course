@@ -456,13 +456,13 @@ Per year: +7.5%     +14.7%     -7.2%
 
 Plus:
 ├── Commissions: ~$8,000 over 5 years
-├── Taxes (short-term gains): ~$12,000
+├── Taxes (short-term gains, 25%): ~$5,000
 ├── Service subscriptions: ~$3,000
-└── TOTAL hidden costs: $23,000
+└── TOTAL hidden costs: $16,000
 
 $50,000 → ~$71,900 minus $11,000 of commissions and
 subscriptions = ~$60,900: about 4% annually before taxes
-Minus $12,000 of taxes = ~$48,900: about 0% annually
+Minus $5,000 of taxes = ~$55,900: about 2% annually
 
 What if I had just bought VTI in 2012?
 ├── $50,000 → ~$99,000 by the end of 2016 (before taxes)
@@ -478,7 +478,7 @@ What happened:
 ├── Calculated real results over 5 years
 ├── Realized: S&P 500 beat me every year (except the first)
 ├── Counted time: 5,000+ hours on trading
-├── Counted money: $23,000 on commissions, services and taxes
+├── Counted money: $16,000 on commissions, services and taxes
 └── Read John Bogle's "The Little Book of Common Sense Investing"
 
 Realization:
@@ -529,10 +529,10 @@ bonds barely grew. That is the price of diversification, not
 a mistake.
 
 Portfolio:
-├── 2017 start: ~$50,000
-├── End of 2023: ~$333,000
+├── 2017 start: ~$55,900
+├── End of 2023: ~$343,000
 ├── Additional invested: $168,000
-├── Capital growth: ~$115,000
+├── Capital growth: ~$119,000
 └── Time spent: ~40 hours over 7 years
 
 Comparison with first 5 years:
@@ -571,7 +571,7 @@ been negative in real terms over some decades).
 ```
 ┌────────────────────────────────────────────────────────────┐
 │  "I spent 5 years trying to beat the market.              │
-│   Spent 5,000 hours and $23,000 on costs and taxes.       │
+│   Spent 5,000 hours and $16,000 on costs and taxes.       │
 │   And lost to simple VTI.                                  │
 │                                                            │
 │   Now I spend 30 minutes a month and get the market's     │

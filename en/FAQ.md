@@ -30,11 +30,11 @@ faq:
   - q: "What should I do if the market drops 20% or 40%?"
     a: "Do not sell, keep contributing and rebalance to your target weights. The S&P 500 has fallen 20% or more about once every 7 years, and 40% or more three times since 1950 (1973-74, 2000-02, 2007-09). The US market has recovered every time, but it sometimes took 5-7 years."
   - q: "What taxes will I pay?"
-    a: "US residents: qualified dividends and long-term gains 0-20%, ordinary income up to 37%, plus a 3.8% NIIT for high earners. Non-residents: dividends 30% (or the applicable treaty rate with W-8BEN, which may be 0%, 10%, or 15%), 0% US tax on portfolio capital gains (but US real-property gains under FIRPTA, and non-residents present 183+ days in the US, can still be taxed), plus US estate tax on US-situs assets above 60000 dollars and tax in your own country."
+    a: "US residents: qualified dividends and long-term gains 0-20%, ordinary income up to 37%, plus a 3.8% NIIT for high earners. Non-residents: dividends 30% (or the applicable treaty rate with W-8BEN, most often 15%), 0% US tax on portfolio capital gains (but US real-property gains under FIRPTA, and non-residents present 183+ days in the US, can still be taxed), plus US estate tax on US-situs assets above 60000 dollars and tax in your own country."
   - q: "Do I need an accountant?"
     a: "To start, no, if you only hold ETFs in a regular account and your situation is simple. You need one for complex tax situations, a large non-resident portfolio, accounts abroad or income from several countries."
   - q: "What is W-8BEN and why should I complete it?"
-    a: "It is a form for non-US residents that confirms you are not a US resident and reduces the 30% dividend tax to the applicable treaty rate, which may be 0%, 10%, or 15% (or no reduction if there is no treaty). It is valid for 3 years and should be completed immediately when opening an account."
+    a: "It is a form for non-US residents that confirms you are not a US resident and reduces the 30% dividend tax to the applicable treaty rate, which depends on your country (most often 15%; some countries get no reduction, even with a treaty). It is valid through the end of the third calendar year after you sign it and should be completed immediately when opening an account."
   - q: "How do I report in my country?"
     a: "Declare investment income, account for the tax credit already paid in the US, keep all broker documents and consult a local specialist. Brokers usually provide annual reports."
   - q: "What is tax-loss harvesting?"
@@ -52,7 +52,7 @@ faq:
   - q: "What is enough for retirement?"
     a: "Under the 4% rule you can spend about 4% of your portfolio a year. Your target is annual expenses times 25: for example, 50000 a year needs 1250000. Add Social Security and other income sources. Note: 4% is a historical US 30-year rule of thumb, not a guarantee — it can be too high for longer retirements, non-US market histories, or poor early-year returns (more cautious estimates are ~3.3-3.7%)."
   - q: "Can non-US residents invest in US stocks?"
-    a: "Yes. Open an account with Interactive Brokers, complete the W-8BEN form and fund it by wire. Benefits include access to the world's largest market, no US capital gains tax and a treaty-reduced dividend tax."
+    a: "Yes. Open an account with Interactive Brokers, complete the W-8BEN form and fund it by wire. Benefits include access to the world's largest market, usually no US capital gains tax (unless you spend 183+ days in the US in a year) and a treaty-reduced dividend tax."
   - q: "What risks do non-US investors face?"
     a: "Currency fluctuations, wire transfer fees, tax reporting at home, potential regulatory changes and US estate tax on US assets. Mitigate with Irish-domiciled ETFs (CSPX, VWRA), detailed records and a tax professional."
 ---
@@ -105,8 +105,8 @@ Five investors each put $2,000/year into the S&P 500 over a
 ├── Worst timing (buys each year's high): 4th
 └── Stays in cash / T-bills: last
 
-Takeaway: investing immediately captures ~92% of perfect timing's
-gain, and even the worst timer beats staying in cash.
+Takeaway: investing immediately ends with ~92% of what perfect timing
+would give, and even the worst timer beats staying in cash.
 (2005-2024 edition: $186,077 vs $170,555 — a gap of just $15,522.)
 
 "Time in the market beats timing the market"
@@ -329,7 +329,7 @@ US Residents:
 └── Use IRA/Roth IRA for tax benefits!
 
 Non-US Residents:
-├── Dividends: 30% (or the treaty rate with W-8BEN: 0/10/15%)
+├── Dividends: 30% (or the treaty rate with W-8BEN, most often 15%)
 ├── Capital gains: 0% in US
 │   Caveats: this 0% applies only to portfolio gains of a true
 │   non-resident; it does NOT cover US real-property gains (FIRPTA)
@@ -376,9 +376,9 @@ W-8BEN = form for non-US residents
 
 Why:
 ├── Confirms you are NOT a US resident
-├── Reduces dividend tax (30% → treaty rate, 0/10/15%)
+├── Reduces dividend tax (30% → treaty rate, most often 15%)
 ├── Confirms eligibility for tax treaty benefits
-└── Valid for 3 years, then renew
+└── Valid through the end of the 3rd calendar year after signing
 
 ⚠️ Complete it IMMEDIATELY when opening account!
 Otherwise broker will withhold 30% from dividends.
@@ -549,7 +549,8 @@ Conclusion: Don't try. Just buy the index.
 ```
 The 4% Rule:
 ├── You can spend 4% of portfolio per year
-├── Portfolio won't run out for 30+ years
+├── In past US data such a portfolio almost always lasted 30
+│   years — that is history, not a guarantee
 └── That's ~$40,000/year from $1,000,000
 
 How much you need:
@@ -579,8 +580,9 @@ How to start:
 
 Benefits:
 ├── Access to the world's largest market
-├── No capital gains tax in US
-├── Dividend tax reduced via treaty (10-15%)
+├── Usually no US capital gains tax (exceptions: 183+ days in
+│   the US in a year, and real estate)
+├── Dividend tax reduced via treaty (most often to 15%)
 └── Strong investor protections
 ```
 
