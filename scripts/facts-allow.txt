@@ -1,5 +1,6 @@
 # Законные отличия цифр между RU и EN: контент только для россиян.
 # язык файл цифра на_сколько_больше
+ru CHANGELOG.md 13% 1
 ru CHANGELOG.md 15% 1
 ru CHANGELOG.md 30% 1
 ru FAQ.md 30% 2

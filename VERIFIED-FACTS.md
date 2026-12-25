@@ -56,6 +56,7 @@ Ordinary brackets, 2027 (Rev. Proc. 2026-35), upper limit of each bracket:
 | VXUS | 0.05% | Vanguard, February 2025 fee cut |
 | QQQ | 0.18% | Invesco |
 | VWRA, VWCE | 0.14% | Vanguard Europe, 28 July 2026 fee cut |
+| VAGF, VAGU | 0.08% | justETF, December 2026 |
 
 ## Other facts checked in December 2026
 
