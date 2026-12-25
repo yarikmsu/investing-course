@@ -472,7 +472,9 @@ AGE 59½ — key date:
 >
 > Emergency distribution: one per year (individual cap), and no repeat from that same plan for 3 years unless the prior amount is repaid or replaced by new contributions. Domestic-abuse distribution: must be taken within 1 year of the abuse; the indexed cap is $10,000 (2024), $10,300 (2025), $10,500 (2026). This is a summary — see IRS Notice 2024-55 for the exact conditions.
 
-> 🔴 **You can't drop SEPP early.** You may change or stop the payments only after the later of two dates: 5 years from the first payment or age 59½. Start at 50 and you are committed for almost 10 years, not 5. Break the schedule sooner and the 10% penalty applies to **all** earlier payments taken before 59½, plus interest (IRS Publication 590-B).
+> 🔴 **You can't drop SEPP early.** You may freely change or stop the payments only after the later of two dates: 5 years from the first payment or age 59½. Start at 50 and you are committed for almost 10 years, not 5. Break the schedule sooner and the 10% penalty applies to **all** earlier payments taken before 59½, plus interest.
+>
+> There is one safety valve: at any time you can switch once to the required minimum distribution method, which recalculates the payment from the balance every year. That helps after a market crash, and there is no going back. The penalty also doesn't apply after death or disability, or if the account simply runs out (IRS Publication 590-B).
 
 > ⚠️ **Important:** Exception from 10% penalty ≠ tax exemption! When withdrawing from Traditional IRA/401(k), you still pay ordinary income tax — just without the additional 10% penalty.
 
@@ -659,12 +661,14 @@ It's an easy mistake to make: a bonus pushed your income over the Roth limit, or
 | You put money in a Roth, but your income turned out too high | Ask the broker for a **recharacterization**: the contribution and its earnings move to a Traditional IRA, as if it had gone there from the start | Your return's due date, including extensions |
 | You put in more than the yearly limit | Withdraw the excess **together with its earnings** | Same deadline |
 | You filed on time and spotted the mistake later | The same, plus an amended return | 6 months after April 15, so October 15 |
-| You missed that date too | Withdraw the excess or count it toward next year's limit, and file Form 5329 | The sooner, the cheaper |
+| You missed that date too | Put in less next year so the excess fits into that year's limit. For a Roth this works only if your income is under the limit that year. No room? Withdraw the excess. File Form 5329 either way | The sooner, the cheaper |
 | You converted to a Roth and changed your mind | Nothing: since 2018 a conversion can't be undone | — |
 
 > 🔴 **What happens if you do nothing.** A tax of 6% of the excess, every year it stays in the account. Forget about an extra $2,000 for three years: $120 × 3 = $360.
 
 > 💡 Earnings that come out with the excess are taxed in the year of the contribution. The broker works out the amount. If the contribution has lost value, you withdraw less than you put in.
+>
+> ⚠️ A **late** withdrawal of an excess from a Traditional IRA is usually taxed as income if you put in more than the yearly limit. So use next year's room first if you have it.
 
 ---
 

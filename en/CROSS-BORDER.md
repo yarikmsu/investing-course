@@ -20,8 +20,9 @@ permalink: /CROSS-BORDER/
 
 - You live in the US and still have accounts, deposits, a broker or funds abroad.
 - You came to the US on an F, J, M or Q visa and buy stocks or ETFs here.
+- You are a US citizen or Green Card holder living in another country. Part 1 is for you: moving abroad doesn't end your US tax duties.
 
-Live outside the US? You need the [Non-US Residents](/investing-course/en/NON-RESIDENTS/) section.
+Live outside the US and have neither US citizenship nor a Green Card? You need the [Non-US Residents](/investing-course/en/NON-RESIDENTS/) section.
 
 ## How the IRS Sees You
 
@@ -47,13 +48,15 @@ These are reports, not taxes. You file them even if the account earned nothing.
 | Form | When you need it | Where and by when |
 |------|------------------|-------------------|
 | **Schedule B, Part III** | You had at least one account abroad, of any size | With Form 1040 |
-| **FBAR** (FinCEN Form 114) | All your foreign accounts together topped $10,000 on at least one day of the year | Separately, online with FinCEN, not the IRS. Due April 15, with an automatic extension to October 15 |
-| **Form 8938** | You live in the US and hold foreign assets above $50,000 on December 31 or above $75,000 on any day. For a married couple filing jointly: $100,000 and $150,000 | With Form 1040 |
+| **FBAR** (FinCEN Form 114) | The highest balances of all your foreign accounts during the year add up to more than $10,000 | Separately, online with FinCEN, not the IRS. Due April 15, with an automatic extension to October 15 |
+| **Form 8938** | You live in the US and hold foreign assets above $50,000 on December 31 or above $75,000 on any day. For a married couple filing jointly: $100,000 and $150,000. If you live abroad: $200,000 and $300,000, or $400,000 and $600,000 for a couple | With Form 1040 |
 | **Form 8621** | You own part of a foreign fund | One form per fund, with Form 1040 |
 
 FBAR and Form 8938 don't replace each other. If you meet both tests, file both.
 
 > 💡 **Example.** You have $4,000 in a bank abroad, $5,500 with a broker and $1,500 in a deposit. Each account is small, but together they make $11,000, which is more than $10,000. All three go on the FBAR.
+>
+> The peaks count even if they fall on different days. Move the same $6,000 from one foreign account to another in June, and for the FBAR that is $6,000 + $6,000 = $12,000.
 
 ### What Counts and What Doesn't
 
@@ -66,7 +69,8 @@ FBAR and Form 8938 don't replace each other. If you meet both tests, file both.
 | For the FBAR: someone else's account you can direct under a power of attorney | |
 
 > 🌍 **If your accounts stayed in your home country:**
-> - Pension, brokerage and savings accounts there follow the same rules as any other foreign account. Special tax-free accounts, such as a UK ISA or a Canadian TFSA, usually lose their tax-free status in the US.
+> - Brokerage and savings accounts there follow the same rules as any other foreign account. Special tax-free accounts, such as a UK ISA or a Canadian TFSA, usually lose their tax-free status in the US.
+> - **Pension accounts are a special case.** They go on the FBAR too, but a tax treaty may defer US tax on their growth and remove part of the fund reporting. For most holders of Canadian RRSPs and RRIFs the deferral is automatic. Check your treaty before you report that income or cash out.
 > - **A frozen or blocked account still gets reported.** The FBAR exceptions don't include blocked accounts: the account is still yours. Ask a specialist how to value holdings that can't be traded.
 > - Mutual funds and ETFs created there are foreign funds, so the next section applies to them.
 > - Interest and dividends are income that a US resident shows on Form 1040, even if the money can't be moved. You may be able to defer blocked income, but that has its own rules.
@@ -96,7 +100,7 @@ An ordinary ETF created in the US (VTI, VXUS, BND):
 
 1. **Don't wait for a letter.** The IRS itself says to file a late FBAR as soon as possible, before it contacts you.
 2. **Don't backfile by guesswork.** If you also left out the income from those accounts, you need a different route. For people whose mistake wasn't willful, there are the Streamlined Filing Compliance Procedures.
-3. **Specialist first, forms second.** The penalty is up to $10,000 for Form 8938 and up to ~$16,000 a year for a non-willful FBAR failure, even when no tax is due.
+3. **Specialist first, forms second.** The penalty for Form 8938 is $10,000, plus up to $50,000 more if you still don't file after an IRS notice. For the FBAR it is up to ~$16,000 a year for a non-willful failure. Both apply even when no tax is due.
 
 ---
 
