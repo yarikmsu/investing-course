@@ -267,6 +267,12 @@ Aggressive:
 └── Cash: 0%
 ```
 
+> ℹ️ **These are three general models, not the course portfolio.** The course starts
+> from "110 minus age" (80% stocks at 30) and shifts it by profile: conservative,
+> "100 minus age" or less; aggressive, up to "115 minus age" (85% at 30). If your
+> answers below point to different profiles, take the most cautious one. Money you
+> need within 5 years doesn't follow the formula: keep it in cash and short-term bonds.
+
 ### Determining Risk Profile
 
 ```
@@ -351,7 +357,7 @@ Important: Answer honestly, not how you "should" answer.
 | 65 | 45% | 55% | Low (~8%) | -26% |
 | 75 | 35% | 65% | Very low (~6%) | -20% |
 
-*Standard deviation of annual returns, 1996-2026.
+*Standard deviation of monthly returns, annualized, 1996-2026. Calendar-year returns swung a bit more: from ~15% at age 25 to ~7% at age 75.
 **Deepest drawdown in 1996-2026 with dividends: 2007-2009, except age 75, where it was 2021-2022.
 Our calculation from Vanguard funds VTSMX, VGTSX and VBMFX; about a quarter of stocks are international.
 Note: bonds do NOT always cushion the fall — in rate-shock years (2022)

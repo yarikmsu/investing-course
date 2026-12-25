@@ -23,9 +23,10 @@ permalink: /TLDR/
 1. Build an emergency fund (3-6 months of expenses)
 2. Pay off credit-card debt
 3. Open a brokerage account (Fidelity, Schwab, or IBKR)
-4. Buy VTI or VOO
-5. Set up automatic purchases
-6. Forget about it for 10-20 years
+4. Make a first purchase: VTI or VOO
+5. Set up automatic purchases of the course portfolio (below)
+6. Rebalance once a year, otherwise leave it alone for
+   10-20 years
 ```
 
 ---
@@ -136,7 +137,8 @@ Day 1:   Choose a broker
 Day 2-3: Open an account
 Day 4:   Transfer $500
 Day 5:   Buy VTI
-Day 6-7: Set up automation
+Day 6-7: Set up automation, then split it by your
+         portfolio weights
 
 Done! You're an investor. 🎉
 ```

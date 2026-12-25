@@ -696,10 +696,10 @@ How this works in practice:
 └── For rebalancing (sell bonds, buy stocks on dips)
 
 ❌ NOT SUITABLE FOR:
-├── Young aggressive investors (0% bonds OK)
-├── Those seeking maximum growth
 ├── As the only investment
-└── With 20+ year horizon (stocks alone may be better)
+└── Those who chose 100% stocks on purpose and accept the
+    bigger drawdowns (Module 6). It isn't the course default:
+    at 30 the course portfolio holds 20% bonds
 ```
 
 ### How Much BND to Hold?

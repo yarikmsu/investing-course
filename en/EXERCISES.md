@@ -100,6 +100,18 @@ Answer the questions:
 % bonds = 100% - % stocks = ____%
 ```
 
+Then adjust for your profile from Step 1. If your answers point to different
+profiles, take the most cautious one.
+
+| Profile | Stock share |
+|---------|-------------|
+| Conservative | "100 minus age" or less |
+| Moderate | "110 minus age" |
+| Aggressive | up to "115 minus age" |
+
+> ⚠️ Money you need within 5 years doesn't follow the formula: keep it in cash and
+> short-term bonds.
+
 ### Step 3: Allocate $10,000
 
 | ETF | Description | Your % | Your Amount |

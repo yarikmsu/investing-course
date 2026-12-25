@@ -287,7 +287,9 @@ Why:
 
 How to set up:
 1. Find "Automatic Investments" in broker app
-2. Select ETF (VTI)
+2. Select ETF: VTI to begin with. Once you have your
+   weights from Module 6, split the amount between funds
+   (age 30: VTI 60%, VXUS 20%, BND 20%)
 3. Enter amount ($100-500/month)
 4. Choose date (e.g., 1st of month)
 5. Link bank account
@@ -313,8 +315,9 @@ How to check:
 ```
 Week 2-4:
 ├── Complete the rest of the course modules
-├── Don't touch your investments
-├── Continue automatic purchases
+├── Pick your weights in Module 6 and split the automatic
+│   purchases between VTI, VXUS and BND
+└── Don't touch what you've already bought
 
 After one month:
 ├── Check that automation is working
@@ -323,7 +326,7 @@ After one month:
 
 After one year:
 ├── Evaluate progress
-├── Consider diversification (add international?)
+├── Compare your weights with the target
 └── Rebalance if needed
 ```
 
