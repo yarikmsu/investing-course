@@ -646,7 +646,7 @@ Strategies:
 
 ## Lesson 7.7: Lessons from Past Crises
 
-### Dot-Com Crash 2000-2002: The Longest Recovery
+### Dot-Com Crash 2000-2002: Seven Years to Recover
 
 ```
 What happened:
@@ -664,7 +664,7 @@ Market decline:
 
 Why this matters more than the depth:
 ├── The drop was NOT the deepest (2008 was worse)
-├── But it was the LONGEST and slowest
+├── But the wait for a new high was the longest since the 1970s
 ├── NASDAQ did not set a new high above 2000 until 2015 (~15 yrs)
 └── A long drawdown wears investors down more than a deep one
 ```
@@ -814,8 +814,8 @@ LESSON: Even after "non-working diversification" of 2022,
 └──────────────────┴──────────────┴──────────────┴──────────────┴──────────────┘
 ```
 
-> 💡 Note the "Time to recover" row (duration). 2008 was the
-> DEEPEST drawdown, but 2000-2002 was the LONGEST: depth and
+> 💡 Note the "Time to recover" row (duration). Of these four,
+> 2008 was the deepest and 2000-2002 the longest: depth and
 > duration are two independent dimensions of risk.
 
 > ℹ️ **Notes on the figures.** "Time to recover" is measured on the S&P 500 price index
@@ -833,7 +833,7 @@ Nikkei 225 (price, no dividends):
 
 Why it matters:
 ├── Japan was a rich country with the world's second-largest economy
-├── The US market has waited that long only once: 1929-1954 (25 years)
+├── The longest US wait was 25 years: 1929-1954
 └── Nobody knows in advance which country will be next
 ```
 

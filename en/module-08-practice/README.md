@@ -745,7 +745,7 @@ SIGNATURE: ___________________
 
 4. Panic selling during drops
    ✗ Selling at the bottom
-   ✓ Follow your plan, it's an opportunity to buy more
+   ✓ Follow your plan: keep contributing and rebalance
 
 5. Chasing returns
    ✗ "This stock went up 500%!"

@@ -514,7 +514,7 @@ Accelerators:
 Investing is a marathon, not a sprint.
 ```
 
-> ℹ️ Monthly contributions and compounding, 2.5% yearly inflation, as in [Module 5](/investing-course/en/module-05-strategies/), which also shows 5% and 10%. This is an illustration, not a promise.
+> ℹ️ Monthly contributions and compounding (7% ÷ 12 each month; at 7% for the full year, 30 years give about $585,000), 2.5% yearly inflation, as in [Module 5](/investing-course/en/module-05-strategies/), which also shows 5% and 10%. This is an illustration, not a promise.
 
 ---
 

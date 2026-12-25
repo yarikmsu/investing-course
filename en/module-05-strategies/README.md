@@ -322,6 +322,11 @@ Investing **$500/month** in stocks. Plan with 7%, and test the plan at 5%:
 > 💰 **$500/month for 30 years at 7% is about $610,000**, of which $430,000 comes from
 > compound growth. But this is an illustration, not a promise.
 
+> ℹ️ The rate compounds monthly (7% ÷ 12 each month), as in most online calculators,
+> so a full year earns slightly more than the stated rate. If 7% is the full-year
+> return, 30 years give about $585,000 instead of $610,000. For 10%, which is a
+> full-year average, it is about $1,031,000 instead of $1,130,200.
+
 > ⚠️ **Two important caveats.**
 > - **10% is a historical US market AVERAGE**, not a guarantee. Forecasts for the next
 >   10-15 years are lower: [Vanguard](https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html) 5-7%, [J.P. Morgan](https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-releases-2027-long-term-capital-market-assumptions/) 7.5% a year before inflation (October 2026). The actual path depends
