@@ -482,9 +482,10 @@ Minimizing dividend tax:
    individual growth stocks.
 
 2. Irish-domiciled ETFs
-   ├── Dividend tax rate: 15%
+   ├── US dividend tax inside the fund: 15%
    ├── Example: CSPX (S&P 500 on London Stock Exchange)
-   └── Less taxes for Europeans
+   └── Best for people whose own US rate is above 15%
+       (no US treaty, or one that doesn't cut it to 15%)
 ```
 
 ### Recommended Instruments
@@ -492,13 +493,18 @@ Minimizing dividend tax:
 ```
 For long-term investing:
 
+⚠️ Living in the EU/EEA or the UK? Retail clients there generally
+   can't buy US ETFs (the funds don't publish the KID document
+   that PRIIPs rules require). Use the Irish UCITS ETFs in the
+   second list.
+
 US ETFs:
 ├── VTI — Total US Stock Market
 ├── VOO — S&P 500
 ├── VT — Total World
 └── BND — US Bonds
 
-Irish ETFs (for Europeans):
+Irish ETFs (for Europeans and countries with a rate above 15%):
 ├── CSPX — S&P 500 (accumulating)
 ├── VWRA — All-World (accumulating)
 └── EIMI — Emerging Markets
@@ -647,8 +653,28 @@ UCITS = Undertakings for Collective Investment in Transferable Securities
 
 ### Benefits for Europeans and Non-US Residents
 
+The benefit depends on the US dividend rate **for your country** (see the rate
+table above). Inside an Irish fund, dividends from US stocks are always taxed at
+15% — under the Ireland–US treaty, not yours.
+
+| Your US rate | US ETF: you keep from a $100 dividend | Irish ETF: you keep from $100 | Difference |
+|--------------|---------------------------------------|-------------------------------|------------|
+| 30% (UAE, Singapore, Hong Kong, Georgia, Armenia, Brazil…) | $70 | $85 | **+$15** |
+| 25% (Israel, India) | $75 | $85 | **+$10** |
+| 20% (Turkey) | $80 | $85 | **+$5** |
+| 15% (most of Europe) | $85 | $85 | None on rate — deferral and US estate-tax protection remain |
+| 10% (Japan, China, Mexico) | $90 | $85 | −$5: the US ETF wins on rate, but has no estate-tax protection |
+
+*US tax only, before any tax in your country. Applies to US stocks: on other
+countries' stocks the fund pays those countries' rates.*
+
+> ⚠️ **Don't choose on the dividend rate alone.** US ETFs worth more than
+> $60,000 are exposed to US estate tax of up to 40% (see the section above). On
+> a large sum that outweighs a few dollars of dividend tax, whatever your rate,
+> unless your country has an estate tax treaty with the US.
+
 ```
-Tax efficiency:
+Example for a country with a 15% rate:
 
 US ETF (e.g., VOO), distributing dividends:
 ├── Dividend: $100
@@ -667,10 +693,12 @@ Irish accumulating ETF (e.g., CSPX):
 │   NOT arise now — it is DEFERRED until you sell
 └── Total tax now: also 15%, but the $85 is reinvested
 
-The real advantage of the Irish ETF (NOT the rate — both are 15%):
+Advantages of the Irish ETF:
+├── RATE: 15% inside the fund if your own US rate is higher,
+│   20-30% (no difference if your own rate is 15%)
 ├── DEFERRAL of the residence tax: you pay the local dividend tax
 │   not annually but only on sale — the money compounds longer
-└── Protection from US estate tax (US-situs) — see the section below
+└── Protection from US estate tax (US-situs) — see the section above
 ```
 
 ### Accumulating vs Distributing
@@ -687,7 +715,7 @@ Distributing:
 ├── Dividends paid out to investor
 ├── Need to pay dividend tax
 ├── Ticker usually has "Dist" or "D"
-└── Examples: VWRD, IEMM
+└── Examples: VWRD (LSE, USD), IEMM (Amsterdam, EUR)
 
 Recommendation:
 └── For accumulation, choose Accumulating
@@ -695,23 +723,31 @@ Recommendation:
 
 ### Popular Irish ETFs
 
-| Ticker | Name | Index | ER | Type | Exchange |
+| Ticker | Name | Index | ER | Type | Exchange (trading currency) |
 |--------|------|-------|-----|------|----------|
 | **US Stocks** | | | | | |
-| CSPX | iShares Core S&P 500 | S&P 500 | 0.07% | Acc | LSE |
-| VUAA | Vanguard S&P 500 | S&P 500 | 0.07% | Acc | LSE |
-| SXR8 | iShares Core S&P 500 | S&P 500 | 0.07% | Acc | Xetra |
+| CSPX | iShares Core S&P 500 | S&P 500 | 0.07% | Acc | LSE (USD) |
+| VUAA | Vanguard S&P 500 | S&P 500 | 0.07% | Acc | LSE (USD) |
+| SXR8 | iShares Core S&P 500 | S&P 500 | 0.07% | Acc | Xetra (EUR) |
 | **All World** | | | | | |
-| VWRA | Vanguard FTSE All-World | FTSE All-World | 0.22% | Acc | LSE |
-| VWCE | Vanguard FTSE All-World | FTSE All-World | 0.22% | Acc | Xetra |
-| SWDA | iShares MSCI World | MSCI World | 0.20% | Acc | LSE |
-| IWDA | iShares MSCI World | MSCI World | 0.20% | Acc | Xetra |
+| VWRA | Vanguard FTSE All-World | FTSE All-World | 0.22% | Acc | LSE (USD) |
+| VWCE | Vanguard FTSE All-World | FTSE All-World | 0.22% | Acc | Xetra (EUR) |
+| SWDA | iShares MSCI World | MSCI World | 0.20% | Acc | LSE (GBP) |
+| IWDA | iShares MSCI World | MSCI World | 0.20% | Acc | LSE (USD), Amsterdam (EUR) |
+| EUNL | iShares MSCI World | MSCI World | 0.20% | Acc | Xetra (EUR) |
 | **Emerging Markets** | | | | | |
-| EIMI | iShares EM IMI | MSCI EM IMI | 0.18% | Acc | LSE |
-| IEMM | iShares EM | MSCI EM | 0.18% | Acc | LSE |
+| EIMI | iShares EM IMI | MSCI EM IMI | 0.18% | Acc | LSE (USD) |
+| IEMM | iShares EM | MSCI EM | 0.18% | Dist | Amsterdam (EUR) |
 | **Bonds** | | | | | |
-| AGGH | iShares Global Aggregate Bond | Bloomberg Global Agg | 0.10% | Acc | LSE |
-| VAGF | Vanguard Global Bond | Bloomberg Global Agg | 0.10% | Acc | LSE |
+| AGGU | iShares Global Aggregate Bond, USD-hedged | Bloomberg Global Agg | 0.10% | Acc | LSE (USD) |
+| VAGU | Vanguard Global Aggregate Bond, USD-hedged | Bloomberg Global Agg | 0.08% | Acc | LSE (USD) |
+| AGGH | iShares Global Aggregate Bond, EUR-hedged | Bloomberg Global Agg | 0.10% | Acc | Amsterdam (EUR) |
+| VAGF | Vanguard Global Aggregate Bond, EUR-hedged | Bloomberg Global Agg | 0.08% | Acc | Xetra (EUR) |
+
+> ℹ️ **One fund, several tickers.** The exchange and trading currency change the
+> ticker, not the fund: CSPX (USD) and SXR8 (EUR) are the same fund. Check the
+> **ISIN** before you buy. For bonds the **hedge** currency matters: choose the
+> one you will spend in.
 
 ### Where and How to Buy
 
@@ -738,8 +774,12 @@ Buying process in IB:
 1. Log into TWS or web platform
 2. Find ticker (e.g., CSPX)
 3. Select exchange: "LSE" or "London"
-4. Currency: GBP (for LSE) or EUR (for Xetra)
-5. If no GBP — convert: Forex → GBP.USD
+4. Check the trading currency of THIS ticker:
+   ├── CSPX, VUAA, VWRA, EIMI on the LSE trade in USD
+   ├── SXR8, VWCE, EUNL on Xetra trade in EUR
+   └── A London listing does NOT mean you need pounds
+5. Convert only if you're short of that currency:
+   if you hold dollars, CSPX needs no conversion
 6. Place order
 ```
 
@@ -747,22 +787,29 @@ Buying process in IB:
 
 ```
 Choose US ETF (VOO, VTI) if:
-├── You are a US resident
-├── You don't have access to European exchanges
+├── You are a US resident (UCITS are PFICs for you, see above)
 ├── Investing through 401(k) or IRA
-├── You need minimum expense ratio (0.03%)
-└── Your country doesn't have treaty with Ireland
+├── You don't have access to European exchanges
+└── Your US dividend rate is 15% or lower, your US assets are
+    under $60k, and you want the lowest expense ratio (0.03%)
 
 Choose Irish ETF (CSPX, VWRA) if:
-├── You are a European or EU resident
+├── You live in the EU/EEA or UK (US ETFs generally unavailable)
+├── Your US dividend rate is above 15%: the fund pays 15%
 ├── Your country has high dividend tax
 ├── You want maximum tax deferral
 ├── You have access to LSE/Xetra through broker
 ├── Protection from US estate tax ($60,000 threshold for non-residents)
 └── Investing for 10+ years (deferred tax)
 
-Approximate effect over 20 years ($100,000, 2% dividends):
-├── Both lose ~15% US withholding (≈$6,000 before growth)
+YOUR country doesn't need a treaty with Ireland for this: the fund
+itself gets the 15% rate, and Ireland generally withholds no tax
+from non-Irish residents on exchange-traded funds.
+
+Approximate effect over 20 years ($100,000, 2% dividends, no growth):
+├── US withholding via an Irish ETF: 15% ≈ $6,000 for everyone
+├── US withholding via a US ETF: ≈ $6,000 at a 15% rate,
+│   but ≈ $12,000 at a 30% rate
 ├── US ETF (distributing): residence dividend tax assessed ANNUALLY
 │   (on top of the credit, if the local rate exceeds 15%)
 └── Irish ETF (accumulating): residence tax DEFERRED until sale,
@@ -776,7 +823,8 @@ Approximate effect over 20 years ($100,000, 2% dividends):
 
 ```
 UK residents:
-├── CSPX/VWRA on LSE in GBP
+├── UCITS with UK reporting status; LSE lines in pounds are
+│   CSP1 (S&P 500), VWRP (all-world), SWDA (MSCI World)
 ├── ISA account — tax-free (up to £20,000/year)
 └── ⚠️ US-domiciled ETFs (VOO, VTI) generally unavailable to UK
     retail (PRIIPs KID rule) — use UCITS with UK reporting status
@@ -793,8 +841,8 @@ Dutch residents:
 
 Other international investors:
 ├── Irish ETF through IB
-├── Tax in your country on sale
-└── Check treaty with Ireland
+├── US rate of 30% (UAE, Singapore, etc.) → 15% in the fund
+└── Tax in your country on sale
 ```
 
 ---
@@ -928,7 +976,8 @@ Investing in the US for non-residents:
 Main steps:
 1. Open account at Interactive Brokers
 2. Complete W-8BEN form
-3. Invest in ETFs (VTI, VOO, VT)
+3. Invest in ETFs: UCITS (CSPX, VWRA) or US (VTI, VOO, VT)
+   — see "US ETF vs Irish ETF"
 4. Consider taxes when choosing instruments
 5. Declare income in your country
 ```

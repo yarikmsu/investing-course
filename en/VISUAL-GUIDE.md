@@ -569,7 +569,7 @@ January: Bought VTI for $10,000
 June:    VTI worth $8,500 (loss $1,500)
 
 STEP 1: Sell VTI at $1,500 loss
-STEP 2: Immediately buy ITOT (similar ETF)
+STEP 2: Immediately buy VOO (similar ETF, different index)
 STEP 3: $1,500 loss reduces taxes
 
 Tax savings (at 24% rate):
@@ -578,7 +578,8 @@ $1,500 × 24% = $360 savings
 ⚠️ Important: cannot buy "substantially identical"
    asset 30 days before or after (Wash Sale Rule)
 
-VTI → ITOT ✓ (different providers, allowed)
+VTI → VOO  ✓ (different index — conservative choice)
+VTI → ITOT ⚠ (nearly the same holdings — gray area)
 VTI → VTI  ✗ (identical asset, prohibited)
 ```
 

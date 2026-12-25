@@ -216,7 +216,8 @@ Total: 15% + 3.8% = 18.8% on long-term gains
 | **CA** | up to 13.3% | Taxed as ordinary income |
 | **NY** | up to 10.9% | Taxed as ordinary income |
 | **NJ** | up to 10.75% | Taxed as ordinary income |
-| **TX, FL, WA, NV** | 0% | No state income tax |
+| **TX, FL, NV** | 0% | No state income tax |
+| **WA** | 7%, then 9.9% above $1M | **Long-term** gains above a deduction are taxed ($290,000 for 2026, indexed); real estate and retirement accounts are exempt. No tax on wages for now: from 2028, household income above $1M, wages included, is taxed at 9.9% (SB 6346, being challenged in court) |
 
 ```
 Example: $10,000 long-term gain, income $150K, CA resident
@@ -336,7 +337,8 @@ Wash Sale = prohibition on "fictitious" loss sale
 Cannot buy:
 ├── The same security
 ├── "Substantially identical" security
-│   ├── Same ETF from different provider (VOO ≈ SPY — debatable!)
+│   ├── ETF on the same index from another provider (VOO → SPY):
+│   │   the IRS hasn't ruled on it, best avoided
 │   ├── Options on the same stock
 │   └── Mutual fund of the same index
 └── Convertible bonds of the same company
@@ -380,7 +382,7 @@ DANGEROUS SCENARIO:
 | **On IRA/401(k)** | Loss **LOST FOREVER** |
 | **Spouse bought** | Loss deferred or lost (depends on account) |
 
-### Safe Alternatives
+### How to Avoid a Wash Sale
 
 **Option 1:** Wait 31+ days
 ```
@@ -391,17 +393,18 @@ Loss counted ✅
 
 **Option 2:** Buy similar but NOT identical ETF
 
-| Selling | Buying | Index | Safe? |
-|---------|--------|-------|-------|
-| VTI | ITOT or SWTSX | US Total Market | ✅ Yes |
-| VOO | IVV* | S&P 500 | ⚠️ Debatable |
-| VOO | VTI | Total Market | ✅ Yes (different index) |
-| VEA | IEFA or SCHF | Developed Int'l | ✅ Yes |
-| VWO | IEMG or SCHE | Emerging Markets | ✅ Yes |
-| BND | AGG or SCHZ | US Bonds | ✅ Yes |
-| VXUS | IXUS or SPDW | Int'l ex-US | ✅ Yes |
+| Selling | Buying | How they differ | Risk |
+|---------|--------|-----------------|------|
+| VTI | VOO | Different index and different holdings (whole market vs 500 largest) | ✅ Most conservative choice |
+| VOO | VTI | The same swap in reverse | ✅ Most conservative choice |
+| VTI | ITOT or SCHB | Different indexes, but nearly the same holdings | ⚠️ Gray area |
+| VXUS | IXUS | Different indexes, but similar holdings | ⚠️ Gray area |
+| VEA | IEFA or SCHF | Different indexes, but similar holdings | ⚠️ Gray area |
+| VWO | IEMG | Different indexes, but similar holdings | ⚠️ Gray area |
+| BND | AGG or SCHZ | Almost the same index | ⚠️ Gray area, higher risk |
+| VOO | IVV or SPY | The same index (S&P 500) | ❌ Best avoided |
 
-*VOO and IVV both track S&P 500 — IRS may consider them "substantially identical." Safer to use VTI (Total Market) as a substitute.
+> ⚠️ **The IRS has not spelled out which ETFs are "substantially identical."** The gray-area swaps are widely used, but nobody official has approved them. If the loss matters to you, choose a different index (VTI → VOO) or ask a CPA. [ADVANCED](/investing-course/en/ADVANCED/) uses the same rules.
 
 > 💡 **Best practice:** After 31 days, you can return to the original ETF if you want.
 

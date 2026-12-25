@@ -15,6 +15,21 @@ A log of significant course updates.
 
 ---
 
+## 2026-12 — Experienced-investor review
+
+**Errors that could have cost readers money:**
+- Irish ETFs: the rate advantage depends on your country (30% → 15%); fixed
+  trading currencies, tickers and payout types; noted that EU retail investors
+  generally can't buy US ETFs.
+- SIPC: the limit applies per ownership capacity, not per account.
+- HSA moved to right after the employer match in the contribution order; noted
+  that California and New Jersey tax it at the state level.
+- Washington taxes large long-term gains, and from 2028 income above $1M; TIPS
+  are exempt from state tax.
+- Wash sales: one position on every page, with VTI → VOO as the lead example.
+
+---
+
 ## 2026-07 — Content & product review
 
 A review of both the content and the site itself: expert passes (investor/FRM,
