@@ -7,16 +7,18 @@ description: "4 illustrative cases (composite profiles): mistakes, successes, le
 permalink: /INVESTOR-STORIES/
 ---
 
-# Investor Stories: 4 Illustrative Cases (Composite Profiles)
+# Investor Stories: 4 Worked Examples
 
 > **This is educational material, not financial advice.**
-> Stories are based on typical scenarios and composite characters. Specific numbers may vary depending on investment period.
+> The characters are fictional, not real people. The growth of the ETF portfolios is
+> calculated from actual VTI, VXUS and BND returns with dividends, before taxes. The active
+> trading results and the first-year mistakes are made up for the example.
 
 ---
 
 ## Contents
 
-1. [Case 1: From $100 to $50,000 in 10 Years](#case-1-from-100-to-50000-in-10-years)
+1. [Case 1: From $100 to $100,000 in 10 Years](#case-1-from-100-to-100000-in-10-years)
 2. [Case 2: My 5 First-Year Mistakes](#case-2-my-5-first-year-mistakes)
 3. [Case 3: How I Survived the 2022 Crash](#case-3-how-i-survived-the-2022-crash)
 4. [Case 4: Journey from Active Trading to Passive](#case-4-journey-from-active-trading-to-passive)
@@ -24,7 +26,7 @@ permalink: /INVESTOR-STORIES/
 
 ---
 
-## Case 1: From $100 to $50,000 in 10 Years
+## Case 1: From $100 to $100,000 in 10 Years
 
 ### Investor Profile
 
@@ -51,8 +53,8 @@ Situation in 2014:
 
 ```
 What Alex did:
-├── 1. Opened account at Fidelity (no minimum deposit)
-├── 2. Bought $100 worth of VTI (fractional shares)
+├── 1. Opened account at Vanguard (its own ETFs were already commission-free)
+├── 2. Used the $100 to buy one share of VTI (~$95)
 ├── 3. Set up automatic transfer of $300/month
 ├── 4. Enabled DRIP (dividend reinvestment)
 └── 5. Forgot the password to brokerage account (joking, but almost)
@@ -76,41 +78,42 @@ Invested over 10 years:
 ├── + $700/month last 3 years = $25,200
 └── TOTAL invested: $60,100
 
-Portfolio value: ~$95,000
+Portfolio value: ~$101,600
 
-├── Net profit: ~$35,000 (+58%)
-├── Average return: ~11% annually
-├── Dividends reinvested: ~$4,500
-└── Fees: ~$1 in year one, ~$90 over 10 years as the balance grows (0.03%/yr)
+├── Net profit: ~$41,500 (+69%)
+├── Average return: ~12% annually
+├── Dividends reinvested
+└── Fund fees: ~$1 in year one, ~$110 over 10 years as the balance grows (0.03%/yr)
 
 Path to $50,000:
-├── Reached $50,000 mark in year 9 (2023)
-└── Growth accelerated thanks to compound interest
+├── Reached the $50,000 mark in year 7 (September 2020)
+└── $60,100 of the final total is contributions, not market growth
 ```
 
 ### Growth Visualization
 
 ```
-Year   Invested   Value       Growth
-────────────────────────────────────
-2014   $100       $100        -
-2015   $3,700     $4,100      +11%
-2016   $7,300     $8,500      +16%
-2017   $10,900    $14,200     +30%
-2018   $16,900    $13,800     -5%  ← small drop
-2019   $22,900    $22,500     +25%
-2020   $28,900    $30,100     +39%
-2021   $34,900    $45,200     +63%
-2022   $43,300    $38,500     +7%  ← correction
-2023   $51,700    $72,000     +48%
-2024   $60,100    $95,000     +58%
+At the end of each year:
 
-$100 → $95,000 in 10 years of discipline
+Year   Invested   Value        Growth
+─────────────────────────────────────
+2014   $3,700     $4,000       +8%
+2015   $7,300     $7,600       +4%
+2016   $10,900    $12,500      +15%
+2017   $16,900    $21,800      +29%
+2018   $22,900    $26,200      +14%  ← market fell
+2019   $28,900    $41,000      +42%
+2020   $34,900    $57,000      +63%
+2021   $43,300    $81,100      +87%
+2022   $51,700    $73,100      +41%  ← market fell
+2023   $60,100    $101,600     +69%
+
+Result: $60,100 invested, $101,600 at the end
 ```
 
-> ⚠️ **This is an illustration, not a forecast.** The year-by-year figures
-> are a composite model, not a real track record. 2014–2024 was an unusually
-> strong decade for US equities; the ~11% annual return shown here is neither
+> ⚠️ **This is an illustration, not a forecast.** The person is fictional, but the
+> values are calculated from actual VTI returns with dividends. 2014–2024 was an unusually
+> strong decade for US equities; the ~12% annual return shown here is neither
 > normal nor a promise. Past returns don't guarantee future ones: Vanguard and
 > J.P. Morgan expect US stocks to return about 5–7.5% a year before inflation over
 > the next 10–15 years (see the CAPE section in [ADVANCED](/investing-course/en/ADVANCED/)).
@@ -229,11 +232,11 @@ Financial outcome:
 ├── Invested: $15,000
 ├── Value after one year: $11,200
 ├── Loss: $3,800 (-25%)
-└── For comparison: S&P 500 that same year: +15%
+└── For comparison: S&P 500 in 2021: +28.7%
 
 Missed opportunity:
-├── If I had just bought VTI: $17,250
-└── Difference from reality: $6,050
+├── If I had just bought VTI: ~$18,850
+└── Difference from reality: ~$7,650
 ```
 
 ### What I Changed in Year Two
@@ -248,15 +251,16 @@ New strategy:
 ├── 6. Automatic investments of $1,000/month
 └── 7. Don't read financial news
 
-Second year (2022): −16% vs −19% for the index — fell with the market, but less, and kept investing
+Second year (2022): −18%, the same as the S&P 500. Bonds fell that year too
+and did not help. But I kept investing according to the plan.
 ```
 
 ### Key Lesson
 
 ```
 ┌────────────────────────────────────────────────────────────┐
-│  "First-year mistakes cost me $6,000.                     │
-│   But they would have cost $60,000 if I had made them     │
+│  "First-year mistakes cost me $7,650.                     │
+│   But they would have cost $76,500 if I had made them     │
 │   with more capital 10 years later.                       │
 │                                                            │
 │   Better to make mistakes with $15,000 than $150,000."    │
@@ -277,22 +281,23 @@ Portfolio size January 2022: $320,000
 Allocation: 75% stocks / 25% bonds
 ```
 
-### The Situation: Worst Year in a Decade
+### The Situation: Worst Year Since 2008
 
 ```
 What happened in 2022:
-├── S&P 500: -19.4%
+├── S&P 500: -18% with dividends (-19.4% on price)
 ├── NASDAQ: -33%
 ├── Bonds (BND): -13%
 ├── Even "safe" assets were falling
-└── Worst year for a 60/40 portfolio since 1937
+└── Worst year for a 60/40 portfolio since 2008 (-17%)
 
 My portfolio:
 ├── January 2022: $320,000
-├── October 2022 (bottom): $248,000
-└── Paper loss: $72,000 (-22%)
+├── Contributions, February to September: $16,000
+├── End of September 2022 (bottom): $262,000
+└── Paper loss: $74,000 (-22%)
 
-$72,000—that's two years' salary.
+$74,000 is more than I contribute in three years.
 ```
 
 ### Emotional Roller Coaster
@@ -301,7 +306,7 @@ $72,000—that's two years' salary.
 January:   "Small correction, let's buy the dip"
 March:     "Hmm, already -10%, but it's temporary"
 June:      "Inflation, rates... maybe sell some?"
-September: "Down $60,000... this is a disaster"
+September: "Down $74,000... this is a disaster"
 October:   "It's all gone. Should have sold in January"
 
 Voice of panic:
@@ -321,7 +326,7 @@ Voice of panic:
    └── Horizon allows surviving any correction
 
 2. Looked at history
-   ├── 2008: -37%, recovery in 4 years
+   ├── 2007-2009: -57%, recovery in 5.5 years
    ├── 2020: -34%, recovery in 6 months
    └── The US market has so far always recovered
 
@@ -329,14 +334,15 @@ Voice of panic:
    ├── DCA $2,000/month—no skipping
    └── Bought the "sale"—stocks at 20% discount
 
-4. Rebalanced portfolio
-   ├── Sold some bonds
-   └── Bought stocks at the lows
+4. Checked the weights
+   ├── Stocks and bonds fell almost together: 72/28 instead of 75/25
+   └── The 5 pp threshold wasn't reached, so nothing had to be sold
 
 5. Tax-loss harvesting
    ├── Sold losing positions
-   ├── Immediately bought similar ETFs
-   └── Locked in $15,000 loss for taxes
+   ├── Immediately bought similar but not identical ETFs (wash-sale rule)
+   └── $15,000 loss: first against gains, then up to $3,000 a year
+       against ordinary income, the rest carries forward
 
 ❌ WHAT I DIDN'T DO:
 
@@ -351,21 +357,21 @@ Voice of panic:
 
 ```
 Recovery:
-├── October 2022 (bottom): $248,000
-├── December 2023: ~$350,000
-├── Growth from bottom: +41% (including contributions)
-└── Growth from start of 2022 (Jan): ~+9%
+├── End of September 2022 (bottom): $262,000
+├── December 2023: ~$367,700
+├── Of that, new contributions since January 2022: $46,000
+└── Without contributions the original $320,000 would be ~$316,000 (-1%)
 
 My purchases during the drop:
-├── Invested $24,000 in 2022
-├── Average purchase price: -15% from peak
-├── That $24,000 is now worth: ~$28,000
-└── Additional profit: ~$4,000 (+17%)
+├── Invested $22,000 in 2022
+├── Average purchase price of stocks: -15% from peak
+├── By the end of 2023 that $22,000 was worth ~$25,200
+└── Additional profit: ~$3,200 (+14%)
 
-If I had sold in panic (October 2022):
-├── Would have locked in $72,000 loss
-├── Would have missed 41% growth
-└── Would have lost ~$140,000 compared to current result
+If I had sold in panic (end of September 2022):
+├── Would have locked in the $74,000 loss
+├── $262,000 + $30,000 of new contributions = $292,000 in cash
+└── About $76,000 less than the actual result at the end of 2023
 ```
 
 ### What Helped Me Not Panic
@@ -392,8 +398,8 @@ If I had sold in panic (October 2022):
 ```
 ┌────────────────────────────────────────────────────────────┐
 │  "The 2022 drop wasn't the first and won't be the last.   │
-│   My portfolio survived 2018 (-6%), 2020 (-34%),          │
-│   2022 (-22%)—and recovered every time.                   │
+│   A 75/25 portfolio fell 15% in 2018, 27% in 2020         │
+│   and 23% in 2022, and so far has always recovered.       │
 │                                                            │
 │   The main threat isn't the market. It's MY emotions.     │
 │   Those who sell in panic—lose money.                     │
@@ -439,13 +445,14 @@ What I thought: "I'm smarter than the market. Analysis gives me an edge."
 ```
 Year   My Return    S&P 500    Difference
 ─────────────────────────────────────────────
-2012   +18%         +13%       +5%  ← "I'm a genius!"
-2013   +12%         +30%       -18% ← "Bad luck"
-2014   +8%          +11%       -3%
-2015   -5%          -1%        -4%
-2016   +6%          +10%       -4%
+2012   +18%         +16%       +2%  ← "I'm a genius!"
+2013   +12%         +32%       -20% ← "Bad luck"
+2014   +8%          +14%       -6%
+2015   -5%          +1%        -6%
+2016   +6%          +12%       -6%
 ─────────────────────────────────────────────
-Average: +7.8%      +12.6%     -4.8%
+Per year: +7.5%     +14.7%     -7.2%
+(S&P 500 with dividends)
 
 Plus:
 ├── Commissions: ~$8,000 over 5 years
@@ -453,10 +460,11 @@ Plus:
 ├── Service subscriptions: ~$3,000
 └── TOTAL hidden costs: $23,000
 
-Real return after costs: ~4% annually
+$50,000 → ~$71,900 minus $23,000 of costs = ~$48,900
+After costs: about 0% annually
 
 What if I had just bought VTI in 2012?
-├── $50,000 → ~$95,000 by 2016
+├── $50,000 → ~$99,000 by the end of 2016 (before taxes)
 └── Without stress, without 4 hours per day
 ```
 
@@ -499,31 +507,38 @@ Time freed up:
 └── Hobbies and health
 ```
 
-### Passive Strategy Results (2017-2024)
+### Passive Strategy Results (2017-2023)
 
 ```
 Year   My Return    S&P 500    Comment
 ─────────────────────────────────────────────────
-2017   +20%         +19%       First stress-free year
-2018   -5%          -6%        Market fell, I'm calm
-2019   +28%         +29%       Great year
-2020   +17%         +16%       Pandemic—held
-2021   +24%         +27%       Continued DCA
-2022   -16%         -19%       Downturn—kept buying
-2023   +24%         +24%       Recovery
+2017   +20%         +22%       First stress-free year
+2018   -6%          -4%        Market fell, I'm calm
+2019   +26%         +31%       Great year
+2020   +18%         +18%       Pandemic—held
+2021   +19%         +29%       Continued DCA
+2022   -18%         -18%       Downturn—kept buying
+2023   +21%         +26%       Recovery
 ─────────────────────────────────────────────────
-Average: +13.1%     +12.9%     +0.2%
+Per year: +10.2%    +13.4%     -3.2%
+
+Why less than the S&P 500: 30% of the portfolio is VXUS and
+BND. In these 7 years the US beat the rest of the world and
+bonds barely grew. That is the price of diversification, not
+a mistake.
 
 Portfolio:
-├── 2017 start: $75,000
-├── 2024: ~$280,000
+├── 2017 start: ~$50,000
+├── End of 2023: ~$333,000
 ├── Additional invested: $168,000
-├── Capital growth: ~$37,000
-└── Time spent: ~50 hours over 7 years
+├── Capital growth: ~$115,000
+└── Time spent: ~40 hours over 7 years
 
 Comparison with first 5 years:
-├── Active trading: 4% annually, 5000 hours
-└── Passive: 13% annually, 50 hours
+├── Active trading: ~0% annually after costs, 5,000 hours
+│   (S&P 500 over the same years: 14.7% annually)
+└── Passive: 10.2% annually, 40 hours
+    (S&P 500 over the same years: 13.4% annually)
 ```
 
 ### Comparing Two Approaches
@@ -531,9 +546,10 @@ Comparison with first 5 years:
 ```
                         Active          Passive
 ────────────────────────────────────────────────────
-Return (annually)       4%              13%
+Return (annually)       ~0%             10.2%
+after costs
 Time per year           1,000 hours     6 hours
-Commissions             $1,600/year     $20/year
+Commissions             $1,600/year     ~$20-110/year
 Stress                  High            Minimal
 Taxes                   Maximum         Minimum
 Odds of beating index   Low             Matches the index
@@ -556,8 +572,8 @@ been negative in real terms over some decades).
 │   Spent 5,000 hours and $23,000 on commissions.           │
 │   And lost to simple VTI.                                  │
 │                                                            │
-│   Now I invest 30 minutes a month and beat                │
-│   90% of active investors. Not because I'm smart—         │
+│   Now I spend 30 minutes a month and get the market's     │
+│   return at almost no cost. Not because I'm smart—        │
 │   but because I finally stopped getting in the way        │
 │   of the market doing its job."                           │
 └────────────────────────────────────────────────────────────┘

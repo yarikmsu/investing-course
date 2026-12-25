@@ -18,7 +18,7 @@ Quick-access reference materials for investors.
 | [**ETF Analysis**](/investing-course/en/ETF-ANALYSIS/) | Detailed analysis of popular ETFs |
 | [**Tools**](/investing-course/en/TOOLS/) | Calculators, brokers, and resources |
 | [**Visual Guide**](/investing-course/en/VISUAL-GUIDE/) | Infographics and diagrams |
-| [**Investor Stories**](/investing-course/en/INVESTOR-STORIES/) | Real examples and case studies |
+| [**Investor Stories**](/investing-course/en/INVESTOR-STORIES/) | Worked examples built on actual returns |
 
 ## How to Use
 
