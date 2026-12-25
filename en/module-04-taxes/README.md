@@ -770,7 +770,7 @@ underpayment penalty is computed on **Form 2210**.
 <details>
 <summary markdown="span"><b>Question 1:</b> What is Form W-8BEN and why do non-residents need it?</summary>
 
-**Answer:** W-8BEN is a declaration of foreign status that reduces dividend tax from 30% to the applicable treaty rate (most often 15%, but it varies by country, and there is no reduction without a treaty). Valid through the end of the third calendar year after you sign it.
+**Answer:** W-8BEN is a declaration of foreign status that reduces dividend tax from 30% to the applicable treaty rate (most often 15%, but it varies by country, and some get no reduction even with a treaty). Valid through the end of the third calendar year after you sign it.
 
 </details>
 

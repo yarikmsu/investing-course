@@ -34,7 +34,7 @@ faq:
   - q: "Do I need an accountant?"
     a: "To start, no, if you only hold ETFs in a regular account and your situation is simple. You need one for complex tax situations, a large non-resident portfolio, accounts abroad or income from several countries."
   - q: "What is W-8BEN and why should I complete it?"
-    a: "It is a form for non-US residents that confirms you are not a US resident and reduces the 30% dividend tax to the applicable treaty rate, which depends on your country (most often 15%, or no reduction without a treaty). It is valid through the end of the third calendar year after you sign it and should be completed immediately when opening an account."
+    a: "It is a form for non-US residents that confirms you are not a US resident and reduces the 30% dividend tax to the applicable treaty rate, which depends on your country (most often 15%; some countries get no reduction, even with a treaty). It is valid through the end of the third calendar year after you sign it and should be completed immediately when opening an account."
   - q: "How do I report in my country?"
     a: "Declare investment income, account for the tax credit already paid in the US, keep all broker documents and consult a local specialist. Brokers usually provide annual reports."
   - q: "What is tax-loss harvesting?"

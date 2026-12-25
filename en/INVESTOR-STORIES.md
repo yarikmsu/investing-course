@@ -529,10 +529,10 @@ bonds barely grew. That is the price of diversification, not
 a mistake.
 
 Portfolio:
-├── 2017 start: ~$50,000
-├── End of 2023: ~$333,000
+├── 2017 start: ~$55,900
+├── End of 2023: ~$343,000
 ├── Additional invested: $168,000
-├── Capital growth: ~$115,000
+├── Capital growth: ~$119,000
 └── Time spent: ~40 hours over 7 years
 
 Comparison with first 5 years:

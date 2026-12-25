@@ -1083,7 +1083,7 @@ The stock share follows "110 minus age": 80%. Simpler, but without international
 <details>
 <summary markdown="span"><b>Question 24:</b> What is W-8BEN form and who needs it?</summary>
 
-**Answer:** A form for non-US residents to reduce dividend tax from 30% to your country's treaty rate (most often 15%). Valid through the end of the third calendar year after you sign it.
+**Answer:** A form for non-US residents to reduce dividend tax from 30% to your country's treaty rate (most often 15%; some countries, even with a treaty, get no reduction). Valid through the end of the third calendar year after you sign it.
 
 </details>
 

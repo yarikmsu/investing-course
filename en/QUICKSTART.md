@@ -139,6 +139,8 @@ It cuts the dividend tax from 30% to your country's treaty
 rate (most often 15%; some countries get no reduction).
 ```
 
+> 🌍 Look up your country's rate in the [non-resident table](/investing-course/en/NON-RESIDENTS/).
+
 ### Common Registration Mistakes
 
 ```
