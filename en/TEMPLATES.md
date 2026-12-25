@@ -86,7 +86,7 @@ permalink: /TEMPLATES/
 │                                                              │
 │ What will I do during a 30% drop?                            │
 │ □ Continue investing as planned                              │
-│ □ Buy more (on "sale")                                       │
+│ □ Rebalance to my target weights                             │
 │ □ Pause investments                                          │
 │ □ Sell some positions                                        │
 │                                                              │

@@ -170,7 +170,7 @@ Select an option and read the explanation:
 
 ❌ **Worst choice.**
 
-You'll lock in a $17,500 loss. If the market recovers (and historically it always has), you'll miss the growth.
+You'll lock in a $17,500 loss. If the market recovers (the US market has so far recovered every time), you'll miss the growth.
 
 Example: Those who sold in March 2020 during the 34% drop missed 100%+ growth over the next 18 months.
 
@@ -181,9 +181,9 @@ Example: Those who sold in March 2020 during the 34% drop missed 100%+ growth ov
 
 ✅ **Good choice.**
 
-A long-term investor understands that drops are temporary. The S&P 500 has recovered from ALL historical crises.
+The S&P 500 has so far recovered from every crisis, but the wait varied: 6 months (2020), 2 years (2022), 5.5 years (2007), 7 years (2000), 25 years (1929).
 
-Average recovery time: 1-3 years.
+There is no guarantee: Japan's market only regained its 1989 high in 2024. That is why bonds, an emergency fund and stocks from several countries matter.
 
 </details>
 

@@ -259,7 +259,8 @@ Selection criteria (verify):
 ```
 Remind yourself:
 □ S&P 500 has dropped 20%+ many times
-□ Every time the market recovered
+□ The US market has so far recovered every time,
+  but sometimes it took 5-7 years
 □ Worst time to sell is at the bottom
 □ Best market days often follow the worst
 □ Investors who sold in 2008 missed 500%+ gains

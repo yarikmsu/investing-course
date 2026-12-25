@@ -235,11 +235,11 @@ Small Cap (<$2B)     ████░░░░░░░░░░░░░░░�
 ```
 Scenario: DCA $500/month into VTI for 10 years
 
-Calculation (at 10% average return):
+Calculation (at 7% a year; not a forecast):
 ├── Total invested: $500 × 120 = $60,000
-├── Final value: ~$103,000
-├── Profit: ~$43,000 (+72%)
-└── Fees: ~$2 in year one, ~$130 over 10 years as the balance grows (0.03%/yr)
+├── Final value: ~$86,500 (~$67,600 in today's money)
+├── Profit: ~$26,500 (+44%)
+└── Fees: ~$1 in year one, ~$115 over 10 years as the balance grows (0.03%/yr)
 
 Disciplined investing works!
 ```
@@ -367,8 +367,10 @@ Since inception (1999): ~10% per year
    └── ~55% in tech sector
 
 3. High volatility
-   ├── 2022: dropped -33%
-   └── 2020 (March): dropped -28%
+   ├── 2000-2002: dropped -83%; with dividends it
+   │   only regained its high in 2015
+   ├── 2021-2022: dropped -35%
+   └── 2020 (March): dropped -29%
 
 4. High P/E (~35)
    └── Higher valuation = more risk
@@ -400,7 +402,7 @@ VOO = balance of risk and return
 ├── Aggressive investors
 ├── Those believing in the technology sector
 ├── Young people with 15+ year horizon
-├── Those ready for 30-40% drops
+├── Those ready for drops of 50% or more (it was -83% in 2000-2002)
 └── As PART of a portfolio (not 100%!)
 
 ❌ NOT SUITABLE FOR:

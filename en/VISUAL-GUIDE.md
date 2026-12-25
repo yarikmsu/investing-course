@@ -65,8 +65,9 @@ $10,000 × 30 years × 3% difference = almost $100,000!
 
 > ⚠️ The 10–12% returns here are an illustration, not a forecast. 10% is the
 > long-run **nominal** historical US return; the real (after-inflation) return
-> is lower — around 6–7%, and forward-looking estimates for the next 10 years
-> are roughly 4–6% real. Use a more conservative 7% for planning.
+> is lower, around 6–7%. Forecasts for the next 10–15 years are lower still:
+> Vanguard 5–7%, J.P. Morgan 7.5% before inflation (October 2026). Plan with 7%
+> and test the plan at 5%.
 
 ### Early Start Effect
 
@@ -374,20 +375,25 @@ Good diversification:
 
 ## 6. Market History: Crashes and Recoveries
 
-### All S&P 500 Drops Over 20% Since 1950
+### The Largest S&P 500 Drops Since 1970
 
 ```
 Crisis              Drop       Recovery          Growth After
 ────────────────────────────────────────────────────────────
-1973-74 (oil)       -48%       7 years           +70% in 5 yrs
+1973-74 (oil)       -48%       7.5 years         +70% in 5 yrs
 1987 (Black Monday) -34%       2 years           +96% in 5 yrs
 2000-02 (dot-com)   -49%       7 years           +101% in 5 yrs
-2008-09 (financial) -57%       5 years           +178% in 5 yrs
-2020 (COVID)        -34%       5 months          +77% in 3 yrs
+2008-09 (financial) -57%       5.5 years         +178% in 5 yrs
+2020 (COVID)        -34%       6 months          +77% in 3 yrs
 2022 (inflation)    -25%       2 years           +46% in 1.5 yrs
 
-Conclusion: the market has ALWAYS recovered
+Conclusion: the US market has recovered every time,
+but the wait from peak to new high ran
+from 6 months to 7.5 years
 ```
+
+> ⚠️ It isn't like this everywhere. Japan's Nikkei 225 fell 82% (1989-2009) and only
+> set a new high in February 2024, 34 years later.
 
 > 📖 Source: [S&P Dow Jones Indices Market Attributes](https://www.spglobal.com/spdji/en/research-insights/)
 
@@ -448,16 +454,16 @@ success
 
 Over 30 years with $500/mo:
 
-Active (7% after fees):
-████████████████████████████████ $608,000
+Active (6% after fees):
+████████████████████████████████ $502,000
 
-Passive (9% after fees):
-████████████████████████████████████████████████████ $912,000
+Passive (7% after fees):
+███████████████████████████████████████ $610,000
 
-Difference: $304,000 (50% more!)
+Difference: $108,000 (21% more)
 ```
 
-> ⚠️ The ~2 pp/year gap in this example is **not all fees**. Historically, and on average, it bundles several things: (1) higher expense ratios on active funds, (2) the average active manager underperforming the index, (3) the behavior gap (buying and selling at the wrong time), and (4) tax inefficiency (more taxable distributions). Fees alone account for on average only about 1 pp/year.
+> ℹ️ The 1 pp/year gap in this example is roughly the difference in fees. In practice the behavior gap (buying and selling at the wrong time) and taxes on active funds' more frequent distributions can add to it.
 
 ### Three Popular Strategies
 

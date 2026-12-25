@@ -1118,18 +1118,19 @@ CAPE (Cyclically Adjusted P/E):
 ├── High CAPE → lower expected returns
 └── BUT: doesn't predict short-term movements
 
-Expected returns (next 10 years):
-├── US stocks: 4-6% real (expert opinions)
-├── International: possibly higher (lower valuations)
-├── Bonds: ~2-3% real
-└── These are ESTIMATES, not forecasts
+Expected returns per year, BEFORE inflation (estimates as of October 2026):
+├── US stocks: Vanguard 5-7% (10 years), J.P. Morgan 7.5% (10-15 years)
+├── US bonds: Vanguard 4.8-5.8%; J.P. Morgan 4.6%
+│   for intermediate Treasuries
+├── Real returns are lower by about 2-2.5 pp of inflation
+└── These are ESTIMATES: in December 2025 Vanguard expected 3.9-5.9% from US stocks
 
 What this means:
 ├── Returns may be lower than historical
 ├── Does NOT mean you should exit stocks
 ├── Diversification matters more
 ├── International allocation may help
-└── Long-term, stocks still beat alternatives
+└── The premium of stocks over bonds is small now: don't count on 10% a year
 ```
 
 ---

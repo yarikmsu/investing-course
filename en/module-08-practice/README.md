@@ -74,7 +74,7 @@ Before you start investing, check:
 |-----------|------------|--------------|
 | **S**pecific | "I want to be rich" | "Accumulate $500,000 for retirement" |
 | **M**easurable | "I want more money" | "$1,000,000 by age 60" |
-| **A**chievable | "$10M in 5 years with $1,000" | "$100k in 10 years at $500/mo" |
+| **A**chievable | "$10M in 5 years with $1,000" | "$85k in 10 years at $500/mo" |
 | **R**elevant | Disconnected from life | Connected to priorities |
 | **T**ime-bound | "Someday" | "By 2045" |
 
@@ -101,6 +101,10 @@ PMT = $820/month
 
 You need to invest ~$820/month!
 ```
+
+> ⚠️ **$1,000,000 in 30 years is not a million in today's money.** At 2.5% annual
+> inflation it buys what about $477,000 buys now. If you need a million in today's
+> money, plan on roughly double the contribution, or a longer horizon.
 
 ---
 
@@ -741,7 +745,7 @@ SIGNATURE: ___________________
 
 4. Panic selling during drops
    ✗ Selling at the bottom
-   ✓ Follow your plan, it's an opportunity to buy more
+   ✓ Follow your plan: keep contributing and rebalance
 
 5. Chasing returns
    ✗ "This stock went up 500%!"
