@@ -4,7 +4,7 @@ title: "Ties to Two Countries"
 last_reviewed: 2026-12-25
 parent: "For Different Audiences"
 nav_order: 2
-description: "You live in the US but still have accounts abroad, or you came on a student visa"
+description: "You live in the US but still have accounts abroad, you came on a student visa, or you are moving to or from the US"
 permalink: /CROSS-BORDER/
 ---
 
@@ -21,6 +21,7 @@ permalink: /CROSS-BORDER/
 - You live in the US and still have accounts, deposits, a broker or funds abroad.
 - You came to the US on an F, J, M or Q visa and buy stocks or ETFs here.
 - You are a US citizen or Green Card holder living in another country. Part 1 is for you: moving abroad doesn't end your US tax duties.
+- You are about to move to the US or leave it. See Part 3.
 
 Live outside the US and have neither US citizenship nor a Green Card? You need the [Non-US Residents](/investing-course/en/NON-RESIDENTS/) section.
 
@@ -151,11 +152,55 @@ Brokers usually don't withhold this 30% and don't warn you about it. You work it
 
 ---
 
+## Part 3. You Are Moving To or From the US
+
+### Before You Move to the US
+
+- **Sell foreign funds before you become a resident.** After that they fall under the PFIC rules from Part 1.
+- **Look at your old gains.** The US doesn't reset your purchase price on the day you arrive. Once you are a resident, a sale is taxed on the whole gain, including the part you earned before the move. If your current country taxes that gain less, or not at all, compare selling before you go.
+- **The year you arrive is usually split in two** (a dual-status year): a nonresident part and a resident part, with no standard deduction. If you are married, you can sometimes choose to count as residents for the whole year and file jointly.
+
+> 💡 **Example.** You bought shares for $10,000. On the day you moved they were worth $50,000, and a year later you sold them for $52,000. The US taxes a gain of $42,000, not $2,000.
+
+### When You Leave the US
+
+| Who you are | What happens |
+|-------------|--------------|
+| Visa holder | US residency usually ends when you leave for good. Give your broker a W-8BEN instead of a W-9. From then on the US takes 30% or the treaty rate from dividends, and US stocks and US ETFs above $60,000 can face [US estate tax](/investing-course/en/NON-RESIDENTS/) |
+| US citizen | Nothing ends. You still file Form 1040, FBAR and Form 8938 every year |
+| Green Card holder | Leaving isn't enough. You stay a US tax resident until you formally give up the card, lose it by an official decision, or claim residence in the other country under a tax treaty |
+
+- **Ask your broker before you go.** Some US brokers restrict or close the accounts of customers who move abroad.
+- **An IRA or 401(k) can stay where it is.** Once you are a nonresident, a withdrawal usually comes with 30% withholding, or less under a treaty.
+
+### The Exit Tax
+
+It applies to people who give up US citizenship and to people who had a Green Card in at least 8 of the last 15 tax years. You owe it if **any one** of these is true:
+
+- Your average yearly federal income tax for the last 5 years was above $211,000 (leaving in 2026) or $218,000 (leaving in 2027).
+- Your net worth is $2,000,000 or more.
+- You can't confirm on Form 8854 that your taxes for the last 5 years are in order.
+
+There are exceptions for people born with two citizenships and for some minors.
+
+```
+How it works (§877A):
+├── The IRS treats everything you own as sold the day before
+├── The first $910,000 of gain is exempt (2026; $940,000 in 2027)
+├── An IRA counts as withdrawn in full
+└── If you once moved to the US, gains from before you became
+    a resident usually don't count here
+```
+
+> ⚠️ **The third condition catches people with little money too.** Miss Form 8854 and you owe the exit tax whatever your wealth. If you have held a Green Card for 6 or 7 years and may leave, talk to a specialist before the eighth tax year begins: even part of a year counts.
+
+---
+
 ## When You Definitely Need a Specialist
 
 - You own a foreign fund and want to sell it, or you have only just heard of PFICs.
 - You haven't filed FBARs or reported foreign income for several years.
-- You changed visa, status or country this year.
+- You changed visa, status or country this year, or plan to give up a Green Card or citizenship.
 - Your accounts are in a country under sanctions.
 
 Look for a CPA or Enrolled Agent with experience in international tax. A preparer who only does Form 1040 may not know these forms.
@@ -168,7 +213,8 @@ Look for a CPA or Enrolled Agent with experience in international tax. A prepare
 - [IRS: Form 8938 and FBAR compared](https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements) — what counts on each form
 - [IRS: Form 8621 instructions](https://www.irs.gov/instructions/i8621) — foreign funds
 - [IRS: gains of students and scholars](https://www.irs.gov/individuals/international-taxpayers/the-taxation-of-capital-gains-of-nonresident-alien-students-scholars-and-employees-of-foreign-governments) — the 183-day rule and the 30%
-- [IRS Publication 519](https://www.irs.gov/publications/p519) — US tax guide for aliens
+- [IRS Publication 519](https://www.irs.gov/publications/p519) — US tax guide for aliens, including the year you arrive or leave
+- [IRS: Form 8854 instructions](https://www.irs.gov/instructions/i8854) — the exit tax
 - [IRS: Streamlined Filing Compliance Procedures](https://www.irs.gov/individuals/international-taxpayers/streamlined-filing-compliance-procedures) — if you haven't filed before
 
 ---

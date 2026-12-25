@@ -60,6 +60,7 @@ Qualification criteria:
 
 ```
 Always ordinary:
+├── Interest from bond funds (BND, TIPS funds)
 ├── Dividends from REITs (real estate funds)
 ├── Interest from money market funds
 ├── Dividends on stocks held less than 61 days
@@ -77,7 +78,7 @@ Always ordinary:
 | Ordinary + income $100k (single) | From REIT | **22%** | **$1,100** |
 | Ordinary + income $500k (single) | From REIT | **35% + 3.8% NIIT** | **$1,940** |
 
-> 💡 **Practical tip:** In taxable accounts, prefer ETFs with qualified dividends (VOO, VTI) over REIT funds (VNQ). REITs are better held in IRA, where dividend tax isn't charged annually.
+> 💡 **Practical tip:** In taxable accounts, prefer ETFs with qualified dividends (VOO, VTI) over REIT funds (VNQ). REITs and bond funds (BND) are better held in an IRA or 401(k), where this tax isn't charged annually. No room there? Hold them in the taxable account anyway: the right mix matters more than the tax.
 >
 > ℹ️ The rates above are marginal. Non-qualified REIT dividends qualify for the §199A (QBI) 20% deduction, so the effective rate is lower (e.g. ~17.6% instead of 22%).
 
@@ -182,6 +183,8 @@ Short-term gains (held 1 year or less) are taxed as **ordinary income** on a pro
 ├── Estate tax exemption: $15M (2026), $15.48M (2027); permanent + indexed
 └── New savings accounts for children ("Trump Accounts")
 ```
+
+> 👶 **Trump Accounts: the $1,000 doesn't arrive by itself.** The government adds a one-time $1,000 for a child who is a US citizen, has a Social Security number and was born in 2025–2028. Since October 2026 the Treasury opens accounts automatically, but you still have to ask for the $1,000: file Form 4547 in the Trump Accounts app, at trumpaccounts.gov or in your IRS online account. Family can add up to $5,000 a year in total. For college, compare it with a [529 plan](/investing-course/en/module-04-brokers-taxes/) first: 529 withdrawals for education are tax-free.
 
 > ⚠️ This is an educational overview, not tax advice. The details and
 > thresholds are complex — verify current information on IRS.gov and
@@ -365,6 +368,12 @@ Cannot buy:
 > "substantially identical" fund, it triggers a wash sale even though you never
 > manually re-bought. Switch DRIP off on the harvested fund during the window.
 
+> ⚠️ **Pause automatic purchases too.** A monthly auto-buy, an IRA contribution or
+> a 401(k) contribution into the same fund is also a purchase, and buys in the 30
+> days **before** the sale count as well. Send new money to the replacement fund
+> until the window closes. A slip doesn't ruin the whole loss: if you sold 100
+> shares and rebought 5, only the loss on 5 shares is disallowed.
+
 > ⚠️ **The broker only catches wash sales within a single account.** It reports
 > a disallowed loss in **1099-B, Box 1g**, but **only per-account**. A wash sale
 > spanning two different accounts, your IRA, or a spouse's account is NOT seen
@@ -461,8 +470,10 @@ Capital Gains:
 └── Check your country's tax treaty
 
 Bond Interest:
-├── Treasury bonds — usually 0%
-└── Corporate — may be taxed
+├── Treasuries and most US corporate bonds you own directly — 0%
+│   ("portfolio interest"; the broker needs your W-8BEN)
+└── US bond ETFs (BND) — the part the fund reports as US interest is
+    exempt too, but some brokers withhold tax first: check yours
 ```
 
 ### Tax Planning for Non-Residents

@@ -363,6 +363,10 @@ Requirements:
 > - **At any age:** withdrawals for qualified medical expenses stay
 >   **completely tax-free** — that's the "triple" benefit.
 
+> ⚠️ **When you must stop contributing to an HSA:**
+> - **Medicare.** From the first month you are enrolled, your limit is zero. If you sign up after 65, coverage can be backdated, and HSA contributions for those months become excess with a 6% tax. Stop contributing before you apply.
+> - **A regular health FSA**, yours or your spouse's, that can pay your medical bills. A limited-purpose FSA (dental and vision) is fine.
+
 ### 529 Plan (College Savings)
 
 Tax-advantaged savings account for education expenses.
@@ -439,6 +443,8 @@ If you have a limited budget, contribute in this order:
 
 > 💡 **Why is match priority #1?** If employer gives 50% match, that's an instant 50% return on your money. No investment can give such guaranteed returns.
 
+> 🎁 **New from 2027: the Saver's Match.** The government adds 50% to the first $2,000 you put into an IRA or 401(k), up to $1,000 a year per person. You get the full match with income (MAGI) up to $20,500 single, $30,750 head of household or $41,000 for a couple filing jointly. It shrinks to zero at $35,500, $53,250 and $71,000. You must be 18 or older, not a full-time student and not someone's dependent. The match goes into a traditional account, not a Roth. It replaces the Saver's Credit for retirement contributions (IRS Notice 2026-48).
+
 > 💡 **Why is the HSA right after the match?** It's the only account where the contribution, the growth and the withdrawal (for medical costs) are all free of federal tax. This is the usual order, not a rule: if an HDHP doesn't suit your health needs, don't choose one just for the HSA. And if your 401(k) has cheap funds and you want the deduction now, steps 3 and 4 can swap.
 
 > ⚠️ **California and New Jersey don't follow the federal HSA rules.** Contributions aren't deductible on the state return, and interest and gains inside the account are generally taxed by the state every year. The federal benefit stays, so an HSA is often still worth it, but count the state tax and check your state's current instructions.
@@ -467,11 +473,11 @@ AGE 59½ — key date:
 | IRS Levy (tax seizure) | ✅ | ✅ | Levy amount |
 | Reservist called to active duty | ✅ | ✅ | Unlimited |
 | Emergency personal expense (SECURE 2.0, from 2024) | ✅ | ✅\* | up to $1,000/yr (capped at the vested balance above $1,000) |
-| Domestic-abuse victim (SECURE 2.0, from 2024) | ✅ | ✅\* | lesser of $10,500 (2026) or 50% of vested balance |
+| Domestic-abuse victim (SECURE 2.0, from 2024) | ✅ | ✅\* | lesser of $10,500 (2026) or $10,900 (2027) and 50% of vested balance |
 
 > ✅\* From an IRA these are always available. For an employer plan (401(k)/403(b)), offering them as a distribution **type** is optional — the plan must adopt it, and the domestic-abuse option can't come from a plan under spousal-consent/QJSA rules. Even if the plan doesn't offer the special type, you can still claim the 10% **penalty** exception on Form 5329 for an otherwise-permissible distribution — this Form 5329 route covers the emergency distribution but does not override the QJSA bar on domestic-abuse distributions noted above.
 >
-> Emergency distribution: one per year (individual cap), and no repeat from that same plan for 3 years unless the prior amount is repaid or replaced by new contributions. Domestic-abuse distribution: must be taken within 1 year of the abuse; the indexed cap is $10,000 (2024), $10,300 (2025), $10,500 (2026). This is a summary — see IRS Notice 2024-55 for the exact conditions.
+> Emergency distribution: one per year (individual cap), and no repeat from that same plan for 3 years unless the prior amount is repaid or replaced by new contributions. Domestic-abuse distribution: must be taken within 1 year of the abuse; the indexed cap is $10,000 (2024), $10,300 (2025), $10,500 (2026), $10,900 (2027). This is a summary — see IRS Notice 2024-55 for the exact conditions.
 
 > 🔴 **You can't drop SEPP early.** You may freely change or stop the payments only after the later of two dates: 5 years from the first payment or age 59½. Start at 50 and you are committed for almost 10 years, not 5. Break the schedule sooner and the 10% penalty applies to **all** earlier payments taken before 59½, plus interest.
 >
@@ -625,6 +631,9 @@ After owner's death (since 2020):
 | **2026** | MFJ | up to $242,000 | $242,001-$252,000 | above $252,000 |
 | **2027** | Single | up to $158,000 | $158,001-$173,000 | above $173,000 |
 | **2027** | MFJ | up to $250,000 | $250,001-$260,000 | above $260,000 |
+| Any year | MFS, lived with your spouse at any time in the year | $0 | under $10,000 | $10,000 and above |
+
+> ℹ️ Married but filing separately (MFS)? The limit is close to zero even on a small income. If you lived apart for the whole year, use the Single rows.
 
 ### 💡 Calculating Partial Contribution (Phase-out)
 

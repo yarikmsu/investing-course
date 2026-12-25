@@ -432,6 +432,11 @@ Current allocation:
 
 □ Collected 401(k) data:
    □ W-2 form with contribution information
+
+□ Had health insurance from the ACA marketplace?
+   □ Form 1095-A (needed for Form 8962)
+□ Had an HSA?
+   □ Forms 5498-SA and 1099-SA (needed for Form 8889)
 ```
 
 ### Filing the Return (February-April)
@@ -450,6 +455,22 @@ Current allocation:
 □ Reported foreign taxes (for Foreign Tax Credit)
 □ Double-checked all numbers
 ```
+
+### Forms People Forget
+
+```
+□ Form 8606 — nondeductible IRA contribution, backdoor Roth
+   or Roth conversion
+□ Form 8889 — any HSA contribution or withdrawal
+□ Form 5329 — excess IRA/HSA contribution or a missed RMD
+□ Form 8960 — 3.8% NIIT (income above $200,000 single,
+   $250,000 for a couple filing jointly)
+□ Form 8962 — ACA subsidy
+□ Form 1116 — foreign tax above $300 ($600 for a couple)
+□ Accounts abroad — Schedule B Part III, FBAR, Form 8938
+```
+
+> 🌍 Accounts abroad: [Ties to Two Countries](/investing-course/en/CROSS-BORDER/)
 
 ### Optimization
 
@@ -470,7 +491,12 @@ Current allocation:
 ```
 □ Filed return by April 15
    □ Or extended to October 15 (Form 4868)
-□ Paid taxes (if owed)
+□ Paid what I owe by April 15, EVEN with an extension:
+   it moves the paperwork, not the payment
+□ Made last year's IRA contribution by April 15
+   (an extension doesn't move this date either)
+□ Sold a lot this year and nothing was withheld? If I expect to
+   owe $1,000 or more, I pay estimated tax every quarter
 □ Received refund (if due)
 □ Saved copy of return
 □ Saved all supporting documents (7 years)

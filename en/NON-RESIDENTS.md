@@ -504,7 +504,8 @@ US ETFs:
 ├── VTI — Total US Stock Market
 ├── VOO — S&P 500
 ├── VT — Total World
-└── BND — US Bonds
+└── BND — US Bonds (much of its interest can be free of the 30%:
+    see "Taxes for Non-Residents" in Module 4)
 
 Irish ETFs (for Europeans and countries with a rate above 15%):
 ├── CSPX — S&P 500 (accumulating)
@@ -514,10 +515,12 @@ Irish ETFs (for Europeans and countries with a rate above 15%):
 Why Irish ETFs:
 ├── Ireland has tax treaty with US (15%)
 ├── Dividends reinvested inside fund
-├── No dividend tax for investor
+├── No payouts, so in many countries no yearly dividend tax
 ├── Protection from US estate tax ($60,000 threshold for non-residents)
-└── Tax only when selling (in your country)
+└── In many countries you pay tax only when you sell
 ```
+
+> ⚠️ **"Only when you sell" isn't true everywhere.** The UK and Germany tax an accumulating fund every year even though it pays you nothing, and Ireland taxes it every 8 years. Details: [Country-Specific Considerations](#country-specific-considerations).
 
 > **See the "US Estate Tax for Non-Residents" section below.**
 
@@ -693,13 +696,14 @@ Irish accumulating ETF (e.g., CSPX):
 ├── Reinvested: $85 (no payment to you)
 ├── You receive no dividend → the residence dividend tax does
 │   NOT arise now — it is DEFERRED until you sell
+│   (many countries; not the UK, Germany or Ireland)
 └── Total tax now: also 15%, but the $85 is reinvested
 
 Advantages of the Irish ETF:
 ├── RATE: 15% inside the fund if your own US rate is higher,
 │   20-30% (no difference if your own rate is 15%)
-├── DEFERRAL of the residence tax: you pay the local dividend tax
-│   not annually but only on sale — the money compounds longer
+├── DEFERRAL of the residence tax, where your country allows it: you
+│   pay not annually but only on sale — the money compounds longer
 └── Protection from US estate tax (US-situs) — see the section above
 ```
 
@@ -814,8 +818,8 @@ Approximate effect over 20 years ($100,000, 2% dividends, no growth):
 │   but ≈ $12,000 at a 30% rate
 ├── US ETF (distributing): residence dividend tax assessed ANNUALLY
 │   (on top of the credit, if the local rate exceeds 15%)
-└── Irish ETF (accumulating): residence tax DEFERRED until sale,
-    dividends reinvested with no annual tax drag —
+└── Irish ETF (accumulating): in many countries residence tax is
+    DEFERRED until sale, with no annual tax drag —
     plus US estate-tax protection
 ```
 
@@ -828,13 +832,25 @@ UK residents:
 ├── UCITS with UK reporting status; LSE lines in pounds are
 │   CSP1 (S&P 500), VWRP (all-world), SWDA (MSCI World)
 ├── ISA account — tax-free (up to £20,000/year)
+├── Outside an ISA, an accumulating fund's income is taxed EVERY
+│   year ("excess reported income"): take the figure from the
+│   fund's yearly report and put it on your tax return
+├── A fund without UK reporting status: your gain is taxed as
+│   income, not at capital gains rates
 └── ⚠️ US-domiciled ETFs (VOO, VTI) generally unavailable to UK
     retail (PRIIPs KID rule) — use UCITS with UK reporting status
 
 German residents:
 ├── CSPX/VWCE on Xetra in EUR
 ├── €1,000 Sparerpauschbetrag (€2,000 married; raised in 2023)
-└── Vorabpauschale on accumulating funds
+└── Vorabpauschale: once a year Germany taxes a small notional
+    return of the fund, even with no payout. A German broker
+    collects it; with a foreign one you report it yourself
+
+Irish residents:
+├── Exit tax on EU funds: 38% in 2026, 35% from 2027
+└── Every 8 years you pay it as if you had sold ("deemed disposal"),
+    and it counts toward the tax on the real sale
 
 Dutch residents:
 ├── Irish ETF on Euronext Amsterdam
@@ -944,7 +960,7 @@ When moving to the US:
 > non-willful; willful up to the greater of ~$160k or 50% of the balance).
 > This stacks on top of the PFIC reporting for any UCITS funds you hold.
 >
-> All the forms, thresholds and deadlines in one table: [Ties to Two Countries](/investing-course/en/CROSS-BORDER/).
+> All the forms, thresholds and deadlines, plus what else to do before a move: [Ties to Two Countries](/investing-course/en/CROSS-BORDER/).
 >
 > ⚠️ This is educational material, not tax advice — verify on IRS.gov and
 > consult a cross-border specialist.
