@@ -332,8 +332,7 @@ Rule: if they promise quick money — that's a red flag 🚩
 Recommended:
 ├── Fidelity — full-featured
 ├── Schwab — reliable
-├── Interactive Brokers — for advanced users
-└── Robinhood — simple (for starting out)
+└── Interactive Brokers — for advanced users
 
 Tip: use your broker's app,
 don't multiply tools unnecessarily.

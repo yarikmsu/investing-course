@@ -382,6 +382,7 @@ Good diversification:
 Crisis              Drop       Recovery          Growth from Low
 ────────────────────────────────────────────────────────────
 1973-74 (oil)       -48%       7.5 years         +76% in 5 yrs
+1980-82 (rates)     -27%       2 years           +225% in 5 yrs
 1987 (Black Monday) -34%       2 years           +93% in 5 yrs
 2000-02 (dot-com)   -49%       7 years           +101% in 5 yrs
 2008-09 (financial) -57%       5.5 years         +178% in 5 yrs

@@ -111,8 +111,8 @@ Fill in the table:
 | ⚠️ **Bad** | Personal loans | 10-20% | Pay off first! |
 | ⚠️ **Bad** | Payday loans | 100%+ | Pay off immediately! |
 | ⚠️ **Bad** | Auto loan (expensive car) | 8-15% | Pay off or sell |
-| 🟡 **Neutral** | Student loans | 5-8% | Pay on schedule |
-| 🟡 **Neutral** | Auto loan (affordable car) | 5-10% | Pay on schedule |
+| 🟡 **Neutral** | Student loans | 5-8% | Below 7%: on schedule. From 7%: after the match, pay off early |
+| 🟡 **Neutral** | Auto loan (affordable car) | 5-10% | Below 7%: on schedule. From 7%: after the match, pay off early |
 | ✅ **Acceptable** | Mortgage | 3-7% | Can invest in parallel |
 | ✅ **Acceptable** | Business loan | 5-10% | If profitable |
 
