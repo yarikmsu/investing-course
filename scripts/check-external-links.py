@@ -5,9 +5,9 @@
 найден. Остальные ответы (403, 429, 5xx, таймаут) — не ошибка: многие
 сайты не пускают ботов. Они печатаются отдельно, их стоит открыть руками.
 """
+import http.client
 import re
 import socket
-import ssl
 import sys
 import urllib.error
 import urllib.request
@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SKIP_DIRS = {"vendor", ".bundle", "node_modules", "_site", ".jekyll-cache"}
 LINK = re.compile(r"\]\((https?://[^)\s]+)\)")
 OWN = "https://yarikmsu.github.io/"
+NO_SUCH_DOMAIN = {socket.EAI_NONAME, getattr(socket, "EAI_NODATA", socket.EAI_NONAME)}
 AGENT = "Mozilla/5.0 (compatible; course-link-check)"
 
 
@@ -44,9 +45,11 @@ def check(url):
     except urllib.error.HTTPError as error:
         return ("dead" if error.code in (404, 410) else "unsure"), error.code
     except urllib.error.URLError as error:
-        gone = isinstance(error.reason, socket.gaierror)
+        # Временный сбой DNS (EAI_AGAIN) — не повод считать домен исчезнувшим.
+        gone = (isinstance(error.reason, socket.gaierror)
+                and error.reason.errno in NO_SUCH_DOMAIN)
         return ("dead" if gone else "unsure"), error.reason
-    except (OSError, ssl.SSLError, ValueError) as error:
+    except (OSError, http.client.HTTPException, ValueError) as error:
         return "unsure", error
 
 

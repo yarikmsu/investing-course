@@ -68,6 +68,9 @@ Ordinary brackets, 2027 (Rev. Proc. 2026-35), upper limit of each bracket:
 | Active large-cap US funds that trailed the S&P 500 | 79% (1 year), 67% (3), 89% (5), 86% (10), 90% (15), 93% (20), year-end 2025 | S&P Dow Jones Indices, SPIVA U.S. Year-End 2025, Report 1a |
 | Firstrade international accounts | residents of 27 countries; $0 stocks, ETFs and options | firstrade.com help center |
 | Child's investment income taxed at the parents' rate | above $2,800 (2027) | Rev. Proc. 2026-35 ($1,400, doubled) |
+| Russia, income tax on investments (RU only) | 2025–2026: 13% / 15% above 2.4M ₽. From 1 Jan 2027: 13/15/18/20/22% at 2.4M / 5M / 20M / 50M ₽; gains add to salary, dividends are computed separately | Federal Law 363-FZ of 30 Nov 2026, Art. 2 items 33, 35, 49, 50; Tax Code Art. 214(2) |
+| Russia, fines for not reporting a foreign company (RU only) | 50,000 / 500,000 ₽, from 2027 104,000 / 754,000 ₽ | Law 363-FZ, Art. 1 item 57 |
+| EU ban on selling funds to Russians (RU only) | residents and nationals of Russia; not EU/EEA/Swiss citizens or residence-permit holders | Regulation 833/2014, Art. 5f, version of 27 Nov 2026 |
 | Lump sum beat cost averaging | 68% of the time, global stocks, 1976–2022 | Vanguard, 2023 |
 | S&P 500 closes 1950–2026 | 8% of days a record, 31% within 2% of one | own calculation, Yahoo Finance |
 

@@ -12,6 +12,7 @@ Their open items are either done or listed below. The old files are in git histo
 | January 2027 | Read the final text of Ireland's new tax rate on funds (NON-RESIDENTS) and the German base rate for 2027 |
 | February 2027 | Read Form 8880-A and its instructions once the IRS publishes them (Saver's Match) |
 | After 15 April 2027 | Drop the 2026 IRA and HSA limits, except where the 2026 return on extension still needs them |
+| After 30 April 2027 | Drop the 2025–2026 Russian tax scale from RUSSIA; the 2027 scale stays |
 | October–November 2027 | Add the 2028 limits, brackets and thresholds to `VERIFIED-FACTS.md` first, then to the pages |
 
 ## 2. Regular checks
